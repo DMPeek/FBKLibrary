@@ -6,7 +6,7 @@ export const Marshalls = [
     marshallName: "Yugi",
     portrait: "/MarshallPortraits/YamiYugi.png",
     hex: "8E1EA2",
-    ability: "Master of the Egyptian Gods",
+    ability: "Master of the Egyptian Gods, Filler",
     statGrowth: {
         "ATK/DEF": ["-", 1, 8, 16, 24, 32, 40, 48, 56, 64],
         HP: [1, 8, 16, 24, 32, 40, 48, 56, 64, 72],
