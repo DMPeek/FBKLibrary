@@ -97,7 +97,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Cloning',
-        definition: 'Marshall ability that copies the first ability of an enemy marhsall.',
+        definition: 'Marshall ability that copies the first ability of an enemy marshall.',
     },
     {
         term: 'Code Hack',
