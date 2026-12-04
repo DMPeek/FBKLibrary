@@ -321,3 +321,55 @@ export const glossaryEntries = [
         definition: 'Equipment that doubles the effective range of cannons built at a base.',
     },
 ];
+
+const glossaryCategoryDefinitions = [
+    {
+        id: 'general-terms',
+        title: 'General Terms',
+        terms: [
+            'Abilities', 'AP/Action Points', 'ATK/Attack', 'Bases/Towns/Forts/Castles',
+            'Class', 'DEF/Defense', 'Equipment', 'GT/Growth Tree', 'HP/Hit Points',
+            'Items', 'Luck', 'Marshall', 'Movement Type', 'Specials', 'Speed', 'Status Effects',
+        ],
+    },
+    {
+        id: 'equipment-types',
+        title: 'Equipment Types',
+        terms: ['Barricade', 'Cannons', 'Healer (Equipment)', 'Resupply', 'Trade Union', 'Watchtower'],
+    },
+    {
+        id: 'battle-terms',
+        title: 'Battle Terms',
+        terms: [
+            'AP-Drain', 'Battle Arts Effect', 'Beast-Killer', 'Drain Touch', 'Dragon-Killer',
+            'Fiend-Killer', 'Machine-Killer', 'Slow', 'Spellcaster-Killer', 'Spirit-Killer',
+            'Undodgeable', 'Warrior-Killer',
+        ],
+    },
+    {
+        id: 'status-effects',
+        title: 'Status Effects',
+        terms: ['Barrier A', 'Barrier B', 'Barrier C', 'Blind', 'Confusion', 'Paralysis', 'Poison', 'Super Stamina (Status)'],
+    },
+    {
+        id: 'marshall-abilities',
+        title: 'Marshall Abilities',
+        terms: ['Constructor', 'Discount', 'Healer (Marshall Ability)', 'Master of the Egyptian Gods', 'Navy'],
+    },
+    {
+        id: 'monster-abilities',
+        title: 'Monster Abilities',
+        terms: [
+            'Armor', 'Astral Barrier', 'Berserker Soul', 'Bulwark', 'Castle-Adept', 'Control Magic',
+            'Defensive Magic', 'Durable', 'Field-Adept', 'Forest-Adept', 'Lucky', 'Mountain-Adept',
+            'Night-Adept', 'Offensive Magic', 'Slime Reborn', 'Solar-Adept', 'Status Guard',
+            'Super Stamina (Ability)', 'Swift', 'Wasteland-Adept', 'Water-Adept',
+        ],
+    },
+];
+
+export const glossaryCategories = glossaryCategoryDefinitions.map(({ id, title, terms }) => ({
+    id,
+    title,
+    entries: glossaryEntries.filter(({ term }) => terms.includes(term)),
+}));
