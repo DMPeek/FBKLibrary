@@ -246,7 +246,7 @@ export const Marshalls = [
     marshallName: "Jussell",
     portrait: "/MarshallPortraits/Jussell.png",
     hex: "8CA690",
-    ability: "-",
+    ability: "Constructor",
     statGrowth: {
         "ATK/DEF": [1, 19, 38, 57, 76, 95, "-", "-", "-", "-"],
         HP: [1, 12, 24, 36, 48, 60, 72, 84, 96, "-"],
@@ -258,7 +258,7 @@ export const Marshalls = [
     marshallName: "Malairuka",
     portrait: "/MarshallPortraits/Malairuka.png",
     hex: "BA722A",
-    ability: "Navy",
+    ability: ["Navy", "Cloning"],
     statGrowth: {
         "ATK/DEF": [1, 19, 38, 57, 76, 95, "-", "-", "-", "-"],
         HP: [1, 12, 24, 36, 48, 60, 72, 84, 96, "-"],

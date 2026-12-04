@@ -96,6 +96,10 @@ export const glossaryEntries = [
         definition: 'This is the typing of the monster. It determines what equips the monster can use, as well as what weaknesses it has.',
     },
     {
+        term: 'Cloning',
+        definition: 'Marshall ability that copies the first ability of an enemy marhsall.',
+    },
+    {
         term: 'Code Hack',
         definition: 'Marshall ability that allows the middle monster to always go first.',
     },
