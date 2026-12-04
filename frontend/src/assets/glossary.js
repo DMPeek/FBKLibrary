@@ -79,6 +79,14 @@ export const glossaryEntries = [
         definition: 'Equipment that can be built at a base that will attack either Walking or Flying foes based on what kind of cannon is built; Anti-Ground or Anti-Air cannons, respectively.',
     },
     {
+        term: 'Card Destruction',
+        definition: 'Marshall ability that allows all monsters on the team to bypass Status Guard.',
+    },
+    {
+        term: 'Card of Sanctity',
+        definition: 'Marshall ability that allows all monsters without access to magic to use one school of magic. Monsters with access to magic schools can only use their owned schools.',
+    },
+    {
         id: 'castle-adept',
         term: 'Castle-Adept',
         definition: 'A monster ability that boosts monster stats in Castle battlefields. Boosted stats: Atk+500, DEF+500, AP+1, Speed-10.',
@@ -86,6 +94,14 @@ export const glossaryEntries = [
     {
         term: 'Class',
         definition: 'This is the typing of the monster. It determines what equips the monster can use, as well as what weaknesses it has.',
+    },
+    {
+        term: 'Code Hack',
+        definition: 'Marshall ability that allows the middle monster to always go first.',
+    },
+    {
+        term: 'Comic Hand',
+        definition: 'Marshall ability that allows the monsters of this marshall to bypass guard.',
     },
     {
         id: 'confusion',
@@ -115,6 +131,10 @@ export const glossaryEntries = [
         definition: 'Marshall ability that lowers the price of items in shops by 25%.',
     },
     {
+        term: 'Dodge roll',
+        definition: 'Marshall ability that avoids all cannons fire if every monster is the Walking movement type.',
+    },
+    {
         id: 'drain-touch',
         term: 'Drain Touch',
         definition: 'Augments only basic attacks to allow a monster to take away the item uses of the enemy monster, starting from top item in the inventory to the bottom. If guarding before attacking, boosts drain chance to 100%.',
@@ -131,8 +151,12 @@ export const glossaryEntries = [
         definition: 'A monster ability that boosts the Hit Points of a monster by 250.',
     },
     {
+        term: 'Enemy Controller',
+        definition: 'Marshall ability that prevents your opponent from using Magic Items.',
+    },
+    {
         term: 'Equipment',
-        definition: 'Gear that can be built onto a base in the overworld to assist the player or enemy with stats, healing, or defensive cannons',
+        definition: 'Gear that can be built onto a base in the overworld to assist the player or enemy with stats, healing, or defensive cannons.',
     },
     {
         id: 'field-adept',
@@ -163,12 +187,24 @@ export const glossaryEntries = [
         definition: 'Marshall ability that doubles the healing amount of passive healing in bases for ONLY the monsters assigned to the Healer Marshall.',
     },
     {
+        term: 'Heart of the Underdog',
+        definition: 'Marshall ability that, once per mission, a monster about to be killed survives with 1HP.',
+    },
+    {
+        term: 'Hope for Escape',
+        definition: 'Marshall ability that allows the first escape of the mission to always succeed, the rest always fail.',
+    },
+    {
         term: 'HP/Hit Points',
         definition: 'The health value of the monster. Once this number reaches 0, the monster is eliminated until revival or mission clear',
     },
     {
         term: 'Items',
         definition: 'Consumables that a monster can bring into combat for healing or other various effects. Items can also be permanent stat boosts instead of a consumable; such as Legendary Sword.',
+    },
+    {
+        term: 'Limiter Removal',
+        definition: 'Marshall ability that allows all monsters on the team to bypass the damage cap.',
     },
     {
         term: 'Luck',
@@ -184,6 +220,14 @@ export const glossaryEntries = [
         aliases: ['Machine-Killer 2'],
         term: 'Machine-Killer',
         definition: 'Augments only basic attacks to deal more damage to the Machine monster class.',
+    },
+    {
+        term: 'Magic Craft',
+        definition: 'Marshall ability that adds Magic Craft 1000 to all monsters on the team.',
+    },
+    {
+        term: 'Magicalibra',
+        definition: 'Marshall ability that shows the likelihood of basic attacks landing & critically hitting.',
     },
     {
         term: 'Marshall',
@@ -222,10 +266,18 @@ export const glossaryEntries = [
         definition: 'Negative status effect that prevents the afflicted monster from taking an action.',
     },
     {
+        term: 'Parasite Paracide',
+        definition: 'Marshall ability that poisons the entire enemy team at the start of battle.',
+    },
+    {
         id: 'poison',
         aliases: ['Poison 1', 'Poison 2', 'Poison 3', 'Poison 4', 'Poison 5', 'Poison 6'],
         term: 'Poison',
         definition: 'Negative status effect that deals damage to the afflicted monster on each of their turns. Poison strength changes based on what applied the status.',
+    },
+    {
+        term: 'Pride of the Weak',
+        definition: 'Marshall ability that automatically rematches the opponent if the fight is not finished.',
     },
     {
         term: 'Resupply',
@@ -292,6 +344,18 @@ export const glossaryEntries = [
         definition: 'A monster ability that increases the overworld speed of a monster by one stage. Also decreases the battle speed of a monster by 20 in combat.',
     },
     {
+        term: 'Take Flight',
+        definition: 'Marshall ability that avoids all cannon fire every monster has the Flying movement type.',
+    },
+    {
+        term: 'The Engineer',
+        definition: 'Marshall ability that prevents the enemy team from using special attacks.',
+    },
+    {
+        term: 'The True Name',
+        definition: 'Marshall ability that only allows duels to happen from the leader of a campaign (Yugi/Kaiba/Joey in their respective campaigns).',
+    },
+    {
         term: 'Trade Union',
         definition: 'Equipment that unlocks the use of the trader in a base to buy items.',
     },
@@ -349,12 +413,18 @@ const glossaryCategoryDefinitions = [
     {
         id: 'status-effects',
         title: 'Status Effects',
-        terms: ['Barrier A', 'Barrier B', 'Barrier C', 'Blind', 'Confusion', 'Paralysis', 'Poison', 'Super Stamina (Status)'],
+        terms: ['Barrier A', 'Barrier B', 'Barrier C', 'Blind', 'Confusion',
+            'Paralysis', 'Poison', 'Super Stamina (Status)'],
     },
     {
         id: 'marshall-abilities',
         title: 'Marshall Abilities',
-        terms: ['Constructor', 'Discount', 'Healer (Marshall Ability)', 'Master of the Egyptian Gods', 'Navy'],
+        terms: ['Card Destruction', 'Card of Sanctity', 'Code Hack', 'Comic Hand', 
+            'Constructor', 'Discount', 'Dodge Roll', 'Enemy Controller', 
+            'Healer (Marshall Ability)', 'Heart of the Underdog', 'Hope for Escape', 'Limiter Removal', 
+            'Magic Craft', 'Magicalibra', 'Master of the Egyptian Gods', 'Navy', 
+            'Parasite Paracide', 'Pride of the Weak', 'Take Flight', 'The Engineer', 'The True Name', 
+        ],
     },
     {
         id: 'monster-abilities',
