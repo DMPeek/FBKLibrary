@@ -63,7 +63,7 @@ export default function MarshallStats() {
                                                         {marshallName}
                                                     </th>
                                                     <td rowSpan={statLabels.length} style={{ padding: '12px 10px', verticalAlign: 'top', overflowWrap: 'anywhere' }}>
-                                                        {ability}
+                                                        {Array.isArray(ability) ? ability.join(', ') : ability}
                                                     </td>
                                                 </>
                                             )}

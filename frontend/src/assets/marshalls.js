@@ -6,7 +6,7 @@ export const Marshalls = [
     marshallName: "Yugi",
     portrait: "/MarshallPortraits/YamiYugi.png",
     hex: "8E1EA2",
-    ability: "Master of the Egyptian Gods, Filler",
+    ability: ["Master of the Egyptian Gods", "Card of Sanctity"],
     statGrowth: {
         "ATK/DEF": ["-", 1, 8, 16, 24, 32, 40, 48, 56, 64],
         HP: [1, 8, 16, 24, 32, 40, 48, 56, 64, 72],
@@ -18,7 +18,7 @@ export const Marshalls = [
     marshallName: "Joey",
     portrait: "/MarshallPortraits/Joey.png",
     hex: "F03C00",
-    ability: "Constructor",
+    ability: ["Heart of the Underdog", "Heavy Storm"],
     statGrowth: {
         "ATK/DEF": ["-", 1, 5, 10, 15, 20, 25, 30, 35, 40],
         HP: [1, 15, 30, 45, 60, 75, 90, "-", "-", "-"],
@@ -30,7 +30,7 @@ export const Marshalls = [
     marshallName: "Tristain",
     portrait: "/MarshallPortraits/Tristan.png",
     hex: "003CFC",
-    ability: "Constructor",
+    ability: ["Constructor", "Dodge Roll"],
     statGrowth: {
         "ATK/DEF": [1, 10, 20, 30, 40, 50, 60, 70, 80, 90],
         HP: [1, 20, 40, 60, 80, "-", "-", "-", "-", "-"],
@@ -54,7 +54,7 @@ export const Marshalls = [
     marshallName: "Mai",
     portrait: "/MarshallPortraits/Mai.png",
     hex: "B1B7E8",
-    ability: "-",
+    ability: ["Code Hack", "Take Flight"],
     statGrowth: {
         "ATK/DEF": [1, 15, 30, 45, 60, 75, 90, "-", "-", "-"],
         HP: [1, 15, 30, 45, 60, 75, 90, "-", "-", "-"],
@@ -66,7 +66,7 @@ export const Marshalls = [
     marshallName: "Mako",
     portrait: "/MarshallPortraits/Mako.png",
     hex: "0000A0",
-    ability: "Navy",
+    ability: ["Navy", "Pride of the Weak"],
     statGrowth: {
         "ATK/DEF": [1, 15, 30, 45, 60, 75, 90, "-", "-", "-"],
         HP: [1, 5, 10, 15, 20, 25, 30, 35, 40, 45],
@@ -114,7 +114,7 @@ export const Marshalls = [
     marshallName: "Shimon",
     portrait: "/MarshallPortraits/Shimon.png",
     hex: "746800",
-    ability: "-",
+    ability: "Constructor",
     statGrowth: {
         "ATK/DEF": [1, 12, 24, 36, 48, 60, 72, 84, 96, "-"],
         HP: [1, 12, 24, 36, 48, 60, 72, 84, 96, "-"],
@@ -126,7 +126,7 @@ export const Marshalls = [
     marshallName: "Kaiba",
     portrait: "/MarshallPortraits/Kaiba.png",
     hex: "80FFFF",
-    ability: "Master of the Egyptian Gods",
+    ability: ["Master of the Egyptian Gods", "Enemy Controller"],
     statGrowth: {
         "ATK/DEF": ["-", 1, 8, 16, 24, 32, 40, 48, 56, 64],
         HP: ["-", 1, 8, 16, 24, 32, 40, 48, 56, 64],
@@ -138,7 +138,7 @@ export const Marshalls = [
     marshallName: "Bonz",
     portrait: "/MarshallPortraits/Bonz.png",
     hex: "808080",
-    ability: "Healing",
+    ability: ["Healing", "Hope for Escape"],
     statGrowth: {
         "ATK/DEF": [1, 12, 24, 36, 48, 60, 72, 84, 96, "-"],
         HP: [1, 12, 24, 36, 48, 60, 72, 84, 96, "-"],
@@ -150,7 +150,7 @@ export const Marshalls = [
     marshallName: "Pegasus",
     portrait: "/MarshallPortraits/Pegasus.png",
     hex: "B5001C",
-    ability: "Discount",
+    ability: ["Discount", "Comic Hand"],
     statGrowth: {
         "ATK/DEF": [1, 10, 20, 30, 40, 50, 60, 70, 80, 90],
         HP: ["-", 1, 20, 40, 60, 80, "-", "-", "-", "-"],
@@ -174,7 +174,7 @@ export const Marshalls = [
     marshallName: "Weevil",
     portrait: "/MarshallPortraits/Weevil.png",
     hex: "358F36",
-    ability: "-",
+    ability: "Parasite Paracide",
     statGrowth: {
         "ATK/DEF": [1, 15, 30, 45, 60, 75, 90, "-", "-", "-"],
         HP: [1, 15, 30, 45, 60, 75, 90, "-", "-", "-"],
@@ -186,7 +186,7 @@ export const Marshalls = [
     marshallName: "Rex Raptor",
     portrait: "/MarshallPortraits/Rex.png",
     hex: "363273",
-    ability: "-",
+    ability: "Pride of the Weak",
     statGrowth: {
         "ATK/DEF": [1, 15, 30, 45, 60, 75, 90, "-", "-", "-"],
         HP: [1, 5, 10, 15, 20, 25, 30, 35, 40, 45],
@@ -198,7 +198,7 @@ export const Marshalls = [
     marshallName: "Ishizu",
     portrait: "/MarshallPortraits/Ishizu.png",
     hex: "F5F0F0",
-    ability: "Master of the Egyptian Gods",
+    ability: ["Master of the Egyptian Gods", "Magicalibra"],
     statGrowth: {
         "ATK/DEF": [1, 20, 40, 60, 80, "-", "-", "-", "-", "-"],
         HP: ["-", 1, 10, 20, 30, 40, 50, 60, 70, 80],
@@ -234,7 +234,7 @@ export const Marshalls = [
     marshallName: "Bandit Keith",
     portrait: "/MarshallPortraits/BanditKeith.png",
     hex: "5F60D1",
-    ability: "Discount",
+    ability: ["Discount", "Code Hack"],
     statGrowth: {
         "ATK/DEF": ["-", 1, 10, 20, 30, 40, 50, 60, 70, 80],
         HP: [1, 20, 40, 60, 80, "-", "-", "-", "-", "-"],
