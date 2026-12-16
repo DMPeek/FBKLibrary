@@ -267,7 +267,7 @@ body {
     border-radius: 4px;
     padding: 0.16rem 0.4rem;
 }
-.monster-field span:first-child {
+.monster-field > span:first-child {
     color: #ffb300;
     font-weight: 500;
 }
@@ -283,6 +283,7 @@ body {
 }
 
 .speed-glossary-link span {
+  color: #ffb300;
   text-decoration: underline;
   text-decoration-color: #ffb300;
   text-underline-offset: 2px;
@@ -651,7 +652,7 @@ body.lvl-calc .comparison-graphs-grid canvas {
     transition: box-shadow 0.2s;
     width: 100%;
     height: 100%;
-    max-height: 500px;
+    max-height: 600px;
 }
 .monster-card.hidden {
     display: none;
@@ -683,7 +684,7 @@ body.lvl-calc .comparison-graphs-grid canvas {
     border-radius: 4px;
     padding: 0.16rem 0.4rem;
 }
-.monster-field span:first-child {
+.monster-field > span:first-child {
     color: #ffb300;
     font-weight: 500;
 }

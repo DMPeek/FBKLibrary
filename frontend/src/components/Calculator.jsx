@@ -66,6 +66,23 @@ function GlossaryValue({ value }) {
   return <a href={`/Glossary#${encodeURIComponent(entry.id)}`}>{display}</a>;
 }
 
+function renderAttackEffects(effects, unlockLevels) {
+  const effectGroups = Array.isArray(effects) ? effects : [effects];
+
+  return effectGroups.flatMap((group, groupIndex) => {
+    const effectList = Array.isArray(group) ? group : [group];
+    const unlockLevel = Array.isArray(unlockLevels)
+      ? unlockLevels[groupIndex] ?? -1
+      : unlockLevels;
+
+    return effectList.map((effect, effectIndex) => (
+      <span key={`${groupIndex}-${effectIndex}-${effect}`}>
+        {(groupIndex > 0 || effectIndex > 0) && ', '}
+        <GlossaryValue value={effect} /> ({displayValue(unlockLevel)})
+      </span>
+    ));
+  });
+}
 
 // sets up comparison specific monster cards
 function MonsterCard({ monster, level, onLevelChange, statCompare }) {
@@ -118,7 +135,7 @@ function MonsterCard({ monster, level, onLevelChange, statCompare }) {
 
       <h2>{monster.monsterName}</h2>
       <div className="monster-fields-grid">
-        <div className="monster-field"><span>Class:</span> <span>{displayValue(monster.class)}</span></div>
+        <div className="monster-field"><span>Class:</span> <span>{displayValue(Array.isArray(monster.class) ? monster.class.join(', ') : monster.class)}</span></div>
         <div className="monster-field"><span>GT:</span> <span>{displayValue(monster.gt)}</span></div>
         <div className="monster-field"><span>HP:</span> <span style={getStatColor('hp')}>{displayValue(stats[0])}</span></div>
         <div className="monster-field"><span>AP:</span> <span style={getStatColor('ap')}>{displayValue(stats[3])}</span></div>
@@ -128,9 +145,11 @@ function MonsterCard({ monster, level, onLevelChange, statCompare }) {
         <div className="monster-field"><a className='speed-glossary-link' href='/Glossary#speed'><span >Speed:</span></a> <span>{displayValue(monster.speed)}</span></div>
       </div>
         {/* Link glossary-matched effect and ability names while leaving unlock levels as plain text. */}
-      <div className="monster-field"><span>Battle Arts Effect:</span> <span><GlossaryValue value={monster.attackEffect} /> ({displayValue(monster.attackEffectUnlockLvl)})</span></div>
+      <div className="monster-field"><span>Battle Arts Effect:</span> <span>{renderAttackEffects(monster.attackEffect, monster.attackEffectUnlockLvl)}</span></div>
+      <div className="monster-field"><span>Attack Damage Type:</span> <span>{displayValue(monster.attackDamageType)}</span></div>
       <div className="monster-field"><span>Special Name:</span> <span>{displayValue(monster.specialName)} ({displayValue(monster.specialUnlockLvl)})</span></div>
       <div className="monster-field"><span>Special Description:</span> <span>{displayValue(monster.specialEffect)}</span></div>
+      <div className="monster-field"><span>Special Damage Type:</span> <span>{displayValue(monster.specialDamageType)}</span></div>
       <div className="monster-field"><span>Ability 1:</span> <span><GlossaryValue value={monster.ability1} /> ({displayValue(monster.ability1UnlockLvl)})</span></div>
       <div className="monster-field"><span>Ability 2:</span> <span><GlossaryValue value={monster.ability2} /> ({displayValue(monster.ability2UnlockLvl)})</span></div>
       <div className="monster-field"><span>Ability 3:</span> <span><GlossaryValue value={monster.ability3} /> ({displayValue(monster.ability3UnlockLvl)})</span></div>
@@ -569,7 +588,7 @@ export default function Compare() {
           </div>
         </div>
         {/* Individual stat graphs row below cards */}
-        <div className="individual-graphs-row" style={{ width: '100%', display: 'flex', justifyContent: 'center', gap: '32px', margin: '32px 0 0 0', flexWrap: 'wrap' }}>
+        <div className="individual-graphs-row" style={{ width: '100%', display: 'flex', justifyContent: 'center', gap: '32px', margin: '64px 0 0 0', flexWrap: 'wrap' }}>
           <div style={{ width: '500px', display: 'flex', justifyContent: 'center' }}>
             <StatGraph monster={selectedMonsters[0]} idx={0} />
           </div>
