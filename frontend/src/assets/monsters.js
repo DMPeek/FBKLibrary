@@ -5588,7 +5588,7 @@ export const Monsters = [
   attackEffect: "Fiend-Killer",
   attackDamageType: "Artificial",
   specialUnlockLvl: 25,
-  specialName: "Mystic Linear Slice",
+  specialName: "Zantetsuken",
   specialEffect: "Single target damage++++++",
   specialDamageType: "Artificial",
   ability1UnlockLvl: 1,
