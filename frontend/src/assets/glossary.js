@@ -6,6 +6,16 @@ export const glossaryEntries = [
         definition: 'The passives monsters get; either in or out of combat. Each monster can have up to 3 abilities.',
     },
     {
+        id: 'allure-of-darkness',
+        term: 'Allure of Darkness',
+        definition: 'A monster ability that has a 33% chance to blind the enemy when attacked.',
+    },
+    {
+        id: 'all-out-attacks',
+        term: 'All-Out Attacks',
+        definition: 'A monster ability that boosts attack by 1000 for each negative status effect on the monster!',
+    },
+    {
         term: 'AP/Action Points',
         definition: 'This is the number of actions a monster can take in battle. Action points decrease when using the following commands: Attack, Special, Item, and Guard.',
     },
@@ -23,7 +33,7 @@ export const glossaryEntries = [
     {
         id: 'astral-barrier',
         term: 'Astral Barrier',
-        definition: 'A monster ability Randomly assigns one of the three barrier status effects (A,B, or C) to the monster with this ability at the start of a battle.',
+        definition: 'A monster ability Randomly assigns one of the three barrier status effects (Magical Hats, Waboku, or Negate Attack) to the monster with this ability at the start of a battle.',
     },
     {
         term: 'ATK/Attack',
@@ -38,16 +48,9 @@ export const glossaryEntries = [
         definition: 'Equipment that boosts the stats of monsters within a base.',
     },
     {
-        term: 'Barrier A',
-        definition: 'Positive status effect that lowers the Attack, Defense, and increases the Speed of the enemy monster that attacks the affected monster.',
-    },
-    {
-        term: 'Barrier B',
-        definition: 'Positive status effect that deals damage to the enemy monster with damage based on the Attack stat of the affected monster. Lowers MaxHP stat of attacker but returns to normal after combat.',
-    },
-    {
-        term: 'Barrier C',
-        definition: 'Positive status effect that reduces the damage of non-combo special attacks that hit the affected monster by 25%.',
+        id: 'black-rose-gale',
+        term: 'Black Rose Gale',
+        definition: 'A monster ability that deals aoe explosion damage to all enemies when the monster dies',
     },
     {
         term: 'Battle Arts Effect',
@@ -58,6 +61,11 @@ export const glossaryEntries = [
         aliases: ['Beast-Killer 2'],
         term: 'Beast-Killer',
         definition: 'Augments only basic attacks to deal more damage to the Beast monster class.',
+    },
+    {
+        id: 'berserk-scales',
+        term: 'Berserk Scales',
+        definition: 'A monster ability that boosts attack by 1000 every time the monster crits!',
     },
     {
         id: 'berserker-soul',
@@ -72,7 +80,7 @@ export const glossaryEntries = [
     {
         id: 'bulwark',
         term: 'Bulwark',
-        definition: 'A monster ability that doubles the Defense stat of the monster with this ability.',
+        definition: 'A monster ability that boosts the defense stat by 50%.',
     },
     {
         term: 'Cannons',
@@ -113,6 +121,11 @@ export const glossaryEntries = [
         definition: 'Negative status effect that restricts the afflicted monster into only using basic attacks.',
     },
     {
+        id: 'confusion-chaff',
+        term: 'Confusion Chaff',
+        definition: 'A monster ability that has a 33% chance to confuse the enemy when attacked.',
+    },
+    {
         term: 'Constructor',
         definition: 'Marshall ability that reduces the cost of building equipment by 25%.',
     },
@@ -120,6 +133,11 @@ export const glossaryEntries = [
         id: 'control-magic',
         term: 'Control Magic',
         definition: 'A monster ability that allows for use of the control school of magic.',
+    },
+    {
+        id: 'cyber-armor',
+        term: 'Cyber Armor',
+        definition: 'A monster ability that prevents the monster from being critically hit!',
     },
     {
         term: 'DEF/Defense',
@@ -152,7 +170,7 @@ export const glossaryEntries = [
     {
         id: 'durable',
         term: 'Durable',
-        definition: 'A monster ability that boosts the Hit Points of a monster by 250.',
+        definition: 'A monster ability that boosts the LP of a monster by 15%',
     },
     {
         term: 'Enemy Controller',
@@ -199,7 +217,7 @@ export const glossaryEntries = [
         definition: 'Marshall ability that allows the first escape of the mission to always succeed, the rest always fail.',
     },
     {
-        term: 'HP/Hit Points',
+        term: 'HP/LP/Life Points/Hit Points',
         definition: 'The health value of the monster. Once this number reaches 0, the monster is eliminated until revival or mission clear',
     },
     {
@@ -207,8 +225,14 @@ export const glossaryEntries = [
         definition: 'Consumables that a monster can bring into combat for healing or other various effects. Items can also be permanent stat boosts instead of a consumable; such as Legendary Sword.',
     },
     {
+        id: 'last-turn',
+        term: 'Last Turn',
+        definition: 'A monster ability that doubles the stats of a monster when it is the last one alive or alone!',
+    },
+    {
+        id: 'limiter-removal',
         term: 'Limiter Removal',
-        definition: 'Marshall ability that allows all monsters on the team to bypass the damage cap.',
+        definition: 'a monster ability that removes the damage cap for the monster!',
     },
     {
         term: 'Luck',
@@ -218,6 +242,11 @@ export const glossaryEntries = [
         id: 'lucky',
         term: 'Lucky',
         definition: 'A monster ability that boosts the luck of a monster by 10.',
+    },
+    {
+        id: 'lucky-chance',
+        term: 'Lucky Chance',
+        definition: 'A monster ability that boosts the luck of a monster based on how its LP gets!',
     },
     {
         id: 'machine-killer',
@@ -232,6 +261,10 @@ export const glossaryEntries = [
     {
         term: 'Magicalibra',
         definition: 'Marshall ability that shows the likelihood of basic attacks landing & critically hitting.',
+    },
+    {
+        term: 'Magical Hats',
+        definition: 'Positive status effect that lowers the Attack, Defense, and increases the Speed of the enemy monster that attacks the affected monster.',
     },
     {
         term: 'Marshall',
@@ -255,6 +288,10 @@ export const glossaryEntries = [
         definition: 'Marshall ability that boosts the overworld speed of Swimming type monsters by one stage.',
     },
     {
+        term: 'Negate Attack',
+        definition: 'Positive status effect that reduces the damage of non-combo special attacks that hit the affected monster by 25%.',
+    },
+    {
         id: 'night-adept',
         term: 'Night-Adept',
         definition: 'A monster ability that boosts monster stats during Nighttime. Stacks with other adepts. Boosted stats: Atk+250, DEF+250, AP+1, Luck+5.',
@@ -270,6 +307,11 @@ export const glossaryEntries = [
         definition: 'Negative status effect that prevents the afflicted monster from taking an action.',
     },
     {
+        id: 'paralyzing-potion',
+        term: 'Paralyzing Potion',
+        definition: 'A monster ability that has a 33% chance to paralyze the enemy when attacked.',
+    },
+    {
         term: 'Parasite Paracide',
         definition: 'Marshall ability that poisons the entire enemy team at the start of battle.',
     },
@@ -280,12 +322,41 @@ export const glossaryEntries = [
         definition: 'Negative status effect that deals damage to the afflicted monster on each of their turns. Poison strength changes based on what applied the status.',
     },
     {
+        id: 'poison-fangs',
+        term: 'Poison Fangs',
+        definition: 'A monster ability that has a 33% chance to poison the enemy when attacked.',
+    },
+    {
         term: 'Pride of the Weak',
         definition: 'Marshall ability that automatically rematches the opponent if the fight is not finished.',
     },
     {
+        term: 'Pure Power',
+        definition: 'A monster ability that boosts attack by 50%.'
+    },
+    {
         term: 'Resupply',
         definition: 'Equipment that allows you to refresh item uses for your monsters at the cost of gold.',
+    },
+    {
+        id: 'release-restraint',
+        term: 'Release Restraint',
+        definition: 'A monster ability that allows the monster to equip any non-monster specific equip.',
+    },
+    {
+        id: 'reverse-trap',
+        term: 'Reverse Trap',
+        definition: 'A monster ability that reverses changes to the ATK, DEF, Speed, & AP of the monster!',
+    },
+    {
+        id: 'ring-of-defence',
+        term: 'Ring of Defence',
+        definition: 'A monster ability that prevents the monster stats from being lowered.',
+    },
+    {
+        id: 'sacrifice',
+        term: 'Sacrifice',
+        definition: 'A monster ability that randomly takes the stats of an opposing monster at the start of battle.',
     },
     {
         id: 'slime-reborn',
@@ -296,6 +367,16 @@ export const glossaryEntries = [
         id: 'slow',
         term: 'Slow',
         definition: 'Augments basic attacks to increase enemy speed by 20 (this is bad for the enemy).',
+    },
+    {
+        id: 'soul-release',
+        term: 'Soul Release',
+        definition: 'A monster ability that prevents your opponent from reviving monsters!',
+    },
+    {
+        id: 'snipe-hunter',
+        term: 'Snipe Hunter',
+        definition: 'A monster ability that boosts the chance of critical hits!',
     },
     {
         id: 'solar-adept',
@@ -343,9 +424,19 @@ export const glossaryEntries = [
         definition: 'Positive status effect that heals the affected monster on each of their turns.',
     },
     {
+        id: 'surprise-attack-from-beyond',
+        term: 'Surprise Attack from Beyond',
+        definition: 'A monster ability that boosts basic attack damage based on how much faster the monster is than the enemy.',
+    },
+    {
         id: 'swift',
         term: 'Swift',
         definition: 'A monster ability that increases the overworld speed of a monster by one stage. Also decreases the battle speed of a monster by 20 in combat.',
+    },
+    {
+        id: 'synchronized-realm',
+        term: 'Synchronized Realm',
+        definition: 'A monster ability incflicts any status effect received back onto the inflicter.',
     },
     {
         term: 'Take Flight',
@@ -360,13 +451,27 @@ export const glossaryEntries = [
         definition: 'Marshall ability that only allows duels to happen from the leader of a campaign (Yugi/Kaiba/Joey in their respective campaigns).',
     },
     {
+        id: 'Toon Kingdom',
+        term: 'Toon Kingdom',
+        definition: 'A monster ability that allows basic attacks to reduce the enemy max LP by 50% of damage dealt',
+    },
+    {
         term: 'Trade Union',
         definition: 'Equipment that unlocks the use of the trader in a base to buy items.',
+    },
+    {
+        id: 'triple-attack',
+        term: 'Triple Attack',
+        definition: 'A monster ability that allows for three attacks at once!',
     },
     {
         id: 'undodgeable',
         term: 'Undodgeable',
         definition: 'Augments only basic attacks to never miss their target.',
+    },
+    {
+        term: 'Waboku',
+        definition: 'Positive status effect that deals damage to the enemy monster with damage based on the Attack stat of the affected monster. Lowers MaxHP stat of attacker but returns to normal after combat.',
     },
     {
         id: 'warrior-killer',
@@ -387,6 +492,11 @@ export const glossaryEntries = [
     {
         term: 'Watchtower',
         definition: 'Equipment that doubles the effective range of cannons built at a base.',
+    },
+    {
+        id: 'weapon-change',
+        term: 'Weapon Change',
+        definition: 'A monster ability that uses the defence of the monster as its attack in battle!',
     },
 ];
 
@@ -417,15 +527,15 @@ const glossaryCategoryDefinitions = [
     {
         id: 'status-effects',
         title: 'Status Effects',
-        terms: ['Barrier A', 'Barrier B', 'Barrier C', 'Blind', 'Confusion',
-            'Paralysis', 'Poison', 'Super Stamina (Status)'],
+        terms: ['Blind', 'Confusion', 'Magical Hats', 'Negate Attack', 
+            'Paralysis', 'Poison', 'Super Stamina (Status)', 'Waboku'],
     },
     {
         id: 'marshall-abilities',
         title: 'Marshall Abilities',
         terms: ['Card Destruction', 'Card of Sanctity', 'Code Hack', 'Comic Hand', 
             'Constructor', 'Discount', 'Dodge Roll', 'Enemy Controller', 
-            'Healer (Marshall Ability)', 'Heart of the Underdog', 'Hope for Escape', 'Limiter Removal', 
+            'Healer (Marshall Ability)', 'Heart of the Underdog', 'Hope for Escape', 
             'Magic Craft', 'Magicalibra', 'Master of the Egyptian Gods', 'Navy', 
             'Parasite Paracide', 'Pride of the Weak', 'Take Flight', 'The Engineer', 'The True Name', 
         ],
@@ -434,10 +544,15 @@ const glossaryCategoryDefinitions = [
         id: 'monster-abilities',
         title: 'Monster Abilities',
         terms: [
-            'Armor', 'Astral Barrier', 'Berserker Soul', 'Bulwark', 'Castle-Adept', 'Control Magic',
-            'Defensive Magic', 'Durable', 'Field-Adept', 'Forest-Adept', 'Lucky', 'Mountain-Adept',
-            'Night-Adept', 'Offensive Magic', 'Slime Reborn', 'Solar-Adept', 'Status Guard',
-            'Super Stamina (Ability)', 'Swift', 'Wasteland-Adept', 'Water-Adept',
+            'Allure of Darkness', 'All-Out Attacks', 'Armor', 'Astral Barrier', 'Berserker Soul', 'Berserk Scales', 
+            'Black Rose Gale', 'Bulwark', 'Castle-Adept', 'Confusion Chaff', 'Control Magic', 'Cyber Armor',
+            'Defensive Magic', 'Durable', 'Field-Adept', 'Forest-Adept', 'Limiter Removal', 
+            'Lucky', 'Lucky Chance', 'Mountain-Adept',
+            'Night-Adept', 'Offensive Magic', 'Paralyzing Potion', 'Poison Fangs', 'Pure Power', 
+            'Release Restraint', 'Reverse Trap', 
+            'Ring of Defence', 'Sacrifice', 'Slime Reborn', 'Snipe Hunter', 'Solar-Adept', 
+            'Soul Release', 'Status Guard', 'Super Stamina (Ability)', 'Swift', 'Synchronized Realm',
+            'Toon Kingdom', 'Triple Attack', 'Wasteland-Adept', 'Water-Adept', 'Weapon Change',
         ],
     },
 ];
