@@ -128,7 +128,7 @@ export const Monsters = [
   attackEffect: "Spirit-Killer",
   attackDamageType: "Biological",
   specialUnlockLvl: 20,
-  specialName: "Forbidden Elements Spell",
+  specialName: "Molting Escape",
   specialEffect: "AOE Super Stamina",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
@@ -138,7 +138,7 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Durable",
   hex: "40A6C4",
-  id: 96
+  id: 108
 },
 {
   "": 5,
@@ -166,7 +166,7 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Armor",
   hex: "003C64",
-  id: 132
+  id: 150
 },
 {
   "": 6,
@@ -194,375 +194,11 @@ export const Monsters = [
   ability3UnlockLvl: 10,
   ability3: "Lucky",
   hex: "C37600",
-  id: 62
-},
-{
-  "": 7,
-  monsterName: "Baby Dragon",
-  portrait: `/MonsterPortraits/Baby Dragon.png`,
-  class: "Dragon",
-  hp: 750,
-  atk: 1200,
-  def: 700,
-  ap: 3,
-  gt: 0,
-  luck: 7,
-  speed: 80,
-  attackEffectUnlockLvl: -1,
-  attackEffect: "No Effect",
-  attackDamageType: "Elemental",
-  specialUnlockLvl: 10,
-  specialName: "Dark Vanishing Mist",
-  specialEffect: "AOE Blind",
-  specialDamageType: "Debuff",
-  ability1UnlockLvl: 1,
-  ability1: "Lucky",
-  ability2UnlockLvl: 15,
-  ability2: "Snipe Hunter",
-  ability3UnlockLvl: 30,
-  ability3: "Lucky Chance",
-  hex: "FFA000",
-  id: 15
-},
-{
-  "": 8,
-  monsterName: "Barrel Dragon",
-  portrait: `/MonsterPortraits/Barrel Dragon.png`,
-  class: "Machine",
-  hp: 1400,
-  atk: 2600,
-  def: 2200,
-  ap: 2,
-  gt: 8,
-  luck: 5,
-  speed: 165,
-  attackEffectUnlockLvl: 20,
-  attackEffect: "Warrior-Killer",
-  attackDamageType: "Artificial",
-  specialUnlockLvl: -1,
-  specialName: "No Effect",
-  specialEffect: "No Effect",
-  specialDamageType: "No Effect",
-  ability1UnlockLvl: 1,
-  ability1: "Castle-Adept",
-  ability2UnlockLvl: 25,
-  ability2: "Ring of Destruction",
-  ability3UnlockLvl: 30,
-  ability3: "Snipe Hunter",
-  hex: "0A0A0A",
-  id: 161
-},
-{
-  "": 9,
-  monsterName: "Basic Insect",
-  portrait: `/MonsterPortraits/Basic Insect.png`,
-  class: "Beast",
-  hp: 950,
-  atk: 500,
-  def: 700,
-  ap: 4,
-  gt: 7,
-  luck: 8,
-  speed: 80,
-  attackEffectUnlockLvl: 5,
-  attackEffect: "Warrior-Killer",
-  attackDamageType: "Biological",
-  specialUnlockLvl: 1,
-  specialName: "Insect Fire Cannon",
-  specialEffect: "AOE Damage++",
-  specialDamageType: "Artificial",
-  ability1UnlockLvl: 1,
-  ability1: "Forest-Adept",
-  ability2UnlockLvl: 15,
-  ability2: "Swift",
-  ability3UnlockLvl: 20,
-  ability3: "Super Stamina",
-  hex: "40AF3E",
-  id: 89
-},
-{
-  "": 10,
-  monsterName: "Battle Ox",
-  portrait: `/MonsterPortraits/Battle Ox.png`,
-  class: "Warrior",
-  hp: 1000,
-  atk: 1700,
-  def: 1000,
-  ap: 2,
-  gt: 4,
-  luck: 6,
-  speed: 110,
-  attackEffectUnlockLvl: 10,
-  attackEffect: "Slow",
-  attackDamageType: "Artificial",
-  specialUnlockLvl: -1,
-  specialName: "No Effect",
-  specialEffect: "No Effect",
-  specialDamageType: "No Effect",
-  ability1UnlockLvl: 1,
-  ability1: "Castle-Adept",
-  ability2UnlockLvl: 20,
-  ability2: "Swift",
-  ability3UnlockLvl: 25,
-  ability3: "Armor",
-  hex: "802020",
   id: 71
 },
 {
-  "": 11,
-  monsterName: "Beast of Gilfer",
-  portrait: `/MonsterPortraits/Beast of Gilfer.png`,
-  class: "Fiend",
-  hp: 1200,
-  atk: 2200,
-  def: 2500,
-  ap: 2,
-  gt: 4,
-  luck: 7,
-  speed: 130,
-  attackEffectUnlockLvl: 10,
-  attackEffect: "Spellcaster-Killer",
-  attackDamageType: "Elemental",
-  specialUnlockLvl: 30,
-  specialName: "Ice Storm",
-  specialEffect: "AOE Damage+ and lower attack by 500",
-  specialDamageType: "Energy",
-  ability1UnlockLvl: 1,
-  ability1: "Night-Adept",
-  ability2UnlockLvl: 5,
-  ability2: "Wasteland-Adept",
-  ability3UnlockLvl: 25,
-  ability3: "Super Stamina",
-  hex: "200000",
-  id: 152
-},
-{
-  "": 12,
-  monsterName: "Beastking of the Swamps",
-  portrait: `/MonsterPortraits/Beastking of the Swamps.png`,
-  class: "Beast",
-  hp: 900,
-  atk: 1000,
-  def: 1100,
-  ap: 2,
-  gt: 4,
-  luck: 7,
-  speed: 95,
-  attackEffectUnlockLvl: 5,
-  attackEffect: "Poison",
-  attackDamageType: "Biological",
-  specialUnlockLvl: 20,
-  specialName: "Fusion Mist",
-  specialEffect: "No Effect",
-  specialDamageType: "Debuff",
-  ability1UnlockLvl: 1,
-  ability1: "Forest-Adept",
-  ability2UnlockLvl: 1,
-  ability2: "Water-Adept",
-  ability3UnlockLvl: 10,
-  ability3: "Super Stamina",
-  hex: "163623",
-  id: 100
-},
-{
-  "": 13,
-  monsterName: "Beaver Warrior",
-  portrait: `/MonsterPortraits/Beaver Warrior.png`,
-  class: "Warrior",
-  hp: 900,
-  atk: 1200,
-  def: 1500,
-  ap: 4,
-  gt: 8,
-  luck: 8,
-  speed: 80,
-  attackEffectUnlockLvl: 20,
-  attackEffect: "Taunt",
-  attackDamageType: "Artificial",
-  specialUnlockLvl: -1,
-  specialName: "No Effect",
-  specialEffect: "No Effect",
-  specialDamageType: "No Effect",
-  ability1UnlockLvl: 15,
-  ability1: "Bulwark",
-  ability2UnlockLvl: 20,
-  ability2: "Super Stamina",
-  ability3UnlockLvl: 25,
-  ability3: "Armor",
-  hex: "2080FF",
-  id: 72
-},
-{
-  "": 14,
-  monsterName: "Berfomet",
-  portrait: `/MonsterPortraits/Berfomet.png`,
-  class: "Fiend",
-  hp: 1100,
-  atk: 1400,
-  def: 1800,
-  ap: 3,
-  gt: 15,
-  luck: 7,
-  speed: 70,
-  attackEffectUnlockLvl: 15,
-  attackEffect: "Silence",
-  attackDamageType: "Biological",
-  specialUnlockLvl: -1,
-  specialName: "No Effect",
-  specialEffect: "No Effect",
-  specialDamageType: "No Effect",
-  ability1UnlockLvl: 1,
-  ability1: "Night-Adept",
-  ability2UnlockLvl: 5,
-  ability2: "Poison Fangs",
-  ability3UnlockLvl: 20,
-  ability3: "Taunt",
-  hex: "E15726",
-  id: 153
-},
-{
-  "": 15,
-  monsterName: "Beta The Magnet Warrior",
-  portrait: `/MonsterPortraits/Beta the Magnet Warrior.png`,
-  class: "Machine",
-  hp: 850,
-  atk: 1700,
-  def: 1600,
-  ap: 2,
-  gt: 1,
-  luck: 10,
-  speed: 50,
-  attackEffectUnlockLvl: 10,
-  attackEffect: ["Waboku", "Confusion"],
-  attackDamageType: "Artificial",
-  specialUnlockLvl: -1,
-  specialName: "No Effect",
-  specialEffect: "No Effect",
-  specialDamageType: "No Effect",
-  ability1UnlockLvl: 1,
-  ability1: "Castle-Adept",
-  ability2UnlockLvl: 15,
-  ability2: "Armor",
-  ability3UnlockLvl: 20,
-  ability3: "Astral Barrier",
-  hex: "C8C8C8",
-  id: 169
-},
-{
-  "": 16,
-  monsterName: "Bickuribox",
-  portrait: `/MonsterPortraits/Bickuribox.png`,
-  class: "Fiend",
-  hp: 1200,
-  atk: 2300,
-  def: 2000,
-  ap: 2,
-  gt: 5,
-  luck: 9,
-  speed: 120,
-  attackEffectUnlockLvl: 20,
-  attackEffect: "Riposte",
-  attackDamageType: "Energy",
-  specialUnlockLvl: -1,
-  specialName: "No Effect",
-  specialEffect: "No Effect",
-  specialDamageType: "No Effect",
-  ability1UnlockLvl: 1,
-  ability1: "Night-Adept",
-  ability2UnlockLvl: 10,
-  ability2: "Taunt",
-  ability3UnlockLvl: 15,
-  ability3: "Lucky",
-  hex: "6907E5",
-  id: 146
-},
-{
-  "": 17,
-  monsterName: "Big Insect",
-  portrait: `/MonsterPortraits/Big Insect.png`,
-  class: "Beast",
-  hp: 950,
-  atk: 1200,
-  def: 1500,
-  ap: 2,
-  gt: 0,
-  luck: 7,
-  speed: 80,
-  attackEffectUnlockLvl: 10,
-  attackEffect: "Poison",
-  attackDamageType: "Biological",
-  specialUnlockLvl: -1,
-  specialName: "No Effect",
-  specialEffect: "No Effect",
-  specialDamageType: "No Effect",
-  ability1UnlockLvl: 1,
-  ability1: "Forest-Adept",
-  ability2UnlockLvl: 20,
-  ability2: "Durable",
-  ability3UnlockLvl: 25,
-  ability3: "Armor",
-  hex: "40AE00",
-  id: 88
-},
-{
-  "": 18,
-  monsterName: "Black Luster Soldier",
-  portrait: `/MonsterPortraits/Black Luster Soldier.png`,
-  class: "Warrior",
-  hp: 1850,
-  atk: 3000,
-  def: 2500,
-  ap: 3,
-  gt: 16,
-  luck: 4,
-  speed: 100,
-  attackEffectUnlockLvl: -1,
-  attackEffect: "No Effect",
-  attackDamageType: "Artificial",
-  specialUnlockLvl: -1,
-  specialName: "No Effect",
-  specialEffect: "No Effect",
-  specialDamageType: "No Effect",
-  ability1UnlockLvl: 1,
-  ability1: "Control Magic",
-  ability2UnlockLvl: 30,
-  ability2: "Armor",
-  ability3UnlockLvl: 40,
-  ability3: "Cyber Armor",
-  hex: "5744FB",
-  id: 53
-},
-{
-  "": "",
-  monsterName: "Black Rose Dragon",
-  portrait: "",
-  class: "Dragon",
-  hp: 1200,
-  atk: 2400,
-  def: 1800,
-  ap: 2,
-  gt: 10,
-  luck: 5,
-  speed: 70,
-  attackEffectUnlockLvl: 20,
-  attackEffect: "Lifesteal",
-  attackDamageType: "Biological",
-  specialUnlockLvl: -1,
-  specialName: "Black Rose Gale",
-  specialEffect: "",
-  specialDamageType: "No Effect",
-  ability1UnlockLvl: 1,
-  ability1: "Black Rose Gale",
-  ability2UnlockLvl: 1,
-  ability2: "Offensive Magic",
-  ability3UnlockLvl: 30,
-  ability3: "Last Turn",
-  hex: "",
-  id: ""
-},
-{
-  "": 19,
-  monsterName: "Black Skull Dragon",
+  "": 7,
+  monsterName: "B. Skull Dragon",
   portrait: `/MonsterPortraits/Black Skull Dragon.png`,
   class: ["Dragon", "Fiend"],
   hp: 2200,
@@ -589,7 +225,371 @@ export const Monsters = [
   id: 9
 },
 {
+  "": 8,
+  monsterName: "Baby Dragon",
+  portrait: `/MonsterPortraits/Baby Dragon.png`,
+  class: "Dragon",
+  hp: 750,
+  atk: 1200,
+  def: 700,
+  ap: 3,
+  gt: 0,
+  luck: 7,
+  speed: 80,
+  attackEffectUnlockLvl: -1,
+  attackEffect: "No Effect",
+  attackDamageType: "Elemental",
+  specialUnlockLvl: 10,
+  specialName: "Dark Vanishing Mist",
+  specialEffect: "AOE Blind",
+  specialDamageType: "Debuff",
+  ability1UnlockLvl: 1,
+  ability1: "Lucky",
+  ability2UnlockLvl: 15,
+  ability2: "Snipe Hunter",
+  ability3UnlockLvl: 30,
+  ability3: "Lucky Chance",
+  hex: "FFA000",
+  id: 16
+},
+{
+  "": 9,
+  monsterName: "Barrel Dragon",
+  portrait: `/MonsterPortraits/Barrel Dragon.png`,
+  class: "Machine",
+  hp: 1400,
+  atk: 2600,
+  def: 2200,
+  ap: 2,
+  gt: 8,
+  luck: 5,
+  speed: 165,
+  attackEffectUnlockLvl: 20,
+  attackEffect: "Warrior-Killer",
+  attackDamageType: "Artificial",
+  specialUnlockLvl: -1,
+  specialName: "No Effect",
+  specialEffect: "No Effect",
+  specialDamageType: "No Effect",
+  ability1UnlockLvl: 1,
+  ability1: "Castle-Adept",
+  ability2UnlockLvl: 25,
+  ability2: "Ring of Destruction",
+  ability3UnlockLvl: 30,
+  ability3: "Snipe Hunter",
+  hex: "0A0A0A",
+  id: 184
+},
+{
+  "": 10,
+  monsterName: "Basic Insect",
+  portrait: `/MonsterPortraits/Basic Insect.png`,
+  class: "Beast",
+  hp: 950,
+  atk: 500,
+  def: 700,
+  ap: 4,
+  gt: 7,
+  luck: 8,
+  speed: 80,
+  attackEffectUnlockLvl: 5,
+  attackEffect: "Warrior-Killer",
+  attackDamageType: "Biological",
+  specialUnlockLvl: 1,
+  specialName: "Insect Fire Cannon",
+  specialEffect: "AOE Damage++",
+  specialDamageType: "Artificial",
+  ability1UnlockLvl: 1,
+  ability1: "Forest-Adept",
+  ability2UnlockLvl: 15,
+  ability2: "Swift",
+  ability3UnlockLvl: 20,
+  ability3: "Super Stamina",
+  hex: "40AF3E",
+  id: 101
+},
+{
+  "": 11,
+  monsterName: "Battle Ox",
+  portrait: `/MonsterPortraits/Battle Ox.png`,
+  class: "Warrior",
+  hp: 1000,
+  atk: 1700,
+  def: 1000,
+  ap: 2,
+  gt: 4,
+  luck: 6,
+  speed: 110,
+  attackEffectUnlockLvl: 10,
+  attackEffect: "Slow",
+  attackDamageType: "Artificial",
+  specialUnlockLvl: -1,
+  specialName: "No Effect",
+  specialEffect: "No Effect",
+  specialDamageType: "No Effect",
+  ability1UnlockLvl: 1,
+  ability1: "Castle-Adept",
+  ability2UnlockLvl: 20,
+  ability2: "Swift",
+  ability3UnlockLvl: 25,
+  ability3: "Armor",
+  hex: "802020",
+  id: 80
+},
+{
+  "": 12,
+  monsterName: "Beast of Gilfer",
+  portrait: `/MonsterPortraits/Beast of Gilfer.png`,
+  class: "Fiend",
+  hp: 1200,
+  atk: 2200,
+  def: 2500,
+  ap: 2,
+  gt: 4,
+  luck: 7,
+  speed: 130,
+  attackEffectUnlockLvl: 10,
+  attackEffect: "Spellcaster-Killer",
+  attackDamageType: "Elemental",
+  specialUnlockLvl: 30,
+  specialName: "Gilfer Soul",
+  specialEffect: "AOE Damage+ and lower attack by 500",
+  specialDamageType: "Energy",
+  ability1UnlockLvl: 1,
+  ability1: "Night-Adept",
+  ability2UnlockLvl: 5,
+  ability2: "Wasteland-Adept",
+  ability3UnlockLvl: 25,
+  ability3: "Super Stamina",
+  hex: "200000",
+  id: 175
+},
+{
+  "": 13,
+  monsterName: "Beastking of the Swamps",
+  portrait: `/MonsterPortraits/Beastking of the Swamps.png`,
+  class: "Beast",
+  hp: 900,
+  atk: 1000,
+  def: 1100,
+  ap: 2,
+  gt: 4,
+  luck: 7,
+  speed: 95,
+  attackEffectUnlockLvl: 5,
+  attackEffect: "Poison",
+  attackDamageType: "Biological",
+  specialUnlockLvl: 20,
+  specialName: "Fusion Mist",
+  specialEffect: "AOE Confusion & Silence",
+  specialDamageType: "Debuff",
+  ability1UnlockLvl: 1,
+  ability1: "Forest-Adept",
+  ability2UnlockLvl: 1,
+  ability2: "Water-Adept",
+  ability3UnlockLvl: 10,
+  ability3: "Super Stamina",
+  hex: "163623",
+  id: 115
+},
+{
+  "": 14,
+  monsterName: "Beaver Warrior",
+  portrait: `/MonsterPortraits/Beaver Warrior.png`,
+  class: "Warrior",
+  hp: 900,
+  atk: 1200,
+  def: 1500,
+  ap: 4,
+  gt: 8,
+  luck: 8,
+  speed: 80,
+  attackEffectUnlockLvl: 20,
+  attackEffect: "Taunt",
+  attackDamageType: "Artificial",
+  specialUnlockLvl: -1,
+  specialName: "No Effect",
+  specialEffect: "No Effect",
+  specialDamageType: "No Effect",
+  ability1UnlockLvl: 15,
+  ability1: "Bulwark",
+  ability2UnlockLvl: 20,
+  ability2: "Super Stamina",
+  ability3UnlockLvl: 25,
+  ability3: "Armor",
+  hex: "2080FF",
+  id: 81
+},
+{
+  "": 15,
+  monsterName: "Berfomet",
+  portrait: `/MonsterPortraits/Berfomet.png`,
+  class: "Fiend",
+  hp: 1100,
+  atk: 1400,
+  def: 1800,
+  ap: 3,
+  gt: 15,
+  luck: 7,
+  speed: 70,
+  attackEffectUnlockLvl: 15,
+  attackEffect: "Silence",
+  attackDamageType: "Biological",
+  specialUnlockLvl: -1,
+  specialName: "No Effect",
+  specialEffect: "No Effect",
+  specialDamageType: "No Effect",
+  ability1UnlockLvl: 1,
+  ability1: "Night-Adept",
+  ability2UnlockLvl: 5,
+  ability2: "Poison Fangs",
+  ability3UnlockLvl: 20,
+  ability3: "Taunt",
+  hex: "E15726",
+  id: 176
+},
+{
+  "": 16,
+  monsterName: "Beta The Magnet Warrior",
+  portrait: `/MonsterPortraits/Beta the Magnet Warrior.png`,
+  class: "Machine",
+  hp: 850,
+  atk: 1700,
+  def: 1600,
+  ap: 2,
+  gt: 1,
+  luck: 10,
+  speed: 50,
+  attackEffectUnlockLvl: 10,
+  attackEffect: ["Waboku", "Confusion"],
+  attackDamageType: "Artificial",
+  specialUnlockLvl: -1,
+  specialName: "No Effect",
+  specialEffect: "No Effect",
+  specialDamageType: "No Effect",
+  ability1UnlockLvl: 1,
+  ability1: "Castle-Adept",
+  ability2UnlockLvl: 15,
+  ability2: "Armor",
+  ability3UnlockLvl: 20,
+  ability3: "Astral Barrier",
+  hex: "C8C8C8",
+  id: 192
+},
+{
+  "": 17,
+  monsterName: "Bickuribox",
+  portrait: `/MonsterPortraits/Bickuribox.png`,
+  class: "Fiend",
+  hp: 1200,
+  atk: 2300,
+  def: 2000,
+  ap: 2,
+  gt: 5,
+  luck: 9,
+  speed: 120,
+  attackEffectUnlockLvl: 20,
+  attackEffect: "Riposte",
+  attackDamageType: "Energy",
+  specialUnlockLvl: -1,
+  specialName: "No Effect",
+  specialEffect: "No Effect",
+  specialDamageType: "No Effect",
+  ability1UnlockLvl: 1,
+  ability1: "Night-Adept",
+  ability2UnlockLvl: 10,
+  ability2: "Taunt",
+  ability3UnlockLvl: 15,
+  ability3: "Lucky",
+  hex: "6907E5",
+  id: 166
+},
+{
+  "": 18,
+  monsterName: "Big Insect",
+  portrait: `/MonsterPortraits/Big Insect.png`,
+  class: "Beast",
+  hp: 950,
+  atk: 1200,
+  def: 1500,
+  ap: 2,
+  gt: 0,
+  luck: 7,
+  speed: 80,
+  attackEffectUnlockLvl: 10,
+  attackEffect: "Poison",
+  attackDamageType: "Biological",
+  specialUnlockLvl: -1,
+  specialName: "No Effect",
+  specialEffect: "No Effect",
+  specialDamageType: "No Effect",
+  ability1UnlockLvl: 1,
+  ability1: "Forest-Adept",
+  ability2UnlockLvl: 20,
+  ability2: "Durable",
+  ability3UnlockLvl: 25,
+  ability3: "Armor",
+  hex: "40AE00",
+  id: 100
+},
+{
+  "": 19,
+  monsterName: "Black Luster Soldier",
+  portrait: `/MonsterPortraits/Black Luster Soldier.png`,
+  class: "Warrior",
+  hp: 1850,
+  atk: 3000,
+  def: 2500,
+  ap: 3,
+  gt: 16,
+  luck: 4,
+  speed: 100,
+  attackEffectUnlockLvl: -1,
+  attackEffect: "No Effect",
+  attackDamageType: "Artificial",
+  specialUnlockLvl: -1,
+  specialName: "No Effect",
+  specialEffect: "No Effect",
+  specialDamageType: "No Effect",
+  ability1UnlockLvl: 1,
+  ability1: "Control Magic",
+  ability2UnlockLvl: 30,
+  ability2: "Armor",
+  ability3UnlockLvl: 40,
+  ability3: "Cyber Armor",
+  hex: "5744FB",
+  id: 60
+},
+{
   "": 20,
+  monsterName: "Black Rose Dragon",
+  portrait: "",
+  class: "Dragon",
+  hp: 1200,
+  atk: 2400,
+  def: 1800,
+  ap: 2,
+  gt: 10,
+  luck: 5,
+  speed: 70,
+  attackEffectUnlockLvl: 20,
+  attackEffect: "Lifesteal",
+  attackDamageType: "Biological",
+  specialUnlockLvl: -1,
+  specialName: "No Effect",
+  specialEffect: "No Effect",
+  specialDamageType: "No Effect",
+  ability1UnlockLvl: 1,
+  ability1: "Black Rose Gale",
+  ability2UnlockLvl: 1,
+  ability2: "Offensive Magic",
+  ability3UnlockLvl: 30,
+  ability3: "Last Turn",
+  hex: "BF1D4D",
+  id: 11
+},
+{
+  "": 21,
   monsterName: "Blackland Fire Dragon",
   portrait: `/MonsterPortraits/Blackland Fire Dragon.png`,
   class: "Dragon",
@@ -604,7 +604,7 @@ export const Monsters = [
   attackEffect: ["Beast-Killer", "Spirit-Killer"],
   attackDamageType: "Elemental",
   specialUnlockLvl: 20,
-  specialName: "Salamandra",
+  specialName: "Tail Blaze",
   specialEffect: "AOE Damage+",
   specialDamageType: "Elemental",
   ability1UnlockLvl: 1,
@@ -617,7 +617,7 @@ export const Monsters = [
   id: 6
 },
 {
-  "": 21,
+  "": 22,
   monsterName: "Blue-Eyes Ultimate Dragon",
   portrait: `/MonsterPortraits/Blue-Eyes Ultimate Dragon.png`,
   class: "Dragon",
@@ -645,7 +645,7 @@ export const Monsters = [
   id: 4
 },
 {
-  "": 22,
+  "": 23,
   monsterName: "Blue-Eyes White Dragon (Azrael)",
   portrait: `/MonsterPortraits/Blue-Eyes White Dragon 1.png`,
   class: "Dragon",
@@ -673,7 +673,7 @@ export const Monsters = [
   id: 0
 },
 {
-  "": 23,
+  "": 24,
   monsterName: "Blue-Eyes White Dragon (Djibril)",
   portrait: `/MonsterPortraits/Blue-Eyes White Dragon 2.png`,
   class: "Dragon",
@@ -701,7 +701,7 @@ export const Monsters = [
   id: 2
 },
 {
-  "": 24,
+  "": 25,
   monsterName: "Blue-Eyes White Dragon (Ibris)",
   portrait: `/MonsterPortraits/Blue-Eyes White Dragon 3.png`,
   class: "Dragon",
@@ -729,7 +729,7 @@ export const Monsters = [
   id: 1
 },
 {
-  "": 25,
+  "": 26,
   monsterName: "Breaker the Magical Warrior",
   portrait: `/MonsterPortraits/Breaker the Magical Warrior.png`,
   class: "Spellcaster",
@@ -754,10 +754,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Status Guard",
   hex: "EE4B2B",
-  id: 33
+  id: 35
 },
 {
-  "": 26,
+  "": 27,
   monsterName: "Buster Blader",
   portrait: `/MonsterPortraits/Buster Blader.png`,
   class: "Warrior",
@@ -772,7 +772,7 @@ export const Monsters = [
   attackEffect: "Dragon-Killer",
   attackDamageType: "Artificial",
   specialUnlockLvl: 30,
-  specialName: "Tribute Soul",
+  specialName: "Emblem of Dragon Destroyer",
   specialEffect: "All Dragons lose 1 AP",
   specialDamageType: "Debuff",
   ability1UnlockLvl: 1,
@@ -782,10 +782,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Armor",
   hex: "14005C",
-  id: 78
+  id: 89
 },
 {
-  "": 27,
+  "": 28,
   monsterName: "Castle of Dark Illusions",
   portrait: `/MonsterPortraits/Castle of Dark Illusions.png`,
   class: "Fiend",
@@ -810,10 +810,10 @@ export const Monsters = [
   ability3UnlockLvl: 40,
   ability3: "Status Guard",
   hex: "0F0021",
-  id: 141
+  id: 160
 },
 {
-  "": 28,
+  "": 29,
   monsterName: "Celtic Guardian",
   portrait: `/MonsterPortraits/Celtic Guardian.png`,
   class: "Warrior",
@@ -838,10 +838,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Cyber Armor",
   hex: "78E420",
-  id: 61
+  id: 70
 },
 {
-  "": 29,
+  "": 30,
   monsterName: "Chimera the Flying Mythical Beast",
   portrait: `/MonsterPortraits/Chimera the Flying Mythical Beast.png`,
   class: "Beast",
@@ -866,10 +866,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "All-Out Attacks",
   hex: "F48A26",
-  id: 83
+  id: 95
 },
 {
-  "": 30,
+  "": 31,
   monsterName: "Cosmo Queen",
   portrait: `/MonsterPortraits/Cosmo Queen.png`,
   class: "Spellcaster",
@@ -884,7 +884,7 @@ export const Monsters = [
   attackEffect: ["Heal Block", "Blind"],
   attackDamageType: "Magical",
   specialUnlockLvl: 1,
-  specialName: "Royal Jelly",
+  specialName: "Galaxy Reign",
   specialEffect: "Team Power Up by 2000",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
@@ -894,10 +894,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Status Guard",
   hex: "360000",
-  id: 41
+  id: 44
 },
 {
-  "": 31,
+  "": 32,
   monsterName: "Crawling Dragon",
   portrait: `/MonsterPortraits/Crawling Dragon.png`,
   class: "Dragon",
@@ -922,10 +922,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Durable",
   hex: "7D4411",
-  id: 13
+  id: 14
 },
 {
-  "": 32,
+  "": 33,
   monsterName: "Crimson Sunbird",
   portrait: `/MonsterPortraits/Crimson Sunbird.png`,
   class: "Beast",
@@ -950,10 +950,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Lucky",
   hex: "FF1900",
-  id: 84
+  id: 96
 },
 {
-  "": 33,
+  "": 34,
   monsterName: "Curse of Dragon",
   portrait: `/MonsterPortraits/Curse of Dragon.png`,
   class: "Dragon",
@@ -981,7 +981,7 @@ export const Monsters = [
   id: 7
 },
 {
-  "": 34,
+  "": 35,
   monsterName: "Cyber Commander",
   portrait: `/MonsterPortraits/Cyber Commander.png`,
   class: "Warrior",
@@ -997,7 +997,7 @@ export const Monsters = [
   attackDamageType: "Artificial",
   specialUnlockLvl: -1,
   specialName: "No Effect",
-  specialEffect: "Increase all Machine's Attack by 2500",
+  specialEffect: "No Effect",
   specialDamageType: "No Effect",
   ability1UnlockLvl: 1,
   ability1: "Castle-Adept",
@@ -1006,10 +1006,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "All-Out Charge",
   hex: "2033FF",
-  id: 158
+  id: 181
 },
 {
-  "": 35,
+  "": 36,
   monsterName: "Cyber Saurus",
   portrait: `/MonsterPortraits/Cyber Saurus.png`,
   class: "Machine",
@@ -1034,10 +1034,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Durable",
   hex: "006F00",
-  id: 172
+  id: 199
 },
 {
-  "": 36,
+  "": 37,
   monsterName: "Cyber Soldier",
   portrait: `/MonsterPortraits/Cyber Soldier.png`,
   class: "Machine",
@@ -1062,10 +1062,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Armor",
   hex: "0187FF",
-  id: 157
+  id: 180
 },
 {
-  "": 37,
+  "": 38,
   monsterName: "Dancing Elf",
   portrait: `/MonsterPortraits/Dancing Elf.png`,
   class: "Spirit",
@@ -1090,10 +1090,10 @@ export const Monsters = [
   ability3UnlockLvl: 5,
   ability3: "Astral Barrier",
   hex: "A8FFFF",
-  id: 116
+  id: 131
 },
 {
-  "": "",
+  "": 39,
   monsterName: "Dark Chimera",
   portrait: "",
   class: "Fiend",
@@ -1109,7 +1109,7 @@ export const Monsters = [
   attackDamageType: "Elemental",
   specialUnlockLvl: 20,
   specialName: "Makiu Mist",
-  specialEffect: "",
+  specialEffect: "AOE Damage+",
   specialDamageType: "Elemental",
   ability1UnlockLvl: 1,
   ability1: "Night-Adept",
@@ -1117,11 +1117,11 @@ export const Monsters = [
   ability2: "Swift",
   ability3UnlockLvl: 25,
   ability3: "Surprise Attack from Beyond",
-  hex: "",
-  id: ""
+  hex: "2A3704",
+  id: 163
 },
 {
-  "": 38,
+  "": 40,
   monsterName: "Dark Elf",
   portrait: `/MonsterPortraits/Dark Elf.png`,
   class: "Spellcaster",
@@ -1146,10 +1146,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Astral Barrier",
   hex: "320044",
-  id: 42
+  id: 45
 },
 {
-  "": 39,
+  "": 41,
   monsterName: "Dark King of the Abyss",
   portrait: `/MonsterPortraits/Dark King of the Abyss.png`,
   class: "Fiend",
@@ -1174,10 +1174,10 @@ export const Monsters = [
   ability3UnlockLvl: 35,
   ability3: "Taunt",
   hex: "50219D",
-  id: 144
+  id: 164
 },
 {
-  "": 40,
+  "": 42,
   monsterName: "Dark Magician",
   portrait: `/MonsterPortraits/Dark Magician.png`,
   class: "Spellcaster",
@@ -1202,10 +1202,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Defensive Magic",
   hex: "8C20A0",
-  id: 34
+  id: 36
 },
 {
-  "": "",
+  "": 43,
   monsterName: "Dark Magician #2",
   portrait: "",
   class: "Spellcaster",
@@ -1221,19 +1221,19 @@ export const Monsters = [
   attackDamageType: "Magical",
   specialUnlockLvl: -1,
   specialName: "No Effect",
-  specialEffect: "",
-  specialDamageType: "Magical",
+  specialEffect: "No Effect",
+  specialDamageType: "No Effect",
   ability1UnlockLvl: 15,
   ability1: "Ring of Destruction",
   ability2UnlockLvl: 25,
   ability2: "Ego Boost",
   ability3UnlockLvl: 35,
   ability3: "Berserk Scales",
-  hex: "",
-  id: ""
+  hex: "8C20A0",
+  id: 57
 },
 {
-  "": 41,
+  "": 44,
   monsterName: "Dark Magician Girl",
   portrait: `/MonsterPortraits/Dark Magician Girl.png`,
   class: "Spellcaster",
@@ -1258,10 +1258,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Synchronized Realm",
   hex: "8C20A0",
-  id: 35
+  id: 37
 },
 {
-  "": 42,
+  "": 45,
   monsterName: "Dark Paladin",
   portrait: `/MonsterPortraits/Dark Paladin.png`,
   class: ["Spellcaster", "Warrior"],
@@ -1286,10 +1286,10 @@ export const Monsters = [
   ability3UnlockLvl: 10,
   ability3: "Status Guard",
   hex: "237D90",
-  id: 37
+  id: 39
 },
 {
-  "": "",
+  "": 46,
   monsterName: "Dark Plant",
   portrait: "",
   class: "Fiend",
@@ -1313,11 +1313,11 @@ export const Monsters = [
   ability2: "Night-Adept",
   ability3UnlockLvl: 1,
   ability3: "Forest-Adept",
-  hex: "",
-  id: ""
+  hex: "045C00",
+  id: 144
 },
 {
-  "": 43,
+  "": 47,
   monsterName: "Dark Rabbit",
   portrait: `/MonsterPortraits/Dark Rabbit.png`,
   class: "Beast",
@@ -1342,10 +1342,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Big Bang Shot",
   hex: "C907C1",
-  id: 80
+  id: 92
 },
 {
-  "": 44,
+  "": 48,
   monsterName: "Dark Witch",
   portrait: `/MonsterPortraits/Dark Witch.png`,
   class: "Spirit",
@@ -1370,10 +1370,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Confusion Chaff",
   hex: "E2F9C3",
-  id: 115
+  id: 130
 },
 {
-  "": 45,
+  "": 49,
   monsterName: "Dharma Cannon",
   portrait: `/MonsterPortraits/Dharma Cannon.png`,
   class: "Machine",
@@ -1398,10 +1398,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Snipe Hunter",
   hex: "FF0000",
-  id: 159
+  id: 182
 },
 {
-  "": 46,
+  "": 50,
   monsterName: "Dragon Piper",
   portrait: `/MonsterPortraits/Dragon Piper.png`,
   class: "Spellcaster",
@@ -1416,7 +1416,7 @@ export const Monsters = [
   attackEffect: "Paralysis",
   attackDamageType: "Magical",
   specialUnlockLvl: 1,
-  specialName: "Check Release",
+  specialName: "Dragon Snare",
   specialEffect: "Paralyse All Dragons",
   specialDamageType: "Debuff",
   ability1UnlockLvl: 1,
@@ -1426,10 +1426,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Status Guard",
   hex: "780064",
-  id: 48
+  id: 52
 },
 {
-  "": "",
+  "": 51,
   monsterName: "Dragon Seeker",
   portrait: "",
   class: "Fiend",
@@ -1453,11 +1453,11 @@ export const Monsters = [
   ability2: "Swift",
   ability3UnlockLvl: 10,
   ability3: "Lucky",
-  hex: "",
-  id: ""
+  hex: "0D1400",
+  id: 169
 },
 {
-  "": 47,
+  "": 52,
   monsterName: "Dragon Zombie",
   portrait: `/MonsterPortraits/Dragon Zombie.png`,
   class: ["Fiend", "Dragon"],
@@ -1482,10 +1482,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Super Stamina",
   hex: "402008",
-  id: 133
+  id: 151
 },
 {
-  "": 48,
+  "": 53,
   monsterName: "Dunames Dark Witch",
   portrait: `/MonsterPortraits/Dunames Dark Witch.png`,
   class: "Spirit",
@@ -1510,10 +1510,10 @@ export const Monsters = [
   ability3UnlockLvl: 40,
   ability3: "Status Guard",
   hex: "CCFFFC",
-  id: 124
+  id: 140
 },
 {
-  "": 49,
+  "": 54,
   monsterName: "Dungeon Worm",
   portrait: `/MonsterPortraits/Dungeon Worm.png`,
   class: "Beast",
@@ -1538,10 +1538,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Surprise Attack from Beyond",
   hex: "AE9106",
-  id: 93
+  id: 105
 },
 {
-  "": 50,
+  "": 55,
   monsterName: "Elemental Hero Neos",
   portrait: `/MonsterPortraits/Elemental Hero Neos.png`,
   class: "Warrior",
@@ -1566,10 +1566,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Double Defender",
   hex: "F0F5FB",
-  id: 51
+  id: 58
 },
 {
-  "": 51,
+  "": 56,
   monsterName: "Embodiment of Apophis",
   portrait: `/MonsterPortraits/Embodiment of Apophis.png`,
   class: "Spirit",
@@ -1594,10 +1594,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Fiend's Sanctuary",
   hex: "690034",
-  id: 125
+  id: 141
 },
 {
-  "": 52,
+  "": 57,
   monsterName: "Enchanting Mermaid",
   portrait: `/MonsterPortraits/Enchanting Mermaid.png`,
   class: "Spirit",
@@ -1622,10 +1622,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Status Guard",
   hex: "643684",
-  id: 118
+  id: 134
 },
 {
-  "": 53,
+  "": 58,
   monsterName: "Fairy King Truesdale",
   portrait: `/MonsterPortraits/Fairy King Truesdale.png`,
   class: "Spirit",
@@ -1640,7 +1640,7 @@ export const Monsters = [
   attackEffect: "Undodgeable",
   attackDamageType: "Magical",
   specialUnlockLvl: 25,
-  specialName: "Zombie Energy Infusion",
+  specialName: "Fairy of the Spring",
   specialEffect: "Heal all Party Monsters Status'",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
@@ -1650,10 +1650,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Status Guard",
   hex: "9966CC",
-  id: 117
+  id: 132
 },
 {
-  "": 54,
+  "": 59,
   monsterName: "Fairy's Gift",
   portrait: `/MonsterPortraits/Fairy's Gift.png`,
   class: "Spirit",
@@ -1669,7 +1669,7 @@ export const Monsters = [
   attackDamageType: "Magical",
   specialUnlockLvl: 25,
   specialName: "Healing Grace",
-  specialEffect: "Heal All Spellcasters for 80%",
+  specialEffect: "Heal All Allies for 25% of LP",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
   ability1: "Forest-Adept",
@@ -1678,10 +1678,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Poison Fangs",
   hex: "A0FFA9",
-  id: 111
+  id: 126
 },
 {
-  "": 55,
+  "": 60,
   monsterName: "Feral Imp",
   portrait: `/MonsterPortraits/Feral Imp.png`,
   class: "Fiend",
@@ -1706,10 +1706,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Lucky",
   hex: "00C800",
-  id: 137
+  id: 156
 },
 {
-  "": 56,
+  "": 61,
   monsterName: "Fiend Kraken",
   portrait: `/MonsterPortraits/Fiend Kraken.png`,
   class: "Beast",
@@ -1734,10 +1734,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Synchronized Realm",
   hex: "96B07F",
-  id: 99
+  id: 109
 },
 {
-  "": 57,
+  "": 62,
   monsterName: "Flame Cerebrus",
   portrait: `/MonsterPortraits/Flame Cerebrus.png`,
   class: "Spirit",
@@ -1762,10 +1762,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Ring of Destruction",
   hex: "DB0000",
-  id: 119
+  id: 135
 },
 {
-  "": 58,
+  "": 63,
   monsterName: "Flame Swordsman",
   portrait: `/MonsterPortraits/Flame Swordsman.png`,
   class: "Warrior",
@@ -1790,10 +1790,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "All-Out Attacks",
   hex: "F04000",
-  id: 55
+  id: 62
 },
 {
-  "": 59,
+  "": 64,
   monsterName: "Fortress Whale",
   portrait: `/MonsterPortraits/Fortress Whale.png`,
   class: "Machine",
@@ -1818,10 +1818,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "All-Out Attacks",
   hex: "003CD0",
-  id: 154
+  id: 177
 },
 {
-  "": 60,
+  "": 65,
   monsterName: "Gaia the Dragon Champion",
   portrait: `/MonsterPortraits/Gaia the Dragon Champion.png`,
   class: ["Warrior", "Dragon"],
@@ -1846,10 +1846,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Lucky",
   hex: "2020C8",
-  id: 60
+  id: 69
 },
 {
-  "": 61,
+  "": 66,
   monsterName: "Gaia the Fierce Knight",
   portrait: `/MonsterPortraits/Gaia the Fierce Knight.png`,
   class: "Warrior",
@@ -1874,10 +1874,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Armor",
   hex: "1010C8",
-  id: 59
+  id: 68
 },
 {
-  "": 62,
+  "": 67,
   monsterName: "Gamma The Magnet Warrior",
   portrait: `/MonsterPortraits/Gamma the Magnet Warrior.png`,
   class: "Machine",
@@ -1902,10 +1902,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Astral Barrier",
   hex: "C8C8C8",
-  id: 170
+  id: 193
 },
 {
-  "": 63,
+  "": 68,
   monsterName: "Garoozis",
   portrait: `/MonsterPortraits/Garoozis.png`,
   class: "Warrior",
@@ -1921,7 +1921,7 @@ export const Monsters = [
   attackDamageType: "Artificial",
   specialUnlockLvl: -1,
   specialName: "No Effect",
-  specialEffect: "Increase all Dragon's Attack by 2500",
+  specialEffect: "No Effect",
   specialDamageType: "No Effect",
   ability1UnlockLvl: 1,
   ability1: "Field-Adept",
@@ -1930,10 +1930,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Dragon's Rage",
   hex: "225B07",
-  id: 69
+  id: 78
 },
 {
-  "": 64,
+  "": 69,
   monsterName: "Gate Guardian",
   portrait: `/MonsterPortraits/Gate Guardian.png`,
   class: "Spirit",
@@ -1958,10 +1958,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Status Guard",
   hex: "BA4CD4",
-  id: 110
+  id: 125
 },
 {
-  "": 65,
+  "": 70,
   monsterName: "Gazelle the King of Mythical Beasts",
   portrait: `/MonsterPortraits/Gazelle the King of Mythical Beasts.png`,
   class: "Beast",
@@ -1986,10 +1986,10 @@ export const Monsters = [
   ability3UnlockLvl: 10,
   ability3: "Swift",
   hex: "B34526",
-  id: 82
+  id: 94
 },
 {
-  "": "",
+  "": 71,
   monsterName: "Gearfried the Iron Knight",
   portrait: "",
   class: "Warrior",
@@ -2005,7 +2005,7 @@ export const Monsters = [
   attackDamageType: "No Effect",
   specialUnlockLvl: -1,
   specialName: "No Effect",
-  specialEffect: "",
+  specialEffect: "No Effect",
   specialDamageType: "No Effect",
   ability1UnlockLvl: 1,
   ability1: "Release Restraint",
@@ -2013,11 +2013,11 @@ export const Monsters = [
   ability2: "Armor",
   ability3UnlockLvl: 25,
   ability3: "Ring of Defence",
-  hex: "",
-  id: ""
+  hex: "131311",
+  id: 63
 },
 {
-  "": 66,
+  "": 72,
   monsterName: "Gemini Elf Kachua",
   portrait: `/MonsterPortraits/Gemini Elf 2.png`,
   class: "Spellcaster",
@@ -2042,10 +2042,10 @@ export const Monsters = [
   ability3UnlockLvl: 35,
   ability3: "Status Guard",
   hex: "780033",
-  id: 49
+  id: 54
 },
 {
-  "": 67,
+  "": 73,
   monsterName: "Gemini Elf Lora",
   portrait: `/MonsterPortraits/Gemini Elf 1.png`,
   class: "Spellcaster",
@@ -2070,10 +2070,10 @@ export const Monsters = [
   ability3UnlockLvl: 35,
   ability3: "Status Guard",
   hex: "780033",
-  id: 50
+  id: 55
 },
 {
-  "": 68,
+  "": 74,
   monsterName: "Ghoul with an Appetite",
   portrait: `/MonsterPortraits/Ghoul with an Appetite.png`,
   class: "Fiend",
@@ -2098,10 +2098,10 @@ export const Monsters = [
   ability3UnlockLvl: 10,
   ability3: "Confusion Chaff",
   hex: "3A0933",
-  id: 136
+  id: 154
 },
 {
-  "": 69,
+  "": 75,
   monsterName: "Giant Mech-Soldier",
   portrait: `/MonsterPortraits/Giant Mech-Soldier.png`,
   class: "Machine",
@@ -2126,10 +2126,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Synchronized Realm",
   hex: "571BBC",
-  id: 166
+  id: 189
 },
 {
-  "": 70,
+  "": 76,
   monsterName: "Giant Red Seasnake",
   portrait: `/MonsterPortraits/Giant Red Seasnake.png`,
   class: "Beast",
@@ -2154,7 +2154,7 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Berserk Scales",
   hex: "B232FF",
-  id: 101
+  id: 114
 },
 {
   "": 71,
@@ -2185,7 +2185,7 @@ export const Monsters = [
   id: 120
 },
 {
-  "": "",
+  "": 78,
   monsterName: "Gilford the Lightning",
   portrait: "",
   class: "Warrior",
@@ -2201,7 +2201,7 @@ export const Monsters = [
   attackDamageType: "Elemental",
   specialUnlockLvl: 45,
   specialName: "Warrior of Thunderbolts",
-  specialEffect: "",
+  specialEffect: "AOE Damage++++++",
   specialDamageType: "Elemental",
   ability1UnlockLvl: 1,
   ability1: "Water-Adept",
@@ -2209,11 +2209,11 @@ export const Monsters = [
   ability2: "Paralyzing Potion",
   ability3UnlockLvl: 45,
   ability3: "Status Guard",
-  hex: "",
-  id: ""
+  hex: "A93303",
+  id: 64
 },
 {
-  "": 72,
+  "": 79,
   monsterName: "Giltia the D. Knight",
   portrait: `/MonsterPortraits/Giltia the D. Knight.png`,
   class: "Warrior",
@@ -2229,7 +2229,7 @@ export const Monsters = [
   attackDamageType: "Energy",
   specialUnlockLvl: -1,
   specialName: "No Effect",
-  specialEffect: "Increase all Spellcaster's Attack by 2500",
+  specialEffect: "No Effect",
   specialDamageType: "No Effect",
   ability1UnlockLvl: 1,
   ability1: "Solar-Adept",
@@ -2238,10 +2238,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "United We Stand",
   hex: "CBF6C6",
-  id: 52
+  id: 59
 },
 {
-  "": 73,
+  "": 80,
   monsterName: "Gyakutenno Megami",
   portrait: `/MonsterPortraits/Gyakutenno Megami.png`,
   class: "Spirit",
@@ -2266,10 +2266,10 @@ export const Monsters = [
   ability3UnlockLvl: 35,
   ability3: "Status Guard",
   hex: "FFFFB4",
-  id: 113
+  id: 128
 },
 {
-  "": 74,
+  "": 81,
   monsterName: "Hane-Hane",
   portrait: `/MonsterPortraits/Hane-Hane.png`,
   class: "Spirit",
@@ -2294,10 +2294,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Berserk Scales",
   hex: "DB6D00",
-  id: 112
+  id: 127
 },
 {
-  "": 75,
+  "": 82,
   monsterName: "Harpie Lady Airo",
   portrait: `/MonsterPortraits/Harpie Lady Airo.png`,
   class: "Beast",
@@ -2322,10 +2322,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Solar-Adept",
   hex: "FC258D",
-  id: 104
+  id: 119
 },
 {
-  "": 76,
+  "": 73,
   monsterName: "Harpie Lady Keraino",
   portrait: `/MonsterPortraits/Harpie Lady Keraino.png`,
   class: "Beast",
@@ -2350,10 +2350,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Solar-Adept",
   hex: "FC258D",
-  id: 106
+  id: 121
 },
 {
-  "": 77,
+  "": 84,
   monsterName: "Harpie Lady Ocupete",
   portrait: `/MonsterPortraits/Harpie Lady Ocupete.png`,
   class: "Beast",
@@ -2369,7 +2369,7 @@ export const Monsters = [
   attackDamageType: "Biological",
   specialUnlockLvl: 25,
   specialName: "Triangle Ecstasy Spark",
-  specialEffect: "Combo Attack W/ Harpie Airo & Kerraino",
+  specialEffect: "Combo Attack W/ Harpie Airo & Keraino",
   specialDamageType: "Energy",
   ability1UnlockLvl: 1,
   ability1: "Mountain-Adept",
@@ -2378,10 +2378,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Solar-Adept",
   hex: "FC258D",
-  id: 105
+  id: 120
 },
 {
-  "": 78,
+  "": 85,
   monsterName: "Harpie's Pet Dragon",
   portrait: `/MonsterPortraits/Harpie's Pet Dragon.png`,
   class: "Dragon",
@@ -2406,10 +2406,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Double Defender",
   hex: "FC258D",
-  id: 20
+  id: 21
 },
 {
-  "": 79,
+  "": 86,
   monsterName: "Hercules Beetle",
   portrait: `/MonsterPortraits/Hercules Beetle.png`,
   class: "Beast",
@@ -2434,10 +2434,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Status Guard",
   hex: "167AF0",
-  id: 90
+  id: 102
 },
 {
-  "": 80,
+  "": 87,
   monsterName: "Hitotsu-Me Giant",
   portrait: `/MonsterPortraits/Hitotsu-Me Giant.png`,
   class: "Warrior",
@@ -2462,7 +2462,7 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Durable",
   hex: "2040C8",
-  id: 70
+  id: 79
 },
 {
   "": 81,
@@ -2493,7 +2493,7 @@ export const Monsters = [
   id: 139
 },
 {
-  "": 82,
+  "": 89,
   monsterName: "Humanoid Worm Drake",
   portrait: `/MonsterPortraits/HumanoidWormDrake.png`,
   class: "Beast",
@@ -2518,10 +2518,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Double Defender",
   hex: "80D2B4",
-  id: 98
+  id: 113
 },
 {
-  "": "",
+  "": 90,
   monsterName: "Hungry Burger",
   portrait: "",
   class: "Fiend",
@@ -2537,7 +2537,7 @@ export const Monsters = [
   attackDamageType: "Biological",
   specialUnlockLvl: 20,
   specialName: "Hamburger Recipe",
-  specialEffect: "",
+  specialEffect: "AOE Damage++",
   specialDamageType: "Energy",
   ability1UnlockLvl: 1,
   ability1: "Night-Adept",
@@ -2545,11 +2545,11 @@ export const Monsters = [
   ability2: "Lucky",
   ability3UnlockLvl: 20,
   ability3: "Big Bang Shot",
-  hex: "",
-  id: ""
+  hex: "B7743F",
+  id: 155
 },
 {
-  "": 83,
+  "": 91,
   monsterName: "Hunter Spider",
   portrait: `/MonsterPortraits/Hunter Spider.png`,
   class: "Beast",
@@ -2564,8 +2564,8 @@ export const Monsters = [
   attackEffect: ["Poison", "Paralysis"],
   attackDamageType: "Biological",
   specialUnlockLvl: 20,
-  specialName: "Spiders' Lair",
-  specialEffect: "AOE Slow Down +20",
+  specialName: "Spider Web",
+  specialEffect: "Give all allies Float",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
   ability1: "Forest-Adept",
@@ -2574,10 +2574,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Poison Fangs",
   hex: "39710A",
-  id: 95
+  id: 107
 },
 {
-  "": 84,
+  "": 92,
   monsterName: "Illusionist Faceless Mage",
   portrait: `/MonsterPortraits/Illusionist Faceless Mage.png`,
   class: "Spellcaster",
@@ -2602,10 +2602,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Synchronized Realm",
   hex: "786FFA",
-  id: 39
+  id: 41
 },
 {
-  "": "",
+  "": 93,
   monsterName: "Injection Fairy Lily",
   portrait: "",
   class: "Spellcaster",
@@ -2621,7 +2621,7 @@ export const Monsters = [
   attackDamageType: "Artificial",
   specialUnlockLvl: 25,
   specialName: "Lily's Syringe",
-  specialEffect: "",
+  specialEffect: "AOE Damage w/ Lifesteal",
   specialDamageType: "Magical",
   ability1UnlockLvl: 1,
   ability1: "Weapon Change",
@@ -2629,11 +2629,11 @@ export const Monsters = [
   ability2: "Paralyzing Potion",
   ability3UnlockLvl: 30,
   ability3: "Snipe Hunter",
-  hex: "",
-  id: ""
+  hex: "E7ABA4",
+  id: 56
 },
 {
-  "": 85,
+  "": 94,
   monsterName: "Insect Queen",
   portrait: `/MonsterPortraits/Insect Queen.png`,
   class: "Beast",
@@ -2658,10 +2658,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Super Stamina",
   hex: "5E4E05",
-  id: 87
+  id: 99
 },
 {
-  "": 86,
+  "": 95,
   monsterName: "Invitation to a Dark Sleep",
   portrait: `/MonsterPortraits/Invitation to a Dark Sleep.png`,
   class: "Spellcaster",
@@ -2686,10 +2686,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Astral Barrier",
   hex: "620C55",
-  id: 44
+  id: 47
 },
 {
-  "": "",
+  "": 96,
   monsterName: "Jellyfish",
   portrait: "",
   class: "Beast",
@@ -2705,7 +2705,7 @@ export const Monsters = [
   attackDamageType: "Elemental",
   specialUnlockLvl: -1,
   specialName: "No Effect",
-  specialEffect: "",
+  specialEffect: "No Effect",
   specialDamageType: "No Effect",
   ability1UnlockLvl: 15,
   ability1: "Poison Fangs",
@@ -2713,11 +2713,11 @@ export const Monsters = [
   ability2: "Allure of Darkness",
   ability3UnlockLvl: 15,
   ability3: "Confusion Chaff",
-  hex: "",
-  id: ""
+  hex: "7FB0D7",
+  id: 110
 },
 {
-  "": 87,
+  "": 97,
   monsterName: "Jinzo",
   portrait: `/MonsterPortraits/Jinzo.png`,
   class: "Machine",
@@ -2742,10 +2742,10 @@ export const Monsters = [
   ability3UnlockLvl: 40,
   ability3: "Status Guard",
   hex: "46DF45",
-  id: 167
+  id: 190
 },
 {
-  "": 88,
+  "": 98,
   monsterName: "Judge Man",
   portrait: `/MonsterPortraits/Judge Man.png`,
   class: "Warrior",
@@ -2770,10 +2770,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Armor",
   hex: "0080F0",
-  id: 58
+  id: 67
 },
 {
-  "": 89,
+  "": 99,
   monsterName: "Kairyu-Shin",
   portrait: `/MonsterPortraits/Kairyu-Shin.png`,
   class: "Dragon",
@@ -2798,10 +2798,10 @@ export const Monsters = [
   ability3UnlockLvl: 40,
   ability3: "Status Guard",
   hex: "0064D7",
-  id: 24
+  id: 25
 },
 {
-  "": 90,
+  "": 100,
   monsterName: "Kaiser Dragon",
   portrait: `/MonsterPortraits/Kaiser Dragon.png`,
   class: "Dragon",
@@ -2829,7 +2829,7 @@ export const Monsters = [
   id: 5
 },
 {
-  "": "",
+  "": 101,
   monsterName: "Kaiser Sea Horse",
   portrait: "",
   class: "Spirit",
@@ -2845,7 +2845,7 @@ export const Monsters = [
   attackDamageType: "Elemental",
   specialUnlockLvl: 20,
   specialName: "Emperor Volley",
-  specialEffect: "",
+  specialEffect: "AOE Damage+",
   specialDamageType: "Elemental",
   ability1UnlockLvl: 1,
   ability1: "Water-Adept",
@@ -2853,11 +2853,11 @@ export const Monsters = [
   ability2: "Super Stamina",
   ability3UnlockLvl: 30,
   ability3: "Big Bang Shot",
-  hex: "",
-  id: ""
+  hex: "1D3247",
+  id: 133
 },
 {
-  "": 91,
+  "": 102,
   monsterName: "Kanan the Swordmistress",
   portrait: `/MonsterPortraits/Kanan the Swordmistress.png`,
   class: "Warrior",
@@ -2872,8 +2872,8 @@ export const Monsters = [
   attackEffect: "Warrior-Killer",
   attackDamageType: "Artificial",
   specialUnlockLvl: 25,
-  specialName: "Healing Grace",
-  specialEffect: "Heal All Spirits for 80%",
+  specialName: "Emergency Provisions",
+  specialEffect: "Heals allies for 25% of LP",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
   ability1: "Field-Adept",
@@ -2882,10 +2882,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Bulwark",
   hex: "60FF18",
-  id: 66
+  id: 75
 },
 {
-  "": 92,
+  "": 103,
   monsterName: "Kanikabuto",
   portrait: `/MonsterPortraits/Kanikabuto.png`,
   class: "Beast",
@@ -2910,10 +2910,10 @@ export const Monsters = [
   ability3UnlockLvl: 5,
   ability3: "Super Stamina",
   hex: "00BEB1",
-  id: 102
+  id: 116
 },
 {
-  "": 93,
+  "": 104,
   monsterName: "Kazejin",
   portrait: `/MonsterPortraits/Kazejin.png`,
   class: "Spirit",
@@ -2938,10 +2938,10 @@ export const Monsters = [
   ability3UnlockLvl: 45,
   ability3: "Status Guard",
   hex: "008400",
-  id: 108
+  id: 123
 },
 {
-  "": 94,
+  "": 105,
   monsterName: "King of Yamimakai",
   portrait: `/MonsterPortraits/King of Yamimakai.png`,
   class: "Fiend",
@@ -2966,10 +2966,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Ego Boost",
   hex: "36001F",
-  id: 143
+  id: 162
 },
 {
-  "": "",
+  "": 106,
   monsterName: "Kryuel",
   portrait: "",
   class: "Fiend",
@@ -2985,7 +2985,7 @@ export const Monsters = [
   attackDamageType: "Artificial",
   specialUnlockLvl: 25,
   specialName: "Dark Laser Blast",
-  specialEffect: "",
+  specialEffect: "AOE Damage++",
   specialDamageType: "Energy",
   ability1UnlockLvl: 1,
   ability1: "Night-Adept",
@@ -2993,11 +2993,11 @@ export const Monsters = [
   ability2: "Berserker Soul",
   ability3UnlockLvl: 20,
   ability3: "Soul Release",
-  hex: "",
-  id: ""
+  hex: "510000",
+  id: 174
 },
 {
-  "": 95,
+  "": 107,
   monsterName: "Kuriboh",
   portrait: `/MonsterPortraits/Kuriboh.png`,
   class: "Fiend",
@@ -3022,10 +3022,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Double Defender",
   hex: "163F6C",
-  id: 140
+  id: 159
 },
 {
-  "": 96,
+  "": 108,
   monsterName: "La Jinn the Mystical Genie of the Lamp",
   portrait: `/MonsterPortraits/La Jinn the Mystical Genie of the Lamp.png`,
   class: "Fiend",
@@ -3050,10 +3050,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Synchronized Realm",
   hex: "3F894E",
-  id: 147
+  id: 167
 },
 {
-  "": 97,
+  "": 109,
   monsterName: "Labyrinth Tank",
   portrait: `/MonsterPortraits/Labyrinth Tank.png`,
   class: "Machine",
@@ -3078,10 +3078,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Cyber Armor",
   hex: "3D449A",
-  id: 155
+  id: 178
 },
 {
-  "": 98,
+  "": 110,
   monsterName: "Larvae Moth",
   portrait: `/MonsterPortraits/Larvae Moth.png`,
   class: "Beast",
@@ -3106,10 +3106,10 @@ export const Monsters = [
   ability3UnlockLvl: 10,
   ability3: "Astral Barrier",
   hex: "16C218",
-  id: 91
+  id: 103
 },
 {
-  "": 99,
+  "": 111,
   monsterName: "Launcher Spider",
   portrait: `/MonsterPortraits/Launcher Spider.png`,
   class: "Machine",
@@ -3134,10 +3134,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Big Bang Shot",
   hex: "053900",
-  id: 163
+  id: 186
 },
 {
-  "": 100,
+  "": 112,
   monsterName: "Lava Battleguard",
   portrait: `/MonsterPortraits/Lava Battleguard.png`,
   class: "Warrior",
@@ -3162,10 +3162,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Last Turn",
   hex: "3E4544",
-  id: 56
+  id: 65
 },
 {
-  "": 101,
+  "": 113,
   monsterName: "Lord of D.",
   portrait: `/MonsterPortraits/Lord of D.png`,
   class: "Spellcaster",
@@ -3180,8 +3180,8 @@ export const Monsters = [
   attackEffect: "Blind",
   attackDamageType: "Magical",
   specialUnlockLvl: 25,
-  specialName: "Cyber Energy Shock",
-  specialEffect: "AOE Confusion",
+  specialName: "Flute of Summoning Dragon",
+  specialEffect: "Give all allied Dragons Taunt",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
   ability1: "Night-Adept",
@@ -3190,10 +3190,10 @@ export const Monsters = [
   ability3UnlockLvl: 40,
   ability3: "Status Guard",
   hex: "0E1C55",
-  id: 43
+  id: 46
 },
 {
-  "": 102,
+  "": 114,
   monsterName: "Machine King",
   portrait: `/MonsterPortraits/Machine King.png`,
   class: "Machine",
@@ -3208,7 +3208,7 @@ export const Monsters = [
   attackEffect: "Silence",
   attackDamageType: "Energy",
   specialUnlockLvl: 25,
-  specialName: "Raigeki",
+  specialName: "Limiter Removal",
   specialEffect: "Your party gains 1 AP",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
@@ -3218,10 +3218,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Armor",
   hex: "4356FF",
-  id: 165
+  id: 188
 },
 {
-  "": 103,
+  "": 115,
   monsterName: "Magician of Black Chaos",
   portrait: `/MonsterPortraits/Magician of Black Chaos.png`,
   class: "Spellcaster",
@@ -3246,10 +3246,10 @@ export const Monsters = [
   ability3UnlockLvl: 50,
   ability3: "Status Guard",
   hex: "8C20A0",
-  id: 36
+  id: 38
 },
 {
-  "": 104,
+  "": 116,
   monsterName: "Magician of Faith",
   portrait: `/MonsterPortraits/Magician of Faith.png`,
   class: "Spellcaster",
@@ -3274,10 +3274,10 @@ export const Monsters = [
   ability3UnlockLvl: 5,
   ability3: "Status Guard",
   hex: "921BA3",
-  id: 32
+  id: 34
 },
 {
-  "": 105,
+  "": 117,
   monsterName: "Man-Eater Bug",
   portrait: `/MonsterPortraits/Man-Eater Bug.png`,
   class: "Beast",
@@ -3302,10 +3302,10 @@ export const Monsters = [
   ability3UnlockLvl: 5,
   ability3: "Cyber Armor",
   hex: "618000",
-  id: 94
+  id: 106
 },
 {
-  "": 106,
+  "": 118,
   monsterName: "Mavelus",
   portrait: `/MonsterPortraits/Mavelus.png`,
   class: "Beast",
@@ -3330,10 +3330,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Super Stamina",
   hex: "FF6206",
-  id: 85
+  id: 97
 },
 {
-  "": 107,
+  "": 119,
   monsterName: "Megazowler",
   portrait: `/MonsterPortraits/Megazowler.png`,
   class: "Dragon",
@@ -3358,10 +3358,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Super Stamina",
   hex: "D47637",
-  id: 22
+  id: 23
 },
 {
-  "": 108,
+  "": 120,
   monsterName: "Metalzoa",
   portrait: `/MonsterPortraits/Metalzoa.png`,
   class: ["Machine", "Fiend"],
@@ -3386,10 +3386,10 @@ export const Monsters = [
   ability3UnlockLvl: 35,
   ability3: "Armor",
   hex: "01BEFF",
-  id: 156
+  id: 179
 },
 {
-  "": 109,
+  "": 121,
   monsterName: "Meteor Black Dragon",
   portrait: `/MonsterPortraits/Meteor Black Dragon.png`,
   class: "Dragon",
@@ -3414,10 +3414,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Berserk Scales",
   hex: "E51600",
-  id: 12
+  id: 13
 },
 {
-  "": 110,
+  "": 122,
   monsterName: "Meteor Dragon",
   portrait: `/MonsterPortraits/Meteor Dragon.png`,
   class: "Dragon",
@@ -3442,10 +3442,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Status Guard",
   hex: "F31700",
-  id: 14
+  id: 15
 },
 {
-  "": 111,
+  "": 123,
   monsterName: "Midnight Fiend",
   portrait: `/MonsterPortraits/Midnight Fiend.png`,
   class: "Fiend",
@@ -3470,10 +3470,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Poison Fangs",
   hex: "C6A222",
-  id: 145
+  id: 165
 },
 {
-  "": 112,
+  "": 124,
   monsterName: "Millennium Golem",
   portrait: `/MonsterPortraits/Millennium Golem.png`,
   class: "Spirit",
@@ -3498,10 +3498,10 @@ export const Monsters = [
   ability3UnlockLvl: 40,
   ability3: "Status Guard",
   hex: "8C7B2B",
-  id: 121
+  id: 137
 },
 {
-  "": 113,
+  "": 125,
   monsterName: "Moisture Creature",
   portrait: `/MonsterPortraits/Moisture Creature.png`,
   class: "Spirit",
@@ -3526,10 +3526,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Status Guard",
   hex: "FFFFFF",
-  id: 123
+  id: 139
 },
 {
-  "": 114,
+  "": 126,
   monsterName: "Monster Tamer",
   portrait: `/MonsterPortraits/Monster Tamer.png`,
   class: "Warrior",
@@ -3554,10 +3554,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Closed Forest",
   hex: "DE2406",
-  id: 67
+  id: 76
 },
 {
-  "": "",
+  "": 127,
   monsterName: "Mountain Warrior",
   portrait: "",
   class: "Warrior",
@@ -3572,8 +3572,8 @@ export const Monsters = [
   attackEffect: "No Effect",
   attackDamageType: "Artificial",
   specialUnlockLvl: 20,
-  specialName: "Shield & Sword",
-  specialEffect: "",
+  specialName: "Shield in the Right, Sword in the Left",
+  specialEffect: "Swaps the ATK and DEF for everyone on the field",
   specialDamageType: "Debuff",
   ability1UnlockLvl: 1,
   ability1: "Mountain-Adept",
@@ -3581,11 +3581,11 @@ export const Monsters = [
   ability2: "Pure Power",
   ability3UnlockLvl: 15,
   ability3: "Bulwark",
-  hex: "",
-  id: ""
+  hex: "80A000",
+  id: 83
 },
 {
-  "": 115,
+  "": 128,
   monsterName: "Mystic Horseman",
   portrait: `/MonsterPortraits/Mystic Horseman.png`,
   class: "Warrior",
@@ -3610,10 +3610,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Surprise Attack from Beyond",
   hex: "D06F2A",
-  id: 77
+  id: 88
 },
 {
-  "": 116,
+  "": 129,
   monsterName: "Mystical Beast Serket",
   portrait: `/MonsterPortraits/Mystical Beast Serket.png`,
   class: "Spirit",
@@ -3638,10 +3638,10 @@ export const Monsters = [
   ability3UnlockLvl: 40,
   ability3: "Status Guard",
   hex: "D40051",
-  id: 126
+  id: 142
 },
 {
-  "": 117,
+  "": 130,
   monsterName: "Mystical Elf",
   portrait: `/MonsterPortraits/Mystical Elf.png`,
   class: "Spellcaster",
@@ -3656,8 +3656,8 @@ export const Monsters = [
   attackEffect: "Fiend-Killer",
   attackDamageType: "Magical",
   specialUnlockLvl: 30,
-  specialName: "Healing Grace",
-  specialEffect: "Heal All Warriors for 80%",
+  specialName: "Sacred Gift",
+  specialEffect: "Heals an ally for 75% of LP",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
   ability1: "Defensive Magic",
@@ -3666,10 +3666,10 @@ export const Monsters = [
   ability3UnlockLvl: -1,
   ability3: "No Effect",
   hex: "C8FFC8",
-  id: 29
+  id: 31
 },
 {
-  "": "",
+  "": 131,
   monsterName: "Mystical Sand",
   portrait: "",
   class: "Spellcaster",
@@ -3685,7 +3685,7 @@ export const Monsters = [
   attackDamageType: "Elemental",
   specialUnlockLvl: 25,
   specialName: "Sorcerer's Apprentice",
-  specialEffect: "",
+  specialEffect: "Cures all allies of Negative Status Effects and gives Float",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
   ability1: "Swift",
@@ -3693,11 +3693,11 @@ export const Monsters = [
   ability2: "Control Magic",
   ability3UnlockLvl: 30,
   ability3: "Lucky Chance",
-  hex: "",
-  id: ""
+  hex: "9D2B52",
+  id: 53
 },
 {
-  "": 118,
+  "": 132,
   monsterName: "Neck Hunter",
   portrait: `/MonsterPortraits/Neck Hunter.png`,
   class: "Fiend",
@@ -3722,10 +3722,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Snipe Hunter",
   hex: "5F166D",
-  id: 151
+  id: 172
 },
 {
-  "": 119,
+  "": 133,
   monsterName: "Number 39: Utopia",
   portrait: `/MonsterPortraits/Number 39 - Utopia.png`,
   class: "Warrior",
@@ -3740,7 +3740,7 @@ export const Monsters = [
   attackEffect: ["Waboku", "Magical Hats"],
   attackDamageType: "Artificial",
   specialUnlockLvl: 25,
-  specialName: "Micro Protein Supply",
+  specialName: "King of Wishes",
   specialEffect: "AOE Negate Attack",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
@@ -3750,10 +3750,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Taunt",
   hex: "F2EFF7",
-  id: 79
+  id: 90
 },
 {
-  "": 120,
+  "": 134,
   monsterName: "Obelisk the Tormentor",
   portrait: `/MonsterPortraits/Obelisk the Tormentor.png`,
   class: "God",
@@ -3778,10 +3778,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Limiter Removal",
   hex: "F0F0F0",
-  id: 174
+  id: 201
 },
 {
-  "": "",
+  "": 135,
   monsterName: "Octoberser",
   portrait: "",
   class: "Beast",
@@ -3797,7 +3797,7 @@ export const Monsters = [
   attackDamageType: "Artificial",
   specialUnlockLvl: 25,
   specialName: "Tidal Wave",
-  specialEffect: "",
+  specialEffect: "AOE Damage-",
   specialDamageType: "Elemental",
   ability1UnlockLvl: 1,
   ability1: "Water-Adept",
@@ -3805,11 +3805,11 @@ export const Monsters = [
   ability2: "Reverse Trap",
   ability3UnlockLvl: 15,
   ability3: "Super Stamina",
-  hex: "",
-  id: ""
+  hex: "0286FF",
+  id: 111
 },
 {
-  "": 121,
+  "": 136,
   monsterName: "Orion the Battle King",
   portrait: `/MonsterPortraits/Orion the Battle King.png`,
   class: "Spirit",
@@ -3834,10 +3834,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Reinforcement of the Army",
   hex: "FBF2C4",
-  id: 114
+  id: 129
 },
 {
-  "": 122,
+  "": 137,
   monsterName: "Panther Warrior",
   portrait: `/MonsterPortraits/Panther Warrior.png`,
   class: "Warrior",
@@ -3862,10 +3862,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Lucky",
   hex: "6E1872",
-  id: 76
+  id: 87
 },
 {
-  "": 123,
+  "": 138,
   monsterName: "Parrot Dragon",
   portrait: `/MonsterPortraits/Parrot Dragon.png`,
   class: "Dragon",
@@ -3890,10 +3890,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Big Bang Shot",
   hex: "28F115",
-  id: 18
+  id: 19
 },
 {
-  "": 124,
+  "": 139,
   monsterName: "Penguin Soldier",
   portrait: `/MonsterPortraits/Penguin Soldier.png`,
   class: "Warrior",
@@ -3918,10 +3918,10 @@ export const Monsters = [
   ability3UnlockLvl: 10,
   ability3: "Lucky Chance",
   hex: "B2095A",
-  id: 73
+  id: 82
 },
 {
-  "": 125,
+  "": 140,
   monsterName: "Perfectly Ultimate Great Moth",
   portrait: `/MonsterPortraits/Perfectly Ultimate Great Moth.png`,
   class: "Beast",
@@ -3946,10 +3946,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Super Stamina",
   hex: "0E5B0A",
-  id: 92
+  id: 104
 },
 {
-  "": 126,
+  "": 141,
   monsterName: "Phantom Dewan",
   portrait: `/MonsterPortraits/Phantom Dewan.png`,
   class: "Fiend",
@@ -3974,10 +3974,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Status Guard",
   hex: "00189D",
-  id: 127
+  id: 143
 },
 {
-  "": 127,
+  "": 142,
   monsterName: "Princess of Tsurugi",
   portrait: `/MonsterPortraits/PrincessTsurugi.png`,
   class: "Warrior",
@@ -4002,10 +4002,10 @@ export const Monsters = [
   ability3UnlockLvl: 10,
   ability3: "Swift",
   hex: "F46BA6",
-  id: 65
+  id: 74
 },
 {
-  "": 128,
+  "": 143,
   monsterName: "Pumpking the King of Ghosts",
   portrait: `/MonsterPortraits/Pumpking the King of Ghost.png`,
   class: "Fiend",
@@ -4030,10 +4030,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Super Stamina",
   hex: "804400",
-  id: 134
+  id: 152
 },
 {
-  "": 129,
+  "": 144,
   monsterName: "Queen of Autumn Leaves",
   portrait: `/MonsterPortraits/Queen of Autumn Leaves.png`,
   class: "Spirit",
@@ -4058,10 +4058,10 @@ export const Monsters = [
   ability3UnlockLvl: 35,
   ability3: "Status Guard",
   hex: "A31F00",
-  id: 122
+  id: 138
 },
 {
-  "": 130,
+  "": 145,
   monsterName: "Rabid Horseman",
   portrait: `/MonsterPortraits/Rabid Horseman.png`,
   class: ["Warrior", "Beast"],
@@ -4086,10 +4086,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Surprise Attack from Beyond",
   hex: "D02404",
-  id: 74
+  id: 85
 },
 {
-  "": 131,
+  "": 146,
   monsterName: "Reaper of the Cards",
   portrait: `/MonsterPortraits/Reaper of the Cards.png`,
   class: "Fiend",
@@ -4104,7 +4104,7 @@ export const Monsters = [
   attackEffect: "Mark",
   attackDamageType: "Artificial",
   specialUnlockLvl: 40,
-  specialName: "Celestial Punishment",
+  specialName: "Premature Burial",
   specialEffect: "Revive All Party Monsters",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
@@ -4114,10 +4114,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Soul Release",
   hex: "170051",
-  id: 142
+  id: 161
 },
 {
-  "": 132,
+  "": 147,
   monsterName: "Red-Eyes Black Dragon",
   portrait: `/MonsterPortraits/Red-Eyes Black Dragon.png`,
   class: "Dragon",
@@ -4145,7 +4145,7 @@ export const Monsters = [
   id: 8
 },
 {
-  "": 133,
+  "": 148,
   monsterName: "Red-Eyes Black Metal Dragon",
   portrait: `/MonsterPortraits/Red-Eyes Black Metal Dragon.png`,
   class: ["Machine", "Dragon"],
@@ -4170,10 +4170,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Cyber Armor",
   hex: "620C24",
-  id: 160
+  id: 183
 },
 {
-  "": "",
+  "": 149,
   monsterName: "Relinquished",
   portrait: "",
   class: "Spellcaster",
@@ -4189,7 +4189,7 @@ export const Monsters = [
   attackDamageType: "Magical",
   specialUnlockLvl: 30,
   specialName: "Illusion Black Magic",
-  specialEffect: "",
+  specialEffect: "Copies the Special of the monster it has absorbed",
   specialDamageType: "Biological",
   ability1UnlockLvl: 1,
   ability1: "Sacrifice",
@@ -4197,11 +4197,11 @@ export const Monsters = [
   ability2: "Super Stamina",
   ability3UnlockLvl: 40,
   ability3: "Status Guard",
-  hex: "",
-  id: ""
+  hex: "02405C",
+  id: 42
 },
 {
-  "": 134,
+  "": 150,
   monsterName: "Robotic Knight",
   portrait: `/MonsterPortraits/Robotic Knight.png`,
   class: "Machine",
@@ -4226,10 +4226,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Release Restraint",
   hex: "1C0045",
-  id: 164
+  id: 187
 },
 {
-  "": 135,
+  "": 151,
   monsterName: "Rocket Warrior",
   portrait: `/MonsterPortraits/Rocket Warrior.png`,
   class: "Machine",
@@ -4254,10 +4254,10 @@ export const Monsters = [
   ability3UnlockLvl: 10,
   ability3: "Armor",
   hex: "29CD00",
-  id: 173
+  id: 200
 },
 {
-  "": 136,
+  "": 152,
   monsterName: "Rogue Doll",
   portrait: `/MonsterPortraits/Rogue Doll.png`,
   class: "Spellcaster",
@@ -4282,10 +4282,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Status Guard",
   hex: "C3F5F9",
-  id: 31
+  id: 33
 },
 {
-  "": 137,
+  "": 153,
   monsterName: "Ryu-Kishin Powered",
   portrait: `/MonsterPortraits/Ryu-Kishin Powered.png`,
   class: "Fiend",
@@ -4310,10 +4310,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Cyber Armor",
   hex: "F64087",
-  id: 148
+  id: 168
 },
 {
-  "": 138,
+  "": 154,
   monsterName: "Ryu-Ran",
   portrait: `/MonsterPortraits/Ryu-Ran.png`,
   class: "Dragon",
@@ -4338,10 +4338,10 @@ export const Monsters = [
   ability3UnlockLvl: 40,
   ability3: "Taunt",
   hex: "B53240",
-  id: 19
+  id: 20
 },
 {
-  "": 139,
+  "": 155,
   monsterName: "Saggi the Dark Clown",
   portrait: `/MonsterPortraits/Saggi the Dark Clown.png`,
   class: "Spellcaster",
@@ -4366,10 +4366,10 @@ export const Monsters = [
   ability3UnlockLvl: 10,
   ability3: "Lucky",
   hex: "804080",
-  id: 38
+  id: 40
 },
 {
-  "": 140,
+  "": 156,
   monsterName: "Sanga of the Thunder",
   portrait: `/MonsterPortraits/Sanga the Thunder.png`,
   class: "Spirit",
@@ -4394,10 +4394,10 @@ export const Monsters = [
   ability3UnlockLvl: 45,
   ability3: "Status Guard",
   hex: "978459",
-  id: 107
+  id: 122
 },
 {
-  "": 141,
+  "": 157,
   monsterName: "Sea King Dragon",
   portrait: `/MonsterPortraits/Sea King Dragon.png`,
   class: "Dragon",
@@ -4422,10 +4422,10 @@ export const Monsters = [
   ability3UnlockLvl: 35,
   ability3: "Armor",
   hex: "6428FF",
-  id: 26
+  id: 27
 },
 {
-  "": 142,
+  "": 158,
   monsterName: "Seiyaryu",
   portrait: `/MonsterPortraits/Seiyaryu.png`,
   class: "Dragon",
@@ -4453,7 +4453,7 @@ export const Monsters = [
   id: 3
 },
 {
-  "": 143,
+  "": 159,
   monsterName: "Sengenjin",
   portrait: `/MonsterPortraits/Sengenjin.png`,
   class: "Warrior",
@@ -4478,10 +4478,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Synchronized Realm",
   hex: "9E9300",
-  id: 75
+  id: 86
 },
 {
-  "": 144,
+  "": 160,
   monsterName: "Serpent Night Dragon",
   portrait: `/MonsterPortraits/Serpent Night Dragon.png`,
   class: "Dragon",
@@ -4506,10 +4506,10 @@ export const Monsters = [
   ability3UnlockLvl: 40,
   ability3: "Soul Release",
   hex: "007A80",
-  id: 11
+  id: 12
 },
 {
-  "": 145,
+  "": 161,
   monsterName: "Serpentine Princess",
   portrait: `/MonsterPortraits/Serpentine Princess.png`,
   class: "Beast",
@@ -4524,7 +4524,7 @@ export const Monsters = [
   attackEffect: "Poison",
   attackDamageType: "Magical",
   specialUnlockLvl: 25,
-  specialName: "Forbidden Elements Spell",
+  specialName: "Sebek's Blessing",
   specialEffect: "AOE Super Stamina",
   specialDamageType: "Buff",
   ability1UnlockLvl: 1,
@@ -4534,10 +4534,10 @@ export const Monsters = [
   ability3UnlockLvl: 35,
   ability3: "Status Guard",
   hex: "46A950",
-  id: 97
+  id: 112
 },
 {
-  "": 146,
+  "": 162,
   monsterName: "Shadow Ghoul",
   portrait: `/MonsterPortraits/Shadow Ghoul.png`,
   class: "Fiend",
@@ -4562,10 +4562,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Snipe Hunter",
   hex: "034408",
-  id: 135
+  id: 153
 },
 {
-  "": 147,
+  "": 163,
   monsterName: "Shadow Specter",
   portrait: `/MonsterPortraits/Shadow Specter.png`,
   class: "Fiend",
@@ -4590,10 +4590,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Pure Power",
   hex: "800080",
-  id: 128
+  id: 145
 },
 {
-  "": 148,
+  "": 164,
   monsterName: "Silver Fang",
   portrait: `/MonsterPortraits/Silver Fang.png`,
   class: "Beast",
@@ -4608,7 +4608,7 @@ export const Monsters = [
   attackEffect: "Machine-Killer",
   attackDamageType: "Elemental",
   specialUnlockLvl: 20,
-  specialName: "Turnover Tornado",
+  specialName: "Silver's Cry",
   specialEffect: "Single target damage+++ and lower attack by 1500",
   specialDamageType: "Elemental",
   ability1UnlockLvl: 1,
@@ -4618,10 +4618,10 @@ export const Monsters = [
   ability3UnlockLvl: 5,
   ability3: "Field-Adept",
   hex: "F0F0FA",
-  id: 81
+  id: 93
 },
 {
-  "": 149,
+  "": 165,
   monsterName: "Skelgon",
   portrait: `/MonsterPortraits/Skelgon.png`,
   class: "Fiend",
@@ -4646,10 +4646,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Armor",
   hex: "CBC4C1",
-  id: 130
+  id: 147
 },
 {
-  "": 150,
+  "": 166,
   monsterName: "Skull Knight",
   portrait: `/MonsterPortraits/Skull Knight.png`,
   class: "Spellcaster",
@@ -4674,10 +4674,10 @@ export const Monsters = [
   ability3UnlockLvl: 50,
   ability3: "Status Guard",
   hex: "0A0A0A",
-  id: 40
+  id: 43
 },
 {
-  "": 151,
+  "": 167,
   monsterName: "Slifer the Sky Dragon",
   portrait: `/MonsterPortraits/Slifer the Sky Dragon.png`,
   class: "God",
@@ -4702,10 +4702,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Limiter Removal",
   hex: "F0F0F0",
-  id: 175
+  id: 202
 },
 {
-  "": 152,
+  "": 168,
   monsterName: "Slot Machine",
   portrait: `/MonsterPortraits/Slot Machine.png`,
   class: "Machine",
@@ -4730,10 +4730,10 @@ export const Monsters = [
   ability3UnlockLvl: 37,
   ability3: "Lucky",
   hex: "EFDD5E",
-  id: 162
+  id: 185
 },
 {
-  "": "",
+  "": 169,
   monsterName: "Spike Seadra",
   portrait: "",
   class: "Dragon",
@@ -4749,7 +4749,7 @@ export const Monsters = [
   attackDamageType: "Biological",
   specialUnlockLvl: 30,
   specialName: "Battery Blast",
-  specialEffect: "",
+  specialEffect: "AOE Paralysis",
   specialDamageType: "Debuff",
   ability1UnlockLvl: 1,
   ability1: "Water-Adept",
@@ -4757,11 +4757,11 @@ export const Monsters = [
   ability2: "Paralyzing Potion",
   ability3UnlockLvl: 25,
   ability3: "Berserk Scales",
-  hex: "",
-  id: ""
+  hex: "00BEFF",
+  id: 28
 },
 {
-  "": 153,
+  "": 170,
   monsterName: "Stardust Dragon",
   portrait: `/MonsterPortraits/Stardust Dragon.png`,
   class: "Dragon",
@@ -4789,7 +4789,7 @@ export const Monsters = [
   id: 10
 },
 {
-  "": "",
+  "": 171,
   monsterName: "Stuffed Animal",
   portrait: "",
   class: "Fiend",
@@ -4813,11 +4813,11 @@ export const Monsters = [
   ability2: "Astral Barrier",
   ability3UnlockLvl: 20,
   ability3: "Soul Release",
-  hex: "",
-  id: ""
+  hex: "ECCA36",
+  id: 91
 },
 {
-  "": 154,
+  "": 172,
   monsterName: "Suijin",
   portrait: `/MonsterPortraits/Suijin.png`,
   class: "Spirit",
@@ -4842,10 +4842,10 @@ export const Monsters = [
   ability3UnlockLvl: 45,
   ability3: "Status Guard",
   hex: "014CFF",
-  id: 109
+  id: 124
 },
 {
-  "": 155,
+  "": 173,
   monsterName: "Summoned Skull",
   portrait: `/MonsterPortraits/Summoned Skull.png`,
   class: "Fiend",
@@ -4860,8 +4860,8 @@ export const Monsters = [
   attackEffect: ["Paralysis", "Victimiser"],
   attackDamageType: "Elemental",
   specialUnlockLvl: 30,
-  specialName: "Raigeki",
-  specialEffect: "Reduce all the enemies attack by 1000",
+  specialName: "Majinrai",
+  specialEffect: "AOE Confusion",
   specialDamageType: "Debuff",
   ability1UnlockLvl: 1,
   ability1: "Night-Adept",
@@ -4870,10 +4870,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Offensive Magic",
   hex: "404040",
-  id: 138
+  id: 157
 },
 {
-  "": 156,
+  "": 174,
   monsterName: "Swamp Battleguard",
   portrait: `/MonsterPortraits/Swamp Battleguard.png`,
   class: "Warrior",
@@ -4898,10 +4898,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Last Turn",
   hex: "808000",
-  id: 57
+  id: 66
 },
 {
-  "": 157,
+  "": 175,
   monsterName: "Swordsman from a Foreign Land",
   portrait: `/MonsterPortraits/Swordsman from a Foreign Land.png`,
   class: "Warrior",
@@ -4926,10 +4926,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Snipe Hunter",
   hex: "2100FF",
-  id: 68
+  id: 77
 },
 {
-  "": 158,
+  "": 176,
   monsterName: "Swordstalker",
   portrait: `/MonsterPortraits/Swordstalker.png`,
   class: "Warrior",
@@ -4954,10 +4954,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Ring of Destruction",
   hex: "280315",
-  id: 54
+  id: 61
 },
 {
-  "": "",
+  "": 177,
   monsterName: "Tao the Chanter",
   portrait: "",
   class: "Spellcaster",
@@ -4973,7 +4973,7 @@ export const Monsters = [
   attackDamageType: "Magical",
   specialUnlockLvl: 1,
   specialName: "Forbidden Elements Spell",
-  specialEffect: "",
+  specialEffect: "Reduces all enemy AP by 1",
   specialDamageType: "Debuff",
   ability1UnlockLvl: 1,
   ability1: "Offensive Magic",
@@ -4981,11 +4981,11 @@ export const Monsters = [
   ability2: "Defensive Magic",
   ability3UnlockLvl: 1,
   ability3: "Control Magic",
-  hex: "",
-  id: ""
+  hex: "6020F3",
+  id: 49
 },
 {
-  "": "",
+  "": 178,
   monsterName: "Testudo erat Numen",
   portrait: "",
   class: "Beast",
@@ -5001,7 +5001,7 @@ export const Monsters = [
   attackDamageType: "Elemental",
   specialUnlockLvl: 25,
   specialName: "Temple of the Deep",
-  specialEffect: "",
+  specialEffect: "AOE Damage++ w/ Heal Block",
   specialDamageType: "Divine",
   ability1UnlockLvl: 1,
   ability1: "Water-Adept",
@@ -5009,11 +5009,11 @@ export const Monsters = [
   ability2: "Bulwark",
   ability3UnlockLvl: 20,
   ability3: "Ring of Defence",
-  hex: "",
-  id: ""
+  hex: "FEBFDC",
+  id: 118
 },
 {
-  "": 159,
+  "": 179,
   monsterName: "The Illusory Gentleman",
   portrait: `/MonsterPortraits/The Illusory Gentleman.png`,
   class: "Spellcaster",
@@ -5038,10 +5038,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Double Defender",
   hex: "E5DA26",
-  id: 45
+  id: 48
 },
 {
-  "": 160,
+  "": 180,
   monsterName: "The Snake Hair",
   portrait: `/MonsterPortraits/The Snake Hair.png`,
   class: "Fiend",
@@ -5066,10 +5066,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Paralyzing Potion",
   hex: "104010",
-  id: 131
+  id: 149
 },
 {
-  "": 161,
+  "": 181,
   monsterName: "The Winged Dragon of Ra",
   portrait: `/MonsterPortraits/The Winged Dragon of Ra.png`,
   class: "God",
@@ -5094,10 +5094,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Limiter Removal",
   hex: "F0F0F0",
-  id: 176
+  id: 203
 },
 {
-  "": 162,
+  "": 182,
   monsterName: "Thousand Dragon",
   portrait: `/MonsterPortraits/Thousand Dragon.png`,
   class: "Dragon",
@@ -5122,10 +5122,10 @@ export const Monsters = [
   ability3UnlockLvl: 5,
   ability3: "Super Stamina",
   hex: "D24807",
-  id: 17
+  id: 18
 },
 {
-  "": "",
+  "": 183,
   monsterName: "Three-Headed Geedo",
   portrait: "",
   class: "Fiend",
@@ -5149,11 +5149,11 @@ export const Monsters = [
   ability2: "Control Magic",
   ability3UnlockLvl: 15,
   ability3: "Confusion Chaff",
-  hex: "",
-  id: ""
+  hex: "005B26",
+  id: 173
 },
 {
-  "": 163,
+  "": 184,
   monsterName: "Thunder Dragon",
   portrait: `/MonsterPortraits/Thunder Dragon.png`,
   class: "Dragon",
@@ -5168,8 +5168,8 @@ export const Monsters = [
   attackEffect: "Machine-Killer",
   attackDamageType: "Elemental",
   specialUnlockLvl: 15,
-  specialName: "Battery Blast",
-  specialEffect: "Paralyse 1 enemy",
+  specialName: "Discharge",
+  specialEffect: "Paralysis & Silence on 1 enemy",
   specialDamageType: "Debuff",
   ability1UnlockLvl: 1,
   ability1: "Mountain-Adept",
@@ -5178,10 +5178,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Paralyzing Potion",
   hex: "6DBE02",
-  id: 27
+  id: 29
 },
 {
-  "": "",
+  "": 185,
   monsterName: "Tiger Axe",
   portrait: "",
   class: "Warrior",
@@ -5205,11 +5205,11 @@ export const Monsters = [
   ability2: "Swift",
   ability3UnlockLvl: 25,
   ability3: "Status Guard",
-  hex: "",
-  id: ""
+  hex: "DAF308",
+  id: 84
 },
 {
-  "": 164,
+  "": 186,
   monsterName: "Time Wizard",
   portrait: `/MonsterPortraits/Time Wizard.png`,
   class: "Spellcaster",
@@ -5234,10 +5234,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Status Guard",
   hex: "0080FF",
-  id: 30
+  id: 32
 },
 {
-  "": 165,
+  "": 187,
   monsterName: "Twin-Headed Thunder Dragon",
   portrait: `/MonsterPortraits/Twin-Headed Thunder Dragon.png`,
   class: "Dragon",
@@ -5262,10 +5262,10 @@ export const Monsters = [
   ability3UnlockLvl: 10,
   ability3: "Status Guard",
   hex: "EF0553",
-  id: 28
+  id: 30
 },
 {
-  "": 166,
+  "": 188,
   monsterName: "Two-Headed King Rex",
   portrait: `/MonsterPortraits/Two-Headed King Rex.png`,
   class: "Dragon",
@@ -5290,10 +5290,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Ego Boost",
   hex: "363273",
-  id: 21
+  id: 22
 },
 {
-  "": 167,
+  "": 189,
   monsterName: "Uraby",
   portrait: `/MonsterPortraits/Uraby.png`,
   class: "Dragon",
@@ -5318,10 +5318,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "All-Out Attacks",
   hex: "D49720",
-  id: 23
+  id: 24
 },
 {
-  "": 168,
+  "": 190,
   monsterName: "Valkyrion the Magna Warrior",
   portrait: `/MonsterPortraits/Valkyrion the Magna Warrior.png`,
   class: "Machine",
@@ -5346,10 +5346,10 @@ export const Monsters = [
   ability3UnlockLvl: 1,
   ability3: "Status Guard",
   hex: "C8C8C8",
-  id: 171
+  id: 194
 },
 {
-  "": "",
+  "": 191,
   monsterName: "Vampire Lord",
   portrait: "",
   class: "Fiend",
@@ -5365,7 +5365,7 @@ export const Monsters = [
   attackDamageType: "Artificial",
   specialUnlockLvl: 30,
   specialName: "Apostle of Darkness",
-  specialEffect: "",
+  specialEffect: "AOE Mark",
   specialDamageType: "Energy",
   ability1UnlockLvl: 1,
   ability1: "Night-Adept",
@@ -5373,11 +5373,11 @@ export const Monsters = [
   ability2: "Allure of Darkness",
   ability3UnlockLvl: 25,
   ability3: "Ego Boost",
-  hex: "",
-  id: ""
+  hex: "7C6894",
+  id: 148
 },
 {
-  "": 169,
+  "": 192,
   monsterName: "Water Girl",
   portrait: `/MonsterPortraits/Water Girl.png`,
   class: "Spellcaster",
@@ -5402,10 +5402,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Spirit Barrier",
   hex: "0241FF",
-  id: 47
+  id: 51
 },
 {
-  "": 170,
+  "": 193,
   monsterName: "Wing Eagle",
   portrait: `/MonsterPortraits/Wing Eagle.png`,
   class: "Beast",
@@ -5430,10 +5430,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Surprise Attack from Beyond",
   hex: "0532FF",
-  id: 86
+  id: 98
 },
 {
-  "": 171,
+  "": 194,
   monsterName: "Winged Dragon, Guardian of the Fortress #1",
   portrait: `/MonsterPortraits/Winged Dragon, Guardian of the Fortress 1.png`,
   class: "Dragon",
@@ -5458,10 +5458,10 @@ export const Monsters = [
   ability3UnlockLvl: 25,
   ability3: "Armor",
   hex: "00B4B4",
-  id: 16
+  id: 17
 },
 {
-  "": "",
+  "": 195,
   monsterName: "X-Head Cannon",
   portrait: "",
   class: "Machine",
@@ -5477,7 +5477,7 @@ export const Monsters = [
   attackDamageType: "Artificial",
   specialUnlockLvl: -1,
   specialName: "No Effect",
-  specialEffect: "",
+  specialEffect: "No Effect",
   specialDamageType: "No Effect",
   ability1UnlockLvl: 10,
   ability1: "Armor",
@@ -5485,11 +5485,11 @@ export const Monsters = [
   ability2: "Ego Boost",
   ability3UnlockLvl: 30,
   ability3: "Double Defender",
-  hex: "",
-  id: ""
+  hex: "0D75B3",
+  id: 195
 },
 {
-  "": "",
+  "": 196,
   monsterName: "XYZ-Dragon Cannon",
   portrait: "",
   class: ["Machine", "Dragon"],
@@ -5505,7 +5505,7 @@ export const Monsters = [
   attackDamageType: "Energy",
   specialUnlockLvl: -1,
   specialName: "No Effect",
-  specialEffect: "",
+  specialEffect: "No Effect",
   specialDamageType: "No Effect",
   ability1UnlockLvl: 1,
   ability1: "Triple Attack",
@@ -5513,11 +5513,11 @@ export const Monsters = [
   ability2: "Armor",
   ability3UnlockLvl: 5,
   ability3: "Ring of Destruction",
-  hex: "",
-  id: ""
+  hex: "C8C8C8",
+  id: 198
 },
 {
-  "": "",
+  "": 197,
   monsterName: "Y-Dragon Head",
   portrait: "",
   class: "Machine",
@@ -5533,7 +5533,7 @@ export const Monsters = [
   attackDamageType: "Elemental",
   specialUnlockLvl: -1,
   specialName: "No Effect",
-  specialEffect: "",
+  specialEffect: "No Effect",
   specialDamageType: "No Effect",
   ability1UnlockLvl: 10,
   ability1: "Swift",
@@ -5542,10 +5542,10 @@ export const Monsters = [
   ability3UnlockLvl: 30,
   ability3: "Double Defender",
   hex: "",
-  id: ""
+  id: 196
 },
 {
-  "": "",
+  "": 198,
   monsterName: "Z-Metal Tank",
   portrait: "",
   class: "Machine",
@@ -5569,11 +5569,11 @@ export const Monsters = [
   ability2: "Armor",
   ability3UnlockLvl: 30,
   ability3: "Double Defender",
-  hex: "",
-  id: ""
+  hex: "E6C874",
+  id: 197
 },
 {
-  "": 172,
+  "": 199,
   monsterName: "Zanki",
   portrait: `/MonsterPortraits/Zanki.png`,
   class: "Warrior",
@@ -5598,10 +5598,10 @@ export const Monsters = [
   ability3UnlockLvl: 15,
   ability3: "Armor",
   hex: "0078C8",
-  id: 63
+  id: 72
 },
 {
-  "": 173,
+  "": 200,
   monsterName: "Zarigun",
   portrait: `/MonsterPortraits/Zarigun.png`,
   class: "Beast",
@@ -5626,10 +5626,10 @@ export const Monsters = [
   ability3UnlockLvl: 5,
   ability3: "Lucky",
   hex: "FE1517",
-  id: 103
+  id: 117
 },
 {
-  "": 174,
+  "": 201,
   monsterName: "Zera the Mant",
   portrait: `/MonsterPortraits/Zera the Mant.png`,
   class: "Fiend",
@@ -5654,10 +5654,10 @@ export const Monsters = [
   ability3UnlockLvl: 45,
   ability3: "Status Guard",
   hex: "008080",
-  id: 149
+  id: 170
 },
 {
-  "": 175,
+  "": 202,
   monsterName: "Zoa",
   portrait: `/MonsterPortraits/Zoa.png`,
   class: "Fiend",
@@ -5682,10 +5682,10 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Soul Release",
   hex: "030AAB",
-  id: 150
+  id: 171
 },
 {
-  "": 176,
+  "": 203,
   monsterName: "Zombie Warrior",
   portrait: `/MonsterPortraits/Zombie Warrior.png`,
   class: "Fiend",
@@ -5710,5 +5710,5 @@ export const Monsters = [
   ability3UnlockLvl: 20,
   ability3: "Bulwark",
   hex: "303050",
-  id: 129
+  id: 146
 }]
