@@ -16,6 +16,19 @@ export const glossaryEntries = [
         definition: 'A monster ability that boosts attack by 1000 for each negative status effect on the monster!',
     },
     {
+        id: 'all-out-charge',
+        term: 'All-Out Charge',
+        definition: 'Boosts the attack of the whole team by 1500 when both other allies are Machines.',
+    },
+    {
+        term: 'Anti-Air Cannon',
+        definition: 'Shoots enemy flying movement types within range and lowers the LP of the target team by 70%.',
+    },
+    {
+        term: 'Anti-Ground Cannon',
+        definition: 'Shoots enemy walking movement types within range and lowers the LP of the target team by 70%.',
+    },
+    {
         term: 'AP/Action Points',
         definition: 'This is the number of actions a monster can take in battle. Action points decrease when using the following commands: Attack, Special, Item, and Guard.',
     },
@@ -40,12 +53,17 @@ export const glossaryEntries = [
         definition: 'The attack value of the monster. This determines how much damage the monster will do with attacks. The formula divides the monsters attack by 100 and adds some level of random variation.',
     },
     {
+        id: 'attack-the-moon!',
+        term: 'Attack The Moon!',
+        definition: 'disables all adept abilities for all monsters.',
+    },
+    {
         term: 'Bases/Towns/Forts/Castles',
         definition: 'Key locations on the overworld maps that marshalls capture or defend. Equipment can be built at these locations.',
     },
     {
         term: 'Barricade',
-        definition: 'Equipment that boosts the stats of monsters within a base.',
+        definition: 'Boosts the attack and defense of defending teams by 500.',
     },
     {
         id: 'black-rose-gale',
@@ -73,6 +91,11 @@ export const glossaryEntries = [
         definition: 'A monster ability that boosts the Attack stat of the monster with this ability by 1000 but applies the confusion status effect to the monster.',
     },
     {
+        id: 'big-bang-shot',
+        term: 'Big Bang Shot',
+        definition: 'A monster ability that allows a monster to ignore Guard and Taunt.',
+    },
+    {
         id: 'blind',
         term: 'Blind',
         definition: 'Negative status effect that increases the chance the afflicted monster will miss a non-combo special attack.',
@@ -81,10 +104,6 @@ export const glossaryEntries = [
         id: 'bulwark',
         term: 'Bulwark',
         definition: 'A monster ability that boosts the defense stat by 50%.',
-    },
-    {
-        term: 'Cannons',
-        definition: 'Equipment that can be built at a base that will attack either Walking or Flying foes based on what kind of cannon is built; Anti-Ground or Anti-Air cannons, respectively.',
     },
     {
         term: 'Card Destruction',
@@ -106,6 +125,11 @@ export const glossaryEntries = [
     {
         term: 'Cloning',
         definition: 'Marshall ability that copies the first ability of an enemy marshall.',
+    },
+    {
+        id: 'closed-forest',
+        term: 'Closed Forest',
+        definition: 'Boosts the attack of the whole team by 1500 when both other allies are beasts.',
     },
     {
         term: 'Code Hack',
@@ -157,9 +181,19 @@ export const glossaryEntries = [
         definition: 'Marshall ability that avoids all cannons fire if every monster is the Walking movement type.',
     },
     {
+        id: 'double-defender',
+        term: 'Double Defender',
+        definition: 'A monster ability that allows the monster to take an attack for an ally below 33% LP once per battle!',
+    },
+    {
         id: 'drain-touch',
         term: 'Drain Touch',
         definition: 'Augments only basic attacks to allow a monster to take away the item uses of the enemy monster, starting from top item in the inventory to the bottom. If guarding before attacking, boosts drain chance to 100%.',
+    },
+    {
+        id: "dragon's-rage",
+        term: "Dragon's Rage",
+        definition: 'Boosts the attack of the whole team by 1500 when both other allies are dragons.',
     },
     {
         id: 'dragon-killer',
@@ -177,6 +211,11 @@ export const glossaryEntries = [
         definition: 'Marshall ability that prevents your opponent from using Magic Items.',
     },
     {
+        id: 'ego-boost',
+        term: 'Ego Boost',
+        definition: 'A monster ability that boosts attack by 500 each time it is attacked!',
+    },
+    {
         term: 'Equipment',
         definition: 'Gear that can be built onto a base in the overworld to assist the player or enemy with stats, healing, or defensive cannons.',
     },
@@ -192,6 +231,11 @@ export const glossaryEntries = [
         definition: 'Augments only basic attacks to deal more damage to the Fiend monster class.',
     },
     {
+        id: "fiend's-sanctuary",
+        term: "Fiend's Sanctuary",
+        definition: 'Boosts the attack of the whole team by 1500 when both other allies are Fiends.',
+    },
+    {
         id: 'forest-adept',
         term: 'Forest-Adept',
         definition: 'A monster ability that boosts monster stats in Forest battlefields. Boosted stats: Atk+500, DEF+500, Speed-10, Luck+10.',
@@ -202,7 +246,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Healer (Equipment)',
-        definition: 'Equipment that boosts the passive healing amount that a monster receives when in a base.',
+        definition: 'Garrisoned monsters heal faster & enables the HEALING command. Can spend gold to heal quicker.',
     },
     {
         term: 'Healer (Marshall Ability)',
@@ -335,13 +379,18 @@ export const glossaryEntries = [
         definition: 'A monster ability that boosts attack by 50%.'
     },
     {
-        term: 'Resupply',
-        definition: 'Equipment that allows you to refresh item uses for your monsters at the cost of gold.',
+        term: 'Supply Unit',
+        definition: 'Enables the REPLENISH command. Allows you to spend gold to restore the use of items.',
     },
     {
         id: 'release-restraint',
         term: 'Release Restraint',
         definition: 'A monster ability that allows the monster to equip any non-monster specific equip.',
+    },
+    {
+        id: 'reinforcement-of-the-army',
+        term: 'Reinforcement of the Army',
+        definition: 'Boosts the attack of the whole team by 1500 when both other allies are Warriors.',
     },
     {
         id: 'reverse-trap',
@@ -352,6 +401,11 @@ export const glossaryEntries = [
         id: 'ring-of-defence',
         term: 'Ring of Defence',
         definition: 'A monster ability that prevents the monster stats from being lowered.',
+    },
+    {
+        id: 'ring-of-destruction',
+        term: 'Ring of Destruction',
+        definition: 'A monster ability that guarantees critical hits when the enemy is below 20% LP!',
     },
     {
         id: 'sacrifice',
@@ -372,6 +426,11 @@ export const glossaryEntries = [
         id: 'soul-release',
         term: 'Soul Release',
         definition: 'A monster ability that prevents your opponent from reviving monsters!',
+    },
+    {
+        id: 'snatch-steal',
+        term: 'Snatch Steal',
+        definition: 'Earns gold for every monster this monster defeats!',
     },
     {
         id: 'snipe-hunter',
@@ -399,6 +458,11 @@ export const glossaryEntries = [
         definition: 'Augments only basic attacks to deal more damage to the Spellcaster monster class.',
     },
     {
+        id: 'spirit-barrier',
+        term: 'Spirit Barrier',
+        definition: 'Boosts the attack of the whole team by 1500 when both other allies are Spirits.',
+    },
+    {
         id: 'spirit-killer',
         aliases: ['Spirit-Killer 2'],
         term: 'Spirit-Killer',
@@ -412,6 +476,10 @@ export const glossaryEntries = [
         id: 'status-guard',
         term: 'Status Guard',
         definition: 'A monster ability that prevents any negative status effects from afflicting the monster with this ability.',
+    },
+    {
+        term: 'Superdreadnaught Rail Cannon Gustav Max',
+        definition: 'Three barrels in one! Each starts ready and reloads separately. Shots lower target team LP by 70% of max LP. Unaffected by Watch tower.',
     },
     {
         id: 'super-stamina-ability',
@@ -443,6 +511,12 @@ export const glossaryEntries = [
         definition: 'Marshall ability that avoids all cannon fire every monster has the Flying movement type.',
     },
     {
+        id: 'taunt-ability',
+        aliases: ['Taunt'],
+        term: 'Taunt (Ability)',
+        definition: 'A monster ability that has a 33% chance to Taunt the enemy when attacked',
+    },
+    {
         term: 'The Engineer',
         definition: 'Marshall ability that prevents the enemy team from using special attacks.',
     },
@@ -457,7 +531,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Trade Union',
-        definition: 'Equipment that unlocks the use of the trader in a base to buy items.',
+        definition: 'The trader is always open at the base.',
     },
     {
         id: 'triple-attack',
@@ -468,6 +542,11 @@ export const glossaryEntries = [
         id: 'undodgeable',
         term: 'Undodgeable',
         definition: 'Augments only basic attacks to never miss their target.',
+    },
+    {
+        id: 'united-we-stand',
+        term: 'United We Stand',
+        definition: 'Boosts the attack of the whole team by 1500 when both other allies are spellcasters.',
     },
     {
         term: 'Waboku',
@@ -490,8 +569,8 @@ export const glossaryEntries = [
         definition: 'A monster ability that boosts monster stats in Water battlefields. Boosted stats: Atk+500, DEF+500, AP+1, Speed-30.',
     },
     {
-        term: 'Watchtower',
-        definition: 'Equipment that doubles the effective range of cannons built at a base.',
+        term: 'Watch Tower',
+        definition: 'Doubles the effective range of a cannon also built in the base. Does not apply to Gustav Max.',
     },
     {
         id: 'weapon-change',
@@ -513,7 +592,7 @@ const glossaryCategoryDefinitions = [
     {
         id: 'equipment-types',
         title: 'Equipment Types',
-        terms: ['Barricade', 'Cannons', 'Healer (Equipment)', 'Resupply', 'Trade Union', 'Watchtower'],
+        terms: ['Anti-Air Cannon', 'Anti-Ground Cannon', 'Barricade', 'Healer (Equipment)', 'Resupply', 'Trade Union', 'Watch Tower'],
     },
     {
         id: 'battle-terms',
@@ -544,15 +623,17 @@ const glossaryCategoryDefinitions = [
         id: 'monster-abilities',
         title: 'Monster Abilities',
         terms: [
-            'Allure of Darkness', 'All-Out Attacks', 'Armor', 'Astral Barrier', 'Berserker Soul', 'Berserk Scales', 
-            'Black Rose Gale', 'Bulwark', 'Castle-Adept', 'Confusion Chaff', 'Control Magic', 'Cyber Armor',
-            'Defensive Magic', 'Durable', 'Field-Adept', 'Forest-Adept', 'Limiter Removal', 
-            'Lucky', 'Lucky Chance', 'Mountain-Adept',
-            'Night-Adept', 'Offensive Magic', 'Paralyzing Potion', 'Poison Fangs', 'Pure Power', 
-            'Release Restraint', 'Reverse Trap', 
-            'Ring of Defence', 'Sacrifice', 'Slime Reborn', 'Snipe Hunter', 'Solar-Adept', 
-            'Soul Release', 'Status Guard', 'Super Stamina (Ability)', 'Swift', 'Synchronized Realm',
-            'Toon Kingdom', 'Triple Attack', 'Wasteland-Adept', 'Water-Adept', 'Weapon Change',
+            'Allure of Darkness', 'All-Out Attacks', 'All-Out Charge', 'Armor', 
+            'Astral Barrier', 'Attack The Moon!', 'Berserker Soul', 'Berserk Scales', 
+            'Big Bang Shot', 'Black Rose Gale', 'Bulwark', 'Castle-Adept', 'Closed Forest', 'Confusion Chaff', 
+            'Control Magic', 'Cyber Armor', 'Defensive Magic', "Dragon's Rage", 'Double Defender', 
+            'Durable', 'Ego Boost', 'Field-Adept', "Fiend's Sanctuary", 'Forest-Adept', 'Limiter Removal', 
+            'Lucky', 'Lucky Chance', 'Mountain-Adept', 'Night-Adept', 'Offensive Magic', 'Paralyzing Potion', 
+            'Poison Fangs', 'Pure Power', 'Reinforcement of the Army', 'Release Restraint', 'Reverse Trap', 
+            'Ring of Defence', 'Ring of Destruction', 'Sacrifice', 'Slime Reborn', 'Snatch Steal', 'Snipe Hunter', 
+            'Solar-Adept', 'Soul Release', 'Spirit Barrier', 'Status Guard', 'Super Stamina (Ability)', 'Swift', 
+            'Synchronized Realm', 'Taunt (Ability)','Toon Kingdom', 'Triple Attack', 
+            'United We Stand', 'Wasteland-Adept', 'Water-Adept', 'Weapon Change',
         ],
     },
 ];
