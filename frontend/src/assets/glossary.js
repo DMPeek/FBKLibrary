@@ -39,6 +39,10 @@ export const glossaryEntries = [
         definition: 'Augments basic attacks to have a 25% chance to decrease enemy AP by 1.',
     },
     {
+        term: 'Arcane Barrier',
+        definition: 'A spellcaster gives all your monsters Magical Hats! Requires level 5.',
+    },
+    {
         id: 'armor',
         term: 'Armor',
         definition: 'A monster ability that reduces damage taken by the enemy monster basic attacks and special attacks by 20%.',
@@ -69,6 +73,10 @@ export const glossaryEntries = [
         id: 'black-rose-gale',
         term: 'Black Rose Gale',
         definition: 'A monster ability that deals aoe explosion damage to all enemies when the monster dies',
+    },
+    {
+        term: 'Blue Medicine',
+        definition: 'Heals a monster for 33% of max LP!',
     },
     {
         term: 'Battle Arts Effect',
@@ -123,6 +131,10 @@ export const glossaryEntries = [
         definition: 'This is the typing of the monster. It determines what equips the monster can use, as well as what weaknesses it has.',
     },
     {
+        term: 'Clockwork Night',
+        definition: 'Changes the time of day to Night. Requires level 10.',
+    },
+    {
         term: 'Cloning',
         definition: 'Marshall ability that copies the first ability of an enemy marshall.',
     },
@@ -159,6 +171,14 @@ export const glossaryEntries = [
         definition: 'A monster ability that allows for use of the control school of magic.',
     },
     {
+        term: 'Core Overclock',
+        definition: 'All machine monsters gain Haste! Requires level 5.',
+    },
+    {
+        term: 'Crush Card Virus',
+        definition: 'Every status has a chance, rolled separately, to affect one enemy! Requires level 10',
+    },
+    {
         id: 'cyber-armor',
         term: 'Cyber Armor',
         definition: 'A monster ability that prevents the monster from being critically hit!',
@@ -171,6 +191,14 @@ export const glossaryEntries = [
         id: 'defensive-magic',
         term: 'Defensive Magic',
         definition: 'A monster ability that allows for use of the defensive school of magic.',
+    },
+    {
+        term: 'Dian Keto the Cure Master',
+        definition: 'Heals the entire team for Max LP and cures all statuses! Requires level 20.',
+    },
+    {
+        term: 'Dice Try!',
+        definition: 'Summon a random monster to your side! Including Gods!',
     },
     {
         term: 'Discount',
@@ -207,6 +235,10 @@ export const glossaryEntries = [
         definition: 'A monster ability that boosts the LP of a monster by 15%',
     },
     {
+        term: 'Dust Tornado',
+        definition: 'A random foe loses the use of one of its items! Requires level 5.',
+    },
+    {
         term: 'Enemy Controller',
         definition: 'Marshall ability that prevents your opponent from using Magic Items.',
     },
@@ -236,9 +268,25 @@ export const glossaryEntries = [
         definition: 'Boosts the attack of the whole team by 1500 when both other allies are Fiends.',
     },
     {
+        term: 'Forest',
+        definition: 'The battlefield becomes a Forest! Forest-Adepts gain their bonus! Requires level 10.',
+    },
+    {
         id: 'forest-adept',
         term: 'Forest-Adept',
         definition: 'A monster ability that boosts monster stats in Forest battlefields. Boosted stats: Atk+500, DEF+500, Speed-10, Luck+10.',
+    },
+    {
+        term: 'Fusion Gate',
+        definition: 'Allows you to fuse monsters multiple times! Requires level 20.',
+    },
+    {
+        term: 'Giant Trunade',
+        definition: 'All your monsters lose every status & gain Float! Requires level 20.',
+    },
+    {
+        term: "Goblin's Secret Remedy",
+        definition: 'Heals all statuses of the entire party!',
     },
     {
         term: 'GT/Growth Tree',
@@ -269,9 +317,21 @@ export const glossaryEntries = [
         definition: 'Consumables that a monster can bring into combat for healing or other various effects. Items can also be permanent stat boosts instead of a consumable; such as Legendary Sword.',
     },
     {
+        term: 'Invigoration',
+        definition: 'Gives Super Stamina to the entire team!',
+    },
+    {
+        term: 'Just Desserts',
+        definition: 'Gives all Fiends Riposte! Requires level 5.',
+    },
+    {
         id: 'last-turn',
         term: 'Last Turn',
         definition: 'A monster ability that doubles the stats of a monster when it is the last one alive or alone!',
+    },
+    {
+        term: 'Light Barrier',
+        definition: 'A Spirit gives all your monsters Waboku! Requires level 5.',
     },
     {
         id: 'limiter-removal',
@@ -299,6 +359,10 @@ export const glossaryEntries = [
         definition: 'Augments only basic attacks to deal more damage to the Machine monster class.',
     },
     {
+        term: 'Mage Power',
+        definition: 'All Spellcasters gain 1500 attack but are Silenced! Requires level 5.',
+    },
+    {
         term: 'Magic Craft',
         definition: 'Marshall ability that adds Magic Craft 1000 to all monsters on the team.',
     },
@@ -317,6 +381,18 @@ export const glossaryEntries = [
     {
         term: 'Master of the Egyptian Gods',
         definition: 'Marshall ability that permits the use of items that summon the Egyptian Gods.',
+    },
+    {
+        term: 'Monster Reborn',
+        definition: 'Revives one monster at 50% LP! Requires level 5.',
+    },
+    {
+        term: 'Monster Recovery',
+        definition: 'Revives all fallen allies at 50% LP! Requires level 20.',
+    },
+    {
+        term: 'Mountain',
+        definition: 'The battlefield becomes a Mountain! Mountain-Adepts gain their bonus! Requires level 10.',
     },
     {
         id: 'mountain-adept',
@@ -371,6 +447,14 @@ export const glossaryEntries = [
         definition: 'A monster ability that has a 33% chance to poison the enemy when attacked.',
     },
     {
+        term: 'Polymerization',
+        definition: 'Combine two or three monsters into a fusion monster! Requires level 5.',
+    },
+    {
+        term: 'Power of Nature',
+        definition: 'All spirits gain 1 AP and 250 attack! Requires level 5.',
+    },
+    {
         term: 'Pride of the Weak',
         definition: 'Marshall ability that automatically rematches the opponent if the fight is not finished.',
     },
@@ -383,14 +467,26 @@ export const glossaryEntries = [
         definition: 'Enables the REPLENISH command. Allows you to spend gold to restore the use of items.',
     },
     {
-        id: 'release-restraint',
-        term: 'Release Restraint',
-        definition: 'A monster ability that allows the monster to equip any non-monster specific equip.',
+        term: 'Red Medicine',
+        definition: 'Heals one ally for 100% of LP!',
     },
     {
         id: 'reinforcement-of-the-army',
         term: 'Reinforcement of the Army',
         definition: 'Boosts the attack of the whole team by 1500 when both other allies are Warriors.',
+    },
+    {
+        id: 'release-restraint',
+        term: 'Release Restraint',
+        definition: 'A monster ability that allows the monster to equip any non-monster specific equip.',
+    },
+    {
+        term: 'Reliable Guardian',
+        definition: 'A Warrior grants the entire team Negate Attack! Requires level 5.',
+    },
+    {
+        term: 'Reload',
+        definition: 'Grants 1 AP to the entire party! Requires level 5.',
     },
     {
         id: 'reverse-trap',
@@ -408,9 +504,17 @@ export const glossaryEntries = [
         definition: 'A monster ability that guarantees critical hits when the enemy is below 20% LP!',
     },
     {
+        term: 'Rising Fire',
+        definition: 'Changes the time of day to Day. Requires level 10.',
+    },
+    {
         id: 'sacrifice',
         term: 'Sacrifice',
         definition: 'A monster ability that randomly takes the stats of an opposing monster at the start of battle.',
+    },
+    {
+        term: 'Shield & Sword',
+        definition: 'Swaps the Attack and Defense stats of all monsters! Requires level 10.',
     },
     {
         id: 'slime-reborn',
@@ -421,6 +525,10 @@ export const glossaryEntries = [
         id: 'slow',
         term: 'Slow',
         definition: 'Augments basic attacks to increase enemy speed by 20 (this is bad for the enemy).',
+    },
+    {
+        term: 'Sogen',
+        definition: 'The battlefield becomes a Field! Field-Adepts gain their bonus! Requires level 10.',
     },
     {
         id: 'soul-release',
@@ -469,6 +577,10 @@ export const glossaryEntries = [
         definition: 'Augments only basic attacks to deal more damage to the Spirit monster class.',
     },
     {
+        term: 'Stamping Destruction',
+        definition: 'A Dragon removes all positive status effects from the enemy team! Requires level 5.',
+    },
+    {
         term: 'Status Effects',
         definition: 'Positive or negative effects given to a monster that have a chance to be removed each turn.',
     },
@@ -480,6 +592,10 @@ export const glossaryEntries = [
     {
         term: 'Superdreadnaught Rail Cannon Gustav Max',
         definition: 'Three barrels in one! Each starts ready and reloads separately. Shots lower target team LP by 70% of max LP. Unaffected by Watch tower.',
+    },
+    {
+        term: 'Super Rejuvenation',
+        definition: 'All Dragons gain Super Stamina & 500 attack! Requires level 5.',
     },
     {
         id: 'super-stamina-ability',
@@ -525,6 +641,10 @@ export const glossaryEntries = [
         definition: 'Marshall ability that only allows duels to happen from the leader of a campaign (Yugi/Kaiba/Joey in their respective campaigns).',
     },
     {
+        term: 'Time Roulette',
+        definition: 'Every monster is paralyzed, even through Status Guard & all speeds become equal!',
+    },
+    {
         id: 'Toon Kingdom',
         term: 'Toon Kingdom',
         definition: 'A monster ability that allows basic attacks to reduce the enemy max LP by 50% of damage dealt',
@@ -537,6 +657,10 @@ export const glossaryEntries = [
         id: 'triple-attack',
         term: 'Triple Attack',
         definition: 'A monster ability that allows for three attacks at once!',
+    },
+    {
+        term: 'Umi',
+        definition: 'The battlefield becomes an Ocean! Water-Adepts gain their bonus! Requires level 10.',
     },
     {
         id: 'undodgeable',
@@ -559,6 +683,10 @@ export const glossaryEntries = [
         definition: 'Augments only basic attacks to deal more damage to the Warrior monster class.',
     },
     {
+        term: 'Wasteland',
+        definition: 'The battlefield becomes a Wasteland! Wasteland-Adepts gain their bonus! Requires level 10.',
+    },
+    {
         id: 'wasteland-adept',
         term: 'Wasteland-Adept',
         definition: 'A monster ability that boosts monster stats in Wasteland battlefields. Boosted stats: AP+2, Luck+5',
@@ -576,6 +704,10 @@ export const glossaryEntries = [
         id: 'weapon-change',
         term: 'Weapon Change',
         definition: 'A monster ability that uses the defence of the monster as its attack in battle!',
+    },
+    {
+        term: "Wild Nature's Release",
+        definition: 'A Beast applies Mark & Slow to one enemy! Requires level 5.',
     },
 ];
 
@@ -595,28 +727,59 @@ const glossaryCategoryDefinitions = [
         terms: ['Anti-Air Cannon', 'Anti-Ground Cannon', 'Barricade', 'Healer (Equipment)', 'Resupply', 'Trade Union', 'Watch Tower'],
     },
     {
+        id: 'healing-and-revival-items',
+        title: 'Healing & Revival Items',
+        terms: [
+            'Blue Medicine', 'Dian Keto the Cure Master', "Goblin's Secret Remedy", 'Monster Reborn',
+            'Monster Recovery', 'Red Medicine',
+        ],
+    },
+    {
+        id: 'consumables',
+        title: 'Consumables',
+        terms: [
+            'Clockwork Night', 'Crush Card Virus', 'Dice Try!', 'Dust Tornado', 'Forest', 'Fusion Gate',
+            'Giant Trunade', 'Invigoration', 'Mountain', 'Polymerization', 'Reload', 'Rising Fire',
+            'Sword & Shield', 'Sogen', 'Time Roulette', 'Umi', 'Wasteland',
+        ],
+    },
+    {
+        id: 'class-consumables',
+        title: 'Consumables',
+        terms: [
+            'Arcane Barrier', 'Core Overclock', 'Just Desserts', 'Light Barrier', 'Mage Power',
+            'Power of Nature', 'Reliable Guardian', 'Stamping Destruction', 'Super Rejuvenation',
+            "Wild Nature's Release",
+        ],
+    },
+    {
+        id: 'offense-magic',
+        title: 'Offense Magic',
+        terms: [
+            
+        ],
+    },
+    {
+        id: 'defense-magic',
+        title: 'Defense Magic',
+        terms: [
+            
+        ],
+    },
+    {
+        id: 'control-magic',
+        title: 'Control Magic',
+        terms: [
+            
+        ],
+    },
+    {
         id: 'battle-terms',
         title: 'Battle Terms',
         terms: [
             'AP-Drain', 'Battle Arts Effect', 'Beast-Killer', 'Drain Touch', 'Dragon-Killer',
             'Fiend-Killer', 'Machine-Killer', 'Slow', 'Spellcaster-Killer', 'Spirit-Killer',
             'Undodgeable', 'Warrior-Killer',
-        ],
-    },
-    {
-        id: 'status-effects',
-        title: 'Status Effects',
-        terms: ['Blind', 'Confusion', 'Magical Hats', 'Negate Attack', 
-            'Paralysis', 'Poison', 'Super Stamina (Status)', 'Waboku'],
-    },
-    {
-        id: 'marshall-abilities',
-        title: 'Marshall Abilities',
-        terms: ['Card Destruction', 'Card of Sanctity', 'Code Hack', 'Comic Hand', 
-            'Constructor', 'Discount', 'Dodge Roll', 'Enemy Controller', 
-            'Healer (Marshall Ability)', 'Heart of the Underdog', 'Hope for Escape', 
-            'Magic Craft', 'Magicalibra', 'Master of the Egyptian Gods', 'Navy', 
-            'Parasite Paracide', 'Pride of the Weak', 'Take Flight', 'The Engineer', 'The True Name', 
         ],
     },
     {
@@ -635,6 +798,22 @@ const glossaryCategoryDefinitions = [
             'Synchronized Realm', 'Taunt (Ability)','Toon Kingdom', 'Triple Attack', 
             'United We Stand', 'Wasteland-Adept', 'Water-Adept', 'Weapon Change',
         ],
+    },
+    {
+        id: 'marshall-abilities',
+        title: 'Marshall Abilities',
+        terms: ['Card Destruction', 'Card of Sanctity', 'Code Hack', 'Comic Hand', 
+            'Constructor', 'Discount', 'Dodge Roll', 'Enemy Controller', 
+            'Healer (Marshall Ability)', 'Heart of the Underdog', 'Hope for Escape', 
+            'Magic Craft', 'Magicalibra', 'Master of the Egyptian Gods', 'Navy', 
+            'Parasite Paracide', 'Pride of the Weak', 'Take Flight', 'The Engineer', 'The True Name', 
+        ],
+    },
+    {
+        id: 'status-effects',
+        title: 'Status Effects',
+        terms: ['Blind', 'Confusion', 'Magical Hats', 'Negate Attack', 
+            'Paralysis', 'Poison', 'Super Stamina (Status)', 'Waboku'],
     },
 ];
 
