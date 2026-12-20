@@ -709,6 +709,232 @@ export const glossaryEntries = [
         term: "Wild Nature's Release",
         definition: 'A Beast applies Mark & Slow to one enemy! Requires level 5.',
     },
+    //I fuggin quit sorting them alphabeticaly from here so kick rocks
+    {
+        term: 'Final Flame',
+        definition: 'Ignites one enemy for huge damage! Requires level 35.',
+    },
+    {
+        term: 'Germ Infection',
+        definition: 'Poisons all enemy monsters!',
+    },
+    {
+        term: 'Hinotama',
+        definition: 'Damages all enemy monsters! Requires level 5.',
+    },
+    {
+        term: 'Raigeki',
+        definition: 'Huge damage to all enemy monsters! Requires level 40.',
+    },
+    {
+        term: 'Shrink',
+        definition: 'Makes all enemy monsters Mini! Requires level 15.',
+    },
+    {
+        term: 'Solemn Warning',
+        definition: 'Prevents the enemy team from healing! Requires level 20.',
+    },
+    {
+        term: 'Soul Drain',
+        definition: 'Drain the life of one enemy! The higher your experience, the stronger the spell.',
+    },
+    {
+        term: 'Stop Defense',
+        definition: 'Defenses fall silent! Silences all enemy monsters! Requires level 20.',
+    },
+    {
+        term: 'Gift of the Mystical Elf',
+        definition: 'Heals your entire team for most of their LP! Requires level 30.',
+    },
+    {
+        term: 'Magical hats',
+        definition: 'Grants Magical Hats to the entire team! Requires level 20.',
+    },
+    {
+        term: 'Negate Attack',
+        definition: 'Grants Negate Attack to the entire team! Requires level 20.',
+    },
+    {
+        term: 'Solemn Wishes',
+        definition: 'Heals your entire team for some LP & grants Super Stamina! Requires level 5.',
+    },
+    {
+        term: 'Waboku',
+        definition: 'Grants Waboku to the entire team! Requires level 20.',
+    },
+    {
+        term: 'Yami',
+        definition: 'Blinds all enemy monsters! Requires level 15.',
+    },
+    {
+        term: 'Yellow Luster Shield',
+        definition: 'Grants Magical Hats, Negate Attack, and Waboku to the entire team! Requires level 40.',
+    },
+    {
+        term: 'Gravity Bind',
+        definition: 'Lowers the attack of the entire enemy team by 500 & reduces AP by 1! Requires level 30.',
+    },
+    {
+        term: 'Mesmeric Control',
+        definition: 'Reduces the AP of the entire enemy team by 1! Requires level 20.',
+    },
+    {
+        term: 'Raimei',
+        definition: 'Paralyzes all enemy monsters! Requires level 35.',
+    },
+    {
+        term: 'Shadow Spell',
+        definition: 'Paralyzes one enemy monster!',
+    },
+    {
+        term: 'Slow Tempo',
+        definition: 'Inflicts Slow on all enemy monsters! Requires level 25.',
+    },
+    {
+        term: 'Sparks',
+        definition: 'Lowers the attack of one monster by 1000 & reduces AP by 1!',
+    },
+    {
+        term: 'Spellbinding Circle',
+        definition: 'Reduces the AP of one enemy monster by 2! Requires level 15.',
+    },
+    {
+        term: 'Swords of Revealing Light',
+        definition: 'Lowers the attack of the entire enemy team by 500 & reduces AP by 2! Requires level 40.',
+    },
+    {
+        term: '7 Completed',
+        definition: 'Increases the attack of Machines by 500. Requires level 5',
+    },
+    {
+        term: 'Amplifier',
+        definition: 'Machines apply Silence on attack! Requires level 5',
+    },
+    {
+        term: 'Axe of Despair',
+        definition: 'Warriors get guaranteed critical hits on Spellcasters! Requires level 5',
+    },
+    {
+        term: 'Beast Fangs',
+        definition: 'Increases the attack of Beasts by 500. Requires level 5',
+    },
+    {
+        term: 'Black Pendant',
+        definition: 'Fiends apply Confusion on attack! Requires level 5',
+    },
+    {
+        term: 'Book of Secret Arts',
+        definition: 'Increases the attack of Spellcaster by 500. Requires level 5',
+    },
+    {
+        term: 'Dark Energy',
+        definition: 'Increases the attack of Fiends by 500. Requires level 5',
+    },
+    {
+        term: 'Dragon Nails',
+        definition: 'Increases the attack of Dragons by 500. Requires level 5',
+    },
+    {
+        term: 'Dragon Treasure',
+        definition: 'Increases the attack of Dragons by 250 & makes their attacks Undodgeable! Requires level 5',
+    },
+    {
+        term: 'Horn of the Unicorn',
+        definition: 'Beasts apply Blind on attack! Requires level 5',
+    },
+    {
+        term: 'Legendary Sword',
+        definition: 'Increases the attack of Warriors by 500. Requires level 5',
+    },
+    {
+        term: 'Lightning Blade',
+        definition: 'Warriors get guaranteed critical hits on Machines! Requires level 5',
+    },
+    {
+        term: 'Pegasus Wing',
+        definition: 'Spirits start the battle with Float! Requires level 20',
+    },
+    {
+        term: '7 Completed',
+        definition: 'Increases the attack of Spirits by 500. Requires level 5',
+    },
+    {
+        term: "Sword of Dragon's Soul",
+        definition: 'Warriors get guaranteed critical hits on Dragons! Requires level 5',
+    },
+    {
+        term: 'Chirubim',
+        definition: 'Only for Queen of Autumn Leaves. Grants Magical Hats, Waboku & Negate Attack at the start of battle! Requires level 20.',
+    },
+    {
+        term: 'Laser Cannon Armor',
+        definition: 'Only for Basic Insect. Enables Special Attack & boosts attack by 750!',
+    },
+    {
+        term: 'Multiply',
+        definition: 'Only for Kuriboh. Enables Special Attack & boosts attack by 1000!',
+    },
+    {
+        term: 'Blast with Chain',
+        definition: 'Wipes away all positive status effects on an enemy with every attack! Requires level 10.',
+    },
+    {
+        term: 'Magical Arm Shield',
+        definition: 'Boosts the defence of a monster by 750! Requires level 5.',
+    },
+    {
+        term: 'Megamorph',
+        definition: 'Boost the attack of a monster by 1000 but every attack shrinks you a little more! Requires level 15.',
+    },
+    {
+        term: 'Metamorphosis',
+        definition: 'A monster with this item becomes the Divine class type! Requires level 10.',
+    },
+    {
+        term: 'Pot of Greed',
+        definition: 'Lets you draw two cards! Boosts the AP of a monster by 1 and boosts Luck by 10! Requires level 5.',
+    },
+    {
+        term: 'Pseudo Space',
+        definition: 'Every natural terrain bonus applies twice! Requires level 5.',
+    },
+    {
+        term: 'Black Illusion Ritual',
+        definition: 'Converts any monster into Relinquished!',
+    },
+    {
+        term: 'Black Luster Ritual',
+        definition: 'Converts Dark Magician into Magician of Black Chaos & converts Gaia the Fierce Knight into Black Luster Soldier!',
+    },
+    {
+        term: 'Call of the Grave',
+        definition: 'Converts Zanki into Armored Zombie & converts Crawling Dragon into Dragon Zombie!',
+    },
+    {
+        term: 'Cocoon of Evolution',
+        definition: 'Converts Larvae Moth into Perfectly Ultimate Great Moth!',
+    },
+    {
+        term: 'Metalmorph',
+        definition: 'Converts Zoa into Metalzoa & converts Red-Eyes Black Dragon into Red-Eyes Black Metal Dragon!',
+    },
+    {
+        term: 'Zera Ritual',
+        definition: 'Converts Ryu-Kishin Powered into Zera the Mant!',
+    },
+    {
+        term: "Obelisk's Fist",
+        definition: 'Summon Obelisk the Tormentor to your side!',
+    },
+    {
+        term: "Ra's Sphere",
+        definition: 'Summon The Winged Dragon of Ra to your side!',
+    },
+    {
+        term: "Slifer's Orb",
+        definition: 'Summon Slifer the Sky Dragon to your side!',
+    },
+    
 ];
 
 const glossaryCategoryDefinitions = [
@@ -759,21 +985,64 @@ const glossaryCategoryDefinitions = [
         id: 'offense-magic',
         title: 'Offense Magic',
         terms: [
-            
+            'Final Flame', 'Germ Infection', 'Raigeki', 'Hinotama', 'Shrink', 'Solemn Warning',
+            'Soul Drain', 'Stop Defence',
         ],
     },
     {
         id: 'defense-magic',
         title: 'Defense Magic',
         terms: [
-            
+            'Gift of the Mystical Elf', 'Magical Hats', 'Negate Attack', 'Solemn Wishes', 'Waboku',
+            'Yami', 'Yellow Luster Shield',
         ],
     },
     {
         id: 'control-magic',
         title: 'Control Magic',
         terms: [
-            
+            'Gravity Bind', 'Mesmeric Control', 'Raimei', 'Shadow Spell', 'Slow Tempo',
+            'Sparks', 'Spellbinding Circle', 'Swords of Revealing Light'
+        ],
+    },
+    {
+        id: 'class-equipment',
+        title: 'Class Equipment',
+        terms: [
+            '7 Complete', 'Amplifier', 'Axe of Despair', 'Beast Fangs', 'Black Pendant',
+            'Book of Secret Arts', 'Dark Energy', 'Dragon Nails', 'Dragon Treasure',
+            'Horn of the Unicorn', 'Legendary Sword', 'Lightning Blade', 'Pegasus Wing',
+            'Silver Bow & Arrow', "Sword of Dragon's Soul",
+        ],
+    },
+    {
+        id: 'monster-specific-equipment',
+        title: 'Monster Specific Equipment',
+        terms: [
+            'Chirubim', 'Laser Cannon Armor', 'Multiply',
+        ],
+    },
+    {
+        id: 'advanced-equipment',
+        title: 'Advanced Equipment',
+        terms: [
+            'Blast with Chain', 'Magical Arm Shield', 'Megamorph', 'Metamorphosis',
+            'Pot of Greed', 'Pseudo Space',
+        ],
+    },
+    {
+        id: 'transformation-items',
+        title: 'Transformation Items',
+        terms: [
+            'Black Illusion Ritual', 'Black Luster Ritual', 'Call of the Grave',
+            'Cocoon of Evolution', 'Metalmorph', 'Zera Ritual',
+        ],
+    },
+    {
+        id: 'god-items',
+        title: 'God Items',
+        terms: [
+            "Obelisk's Fist", "Ra's Sphere", "Slifer's Orb",
         ],
     },
     {
