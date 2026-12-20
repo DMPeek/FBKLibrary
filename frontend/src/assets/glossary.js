@@ -86,7 +86,7 @@ export const glossaryEntries = [
         id: 'beast-killer',
         aliases: ['Beast-Killer 2'],
         term: 'Beast-Killer',
-        definition: 'Augments only basic attacks to deal more damage to the Beast monster class.',
+        definition: 'Applies an extra 1000 attack buff when attacking Beasts!',
     },
     {
         id: 'berserk-scales',
@@ -106,7 +106,11 @@ export const glossaryEntries = [
     {
         id: 'blind',
         term: 'Blind',
-        definition: 'Negative status effect that increases the chance the afflicted monster will miss a non-combo special attack.',
+        definition: 'Afflicted monsters are more likely to miss!',
+    },
+    {
+        term: 'Blind (Battle Art)',
+        definition: 'Inflicts Blind on the enemy!',
     },
     {
         id: 'bulwark',
@@ -119,7 +123,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Card of Sanctity',
-        definition: 'Marshall ability that allows all monsters without access to magic to use one school of magic. Monsters with access to magic schools can only use their owned schools.',
+        definition: 'Allows monsters without any magic to equip one school of magic!',
     },
     {
         id: 'castle-adept',
@@ -136,7 +140,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Cloning',
-        definition: 'Marshall ability that copies the first ability of an enemy marshall.',
+        definition: 'Copies the first ability of an enemy marshall!',
     },
     {
         id: 'closed-forest',
@@ -145,16 +149,20 @@ export const glossaryEntries = [
     },
     {
         term: 'Code Hack',
-        definition: 'Marshall ability that allows the middle monster to always go first.',
+        definition: 'Allows the middle monster of a team to always go first!',
     },
     {
         term: 'Comic Hand',
-        definition: 'Marshall ability that allows the monsters of this marshall to bypass guard.',
+        definition: 'Allows the monsters of this marshall to bypass guard!',
     },
     {
         id: 'confusion',
         term: 'Confusion',
-        definition: 'Negative status effect that restricts the afflicted monster into only using basic attacks.',
+        definition: "Afflicted monsters' basic attacks hit random targets!",
+    },
+    {
+        term: 'Confusion (Battle Art)',
+        definition: 'Inflicts Confusion on the enemy!',
     },
     {
         id: 'confusion-chaff',
@@ -163,7 +171,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Constructor',
-        definition: 'Marshall ability that reduces the cost of building equipment by 25%.',
+        definition: 'Allows Equipment to be built in Castles/Towns!',
     },
     {
         id: 'control-magic',
@@ -173,6 +181,10 @@ export const glossaryEntries = [
     {
         term: 'Core Overclock',
         definition: 'All machine monsters gain Haste! Requires level 5.',
+    },
+    {
+        term: 'Creeping Darkness',
+        definition: 'The entire enemy team starts the battle with Blind!',
     },
     {
         term: 'Crush Card Virus',
@@ -202,11 +214,11 @@ export const glossaryEntries = [
     },
     {
         term: 'Discount',
-        definition: 'Marshall ability that lowers the price of items in shops by 25%.',
+        definition: 'Lowers the price of items in shops by 25%!',
     },
     {
         term: 'Dodge roll',
-        definition: 'Marshall ability that avoids all cannons fire if every monster is the Walking movement type.',
+        definition: 'Avoids all cannons fire if every monster is the Walking movement type.',
     },
     {
         id: 'double-defender',
@@ -216,7 +228,7 @@ export const glossaryEntries = [
     {
         id: 'drain-touch',
         term: 'Drain Touch',
-        definition: 'Augments only basic attacks to allow a monster to take away the item uses of the enemy monster, starting from top item in the inventory to the bottom. If guarding before attacking, boosts drain chance to 100%.',
+        definition: 'When attacking, allows a monster to take away the item uses of the enemy monster, starting from top item in the inventory to the bottom. If guarding before attacking, boosts drain chance to 100%.',
     },
     {
         id: "dragon's-rage",
@@ -227,7 +239,7 @@ export const glossaryEntries = [
         id: 'dragon-killer',
         aliases: ['Dragon-Killer 2'],
         term: 'Dragon-Killer',
-        definition: 'Augments only basic attacks to deal more damage to the Dragon monster class.',
+        definition: 'Applies an extra 1000 attack buff when attacking Dragons!',
     },
     {
         id: 'durable',
@@ -240,7 +252,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Enemy Controller',
-        definition: 'Marshall ability that prevents your opponent from using Magic Items.',
+        definition: 'Prevents your opponent from using Magic Items!',
     },
     {
         id: 'ego-boost',
@@ -260,7 +272,7 @@ export const glossaryEntries = [
         id: 'fiend-killer',
         aliases: ['Fiend-Killer 2'],
         term: 'Fiend-Killer',
-        definition: 'Augments only basic attacks to deal more damage to the Fiend monster class.',
+        definition: 'Applies an extra 1000 attack buff when attacking Fiends!',
     },
     {
         id: "fiend's-sanctuary",
@@ -275,6 +287,15 @@ export const glossaryEntries = [
         id: 'forest-adept',
         term: 'Forest-Adept',
         definition: 'A monster ability that boosts monster stats in Forest battlefields. Boosted stats: Atk+500, DEF+500, Speed-10, Luck+10.',
+    },
+    {
+        id: 'float',
+        term: 'Float',
+        definition: 'A monster with this status has a 33% chance to resists any negative status effect from any source!',
+    },
+    {
+        term: 'Float (Battle Art)',
+        definition: 'Grants Float to the attacker!',
     },
     {
         term: 'Fusion Gate',
@@ -293,20 +314,42 @@ export const glossaryEntries = [
         definition: 'This determines how the stats of a monster increase with each level up. This values changes at certain level thresholds within the specific growth tree.',
     },
     {
+        id: 'haste',
+        term: 'Haste',
+        definition: 'Moves first in turn order for 1 turn!',
+    },
+    {
+        term: 'Haste (Battle Art)',
+        definition: 'Grants the attacker Haste!',
+    },
+    {
         term: 'Healer (Equipment)',
         definition: 'Garrisoned monsters heal faster & enables the HEALING command. Can spend gold to heal quicker.',
     },
     {
         term: 'Healer (Marshall Ability)',
-        definition: 'Marshall ability that doubles the healing amount of passive healing in bases for ONLY the monsters assigned to the Healer Marshall.',
+        definition: 'Bases heal faster! This ability also grants base defenders Super Stamina!',
+    },
+    {
+        id: 'heal-block',
+        term: 'Heal Block',
+        definition: 'No heals of any kind and no revives! Heal+Cure items like Dian Keto still cure.',
+    },
+    {
+        term: 'Heal Block (Battle Art)',
+        definition: 'Inflicts Heal Block on the enemy!',
     },
     {
         term: 'Heart of the Underdog',
-        definition: 'Marshall ability that, once per mission, a monster about to be killed survives with 1HP.',
+        definition: 'Once per mission, a monster about to be killed survives with 1HP!',
+    },
+    {
+        term: 'Heavy Storm',
+        definition: 'Hides the Battle Screen from your enemy!',
     },
     {
         term: 'Hope for Escape',
-        definition: 'Marshall ability that allows the first escape of the mission to always succeed, the rest always fail.',
+        definition: 'Allows the first escape of the mission to always succeed, the rest always fail!',
     },
     {
         term: 'HP/LP/Life Points/Hit Points',
@@ -328,6 +371,11 @@ export const glossaryEntries = [
         id: 'last-turn',
         term: 'Last Turn',
         definition: 'A monster ability that doubles the stats of a monster when it is the last one alive or alone!',
+    },
+    {
+        id: 'lifesteal',
+        term: 'Lifesteal',
+        definition: 'Heals the attacker based on damage they deal!',
     },
     {
         term: 'Light Barrier',
@@ -356,7 +404,7 @@ export const glossaryEntries = [
         id: 'machine-killer',
         aliases: ['Machine-Killer 2'],
         term: 'Machine-Killer',
-        definition: 'Augments only basic attacks to deal more damage to the Machine monster class.',
+        definition: 'Applies an extra 1000 attack buff when attacking Machines!',
     },
     {
         term: 'Mage Power',
@@ -364,15 +412,28 @@ export const glossaryEntries = [
     },
     {
         term: 'Magic Craft',
-        definition: 'Marshall ability that adds Magic Craft 1000 to all monsters on the team.',
+        definition: 'Adds Magic Craft 1000 to all monsters on the team!',
     },
     {
         term: 'Magicalibra',
-        definition: 'Marshall ability that shows the likelihood of basic attacks landing & critically hitting.',
+        definition: 'Shows the likelihood of basic attacks landing & critically hitting!',
     },
     {
         term: 'Magical Hats',
-        definition: 'Positive status effect that lowers the Attack, Defense, and increases the Speed of the enemy monster that attacks the affected monster.',
+        definition: 'A monster with this status take x0.8 damage from Magical attacks! Magic items count as Magical damage.',
+    },
+    {
+        term: 'Magical Hats (Battle Art)',
+        definition: 'Grants Magical Hats to the attacker!',
+    },
+    {
+        id: 'mark',
+        term: 'Mark',
+        definition: 'Afflicted monsters cannot dodge attacks and attackers have +10% critical chance!',
+    },
+    {
+        term: 'Mark (Battle Art)',
+        definition: 'Inflicts Mark on the enemy!',
     },
     {
         term: 'Marshall',
@@ -380,7 +441,20 @@ export const glossaryEntries = [
     },
     {
         term: 'Master of the Egyptian Gods',
-        definition: 'Marshall ability that permits the use of items that summon the Egyptian Gods.',
+        definition: 'Permits the use of items that summon the Egyptian Gods!',
+    },
+    {
+        id: 'mini',
+        term: 'Mini',
+        definition: 'Afflicted monster lose 10% of max LP for the battle. Lasts about 3 turns.',
+    },
+    {
+        term: 'Mini (Battle Art)',
+        definition: 'Inflicts Mini on the enemy!',
+    },
+    {
+        term: 'Monster Reborn',
+        definition: 'Revives one monster at 50% LP! Requires level 5.',
     },
     {
         term: 'Monster Reborn',
@@ -405,11 +479,15 @@ export const glossaryEntries = [
     },
     {
         term: 'Navy',
-        definition: 'Marshall ability that boosts the overworld speed of Swimming type monsters by one stage.',
+        definition: 'Boosts the overworld speed of Swimming type monsters by one stage.',
     },
     {
         term: 'Negate Attack',
-        definition: 'Positive status effect that reduces the damage of non-combo special attacks that hit the affected monster by 25%.',
+        definition: 'A monster with this status take x0.8 damage from Artificial & Biological attacks!',
+    },
+    {
+        term: 'Negate Attack (Battle Art)',
+        definition: 'Grants Negate Attack to the attacker!',
     },
     {
         id: 'night-adept',
@@ -424,7 +502,11 @@ export const glossaryEntries = [
     {
         id: 'paralysis',
         term: 'Paralysis',
-        definition: 'Negative status effect that prevents the afflicted monster from taking an action.',
+        definition: 'Afflicted monsters cannot move!',
+    },
+    {
+        term: 'Paralysis (Battle Art)',
+        definition: 'Inflicts Paralysis on the enemy!',
     },
     {
         id: 'paralyzing-potion',
@@ -433,13 +515,22 @@ export const glossaryEntries = [
     },
     {
         term: 'Parasite Paracide',
-        definition: 'Marshall ability that poisons the entire enemy team at the start of battle.',
+        definition: 'Poisons the entire enemy team at the start of battle!',
+    },
+    {
+        id: 'persecutter',
+        term: 'Persecutter',
+        definition: '+10% damage per buff on the enemy!',
     },
     {
         id: 'poison',
         aliases: ['Poison 1', 'Poison 2', 'Poison 3', 'Poison 4', 'Poison 5', 'Poison 6'],
         term: 'Poison',
-        definition: 'Negative status effect that deals damage to the afflicted monster on each of their turns. Poison strength changes based on what applied the status.',
+        definition: 'Afflicted monsters take damage each turn!',
+    },
+    {
+        term: 'Poison (Battle Art)',
+        definition: 'Inflicts Poison on the enemy!',
     },
     {
         id: 'poison-fangs',
@@ -456,7 +547,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Pride of the Weak',
-        definition: 'Marshall ability that automatically rematches the opponent if the fight is not finished.',
+        definition: 'Automatically rematches the opponent if the fight is not finished!',
     },
     {
         term: 'Pure Power',
@@ -504,6 +595,15 @@ export const glossaryEntries = [
         definition: 'A monster ability that guarantees critical hits when the enemy is below 20% LP!',
     },
     {
+        id: 'riposte',
+        term: 'Riposte',
+        definition: 'When surviving an attack, has a 33% chance to counter with a basic attack at 50% ATK!',
+    },
+    {
+        term: 'Riposte (Battle Art)',
+        definition: 'Grants the attacker Riposte!',
+    },
+    {
         term: 'Rising Fire',
         definition: 'Changes the time of day to Day. Requires level 10.',
     },
@@ -517,6 +617,15 @@ export const glossaryEntries = [
         definition: 'Swaps the Attack and Defense stats of all monsters! Requires level 10.',
     },
     {
+        id: 'silence',
+        term: 'Silence',
+        definition: 'Only Basic Attacks (and Info option) available! Cancels Specials and Combo Attacks.',
+    },
+    {
+        term: 'Silence (Battle Art)',
+        definition: 'Inflicts Silence on the enemy!',
+    },
+    {
         id: 'slime-reborn',
         term: 'Slime Reborn',
         definition: 'A monster ability that allows a monster to revive itself once per mission upon death.',
@@ -524,11 +633,19 @@ export const glossaryEntries = [
     {
         id: 'slow',
         term: 'Slow',
-        definition: 'Augments basic attacks to increase enemy speed by 20 (this is bad for the enemy).',
+        definition: 'Moves last in turn order for one turn!',
+    },
+    {
+        term: 'Slow (Battle Art)',
+        definition: 'Inflicts Slow on the enemy!',
     },
     {
         term: 'Sogen',
         definition: 'The battlefield becomes a Field! Field-Adepts gain their bonus! Requires level 10.',
+    },
+    {
+        term: 'Soul Absorption',
+        definition: 'When an ally monster dies, boosts the AP of the rest of the team by 2!',
     },
     {
         id: 'soul-release',
@@ -555,6 +672,11 @@ export const glossaryEntries = [
         definition: 'Monster attacks or support abilities used by pressing the Z button in combat. Costs 2 AP.',
     },
     {
+        id: 'special-unlocked',
+        term: 'Special Unlocked',
+        definition: 'Gifts the enemy their Special Attack!',
+    },
+    {
         id: 'speed',
         term: 'Speed',
         definition: 'This decides the turn order of monsters. Every monster gets one action before the next turn begins. The lower the speed of a monster, the faster they act. This value has some slight variation; so turn order has some level of control, but not total control.',
@@ -563,7 +685,7 @@ export const glossaryEntries = [
         id: 'spellcaster-killer',
         aliases: ['Spellcaster-Killer 2'],
         term: 'Spellcaster-Killer',
-        definition: 'Augments only basic attacks to deal more damage to the Spellcaster monster class.',
+        definition: 'Applies an extra 1000 attack buff when attacking Spellcasters!',
     },
     {
         id: 'spirit-barrier',
@@ -574,7 +696,7 @@ export const glossaryEntries = [
         id: 'spirit-killer',
         aliases: ['Spirit-Killer 2'],
         term: 'Spirit-Killer',
-        definition: 'Augments only basic attacks to deal more damage to the Spirit monster class.',
+        definition: 'Applies an extra 1000 attack buff when attacking Spirits!',
     },
     {
         term: 'Stamping Destruction',
@@ -588,6 +710,15 @@ export const glossaryEntries = [
         id: 'status-guard',
         term: 'Status Guard',
         definition: 'A monster ability that prevents any negative status effects from afflicting the monster with this ability.',
+    },
+    {
+        id: 'stone',
+        term: 'Stone (Petrification)',
+        definition: 'Turns a monster to stone! It cannot act!',
+    },
+    {
+        term: 'Stone (Battle Art)',
+        definition: 'Inflicts Stone on the enemy!',
     },
     {
         term: 'Superdreadnaught Rail Cannon Gustav Max',
@@ -604,7 +735,11 @@ export const glossaryEntries = [
         definition: 'A monster ability that applies the Super Stamina status effect to the monster with this ability at the start of a battle.',
     },
     {
-        term: 'Super Stamina (Status)',
+        term: 'Super Stamina (Battle Art)',
+        definition: 'Grants the attacker Super Stamina!',
+    },
+    {
+        term: 'Super Stamina',
         definition: 'Positive status effect that heals the affected monster on each of their turns.',
     },
     {
@@ -624,7 +759,11 @@ export const glossaryEntries = [
     },
     {
         term: 'Take Flight',
-        definition: 'Marshall ability that avoids all cannon fire every monster has the Flying movement type.',
+        definition: 'Avoids all cannon fire every monster has the Flying movement type!',
+    },
+    {
+        term: 'Taunt',
+        definition: 'Enemies can only target this monster until it is attacked!',
     },
     {
         id: 'taunt-ability',
@@ -633,8 +772,12 @@ export const glossaryEntries = [
         definition: 'A monster ability that has a 33% chance to Taunt the enemy when attacked',
     },
     {
+        term: 'Taunt (Battle Art)',
+        definition: 'Grants the attacker Taunt!',
+    },
+    {
         term: 'The Engineer',
-        definition: 'Marshall ability that prevents the enemy team from using special attacks.',
+        definition: 'Prevents the enemy team from using special attacks!',
     },
     {
         term: 'The True Name',
@@ -665,7 +808,7 @@ export const glossaryEntries = [
     {
         id: 'undodgeable',
         term: 'Undodgeable',
-        definition: 'Augments only basic attacks to never miss their target.',
+        definition: 'Augments attacks to never miss their target!',
     },
     {
         id: 'united-we-stand',
@@ -673,14 +816,23 @@ export const glossaryEntries = [
         definition: 'Boosts the attack of the whole team by 1500 when both other allies are spellcasters.',
     },
     {
+        id: 'victimiser',
+        term: 'Victimiser',
+        definition: '+10% damage per debuff on the enemy!',
+    },
+    {
         term: 'Waboku',
-        definition: 'Positive status effect that deals damage to the enemy monster with damage based on the Attack stat of the affected monster. Lowers MaxHP stat of attacker but returns to normal after combat.',
+        definition: 'A monster with this status take x0.8 damage from Elemental & Energy attacks!',
+    },
+    {
+        term: 'Waboku (Battle Art)',
+        definition: 'Grants Waboku to the attacker!',
     },
     {
         id: 'warrior-killer',
         aliases: ['Warrior-Killer 2'],
         term: 'Warrior-Killer',
-        definition: 'Augments only basic attacks to deal more damage to the Warrior monster class.',
+        definition: 'Applies an extra 1000 attack buff when attacking Warriors!',
     },
     {
         term: 'Wasteland',
@@ -747,11 +899,11 @@ export const glossaryEntries = [
         definition: 'Heals your entire team for most of their LP! Requires level 30.',
     },
     {
-        term: 'Magical hats',
+        term: 'Magical Hats (Spell)',
         definition: 'Grants Magical Hats to the entire team! Requires level 20.',
     },
     {
-        term: 'Negate Attack',
+        term: 'Negate Attack (Spell)',
         definition: 'Grants Negate Attack to the entire team! Requires level 20.',
     },
     {
@@ -759,7 +911,7 @@ export const glossaryEntries = [
         definition: 'Heals your entire team for some LP & grants Super Stamina! Requires level 5.',
     },
     {
-        term: 'Waboku',
+        term: 'Waboku (Spell)',
         definition: 'Grants Waboku to the entire team! Requires level 20.',
     },
     {
@@ -937,6 +1089,7 @@ export const glossaryEntries = [
     
 ];
 
+//NOTE: no matter how terms are ordered below, they have to be ordered correctly above to appear correctly on the site
 const glossaryCategoryDefinitions = [
     {
         id: 'general-terms',
@@ -993,8 +1146,8 @@ const glossaryCategoryDefinitions = [
         id: 'defense-magic',
         title: 'Defense Magic',
         terms: [
-            'Gift of the Mystical Elf', 'Magical Hats', 'Negate Attack', 'Solemn Wishes', 'Waboku',
-            'Yami', 'Yellow Luster Shield',
+            'Gift of the Mystical Elf', 'Magical Hats (Spell)', 'Negate Attack (Spell)', 'Solemn Wishes', 
+            'Waboku (Spell)', 'Yami', 'Yellow Luster Shield',
         ],
     },
     {
