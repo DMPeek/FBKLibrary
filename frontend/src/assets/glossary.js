@@ -327,7 +327,7 @@ export const glossaryEntries = [
         definition: 'Garrisoned monsters heal faster & enables the HEALING command. Can spend gold to heal quicker.',
     },
     {
-        term: 'Healer (Marshall Ability)',
+        term: 'Healing',
         definition: 'Bases heal faster! This ability also grants base defenders Super Stamina!',
     },
     {
@@ -1101,6 +1101,14 @@ const glossaryCategoryDefinitions = [
         ],
     },
     {
+        id: 'status-effects',
+        title: 'Status Effects',
+        terms: [
+            'Blind', 'Confusion', 'Float', 'Haste', 'Heal Block', 'Magical Hats', 'Mark', 'Mini', 'Negate Attack', 
+            'Paralysis', 'Poison', 'Riposte', 'Silence', 'Slow', 'Stone (Petrification', 'Super Stamina', 'Taunt', 'Waboku',
+        ],
+    },
+    {
         id: 'equipment-types',
         title: 'Equipment Types',
         terms: [
@@ -1227,18 +1235,13 @@ const glossaryCategoryDefinitions = [
     {
         id: 'marshall-abilities',
         title: 'Marshall Abilities',
-        terms: ['Card Destruction', 'Card of Sanctity', 'Code Hack', 'Comic Hand', 
-            'Constructor', 'Discount', 'Dodge Roll', 'Enemy Controller', 
-            'Healer (Marshall Ability)', 'Heart of the Underdog', 'Hope for Escape', 
+        terms: ['Card Destruction', 'Card of Sanctity', 'Cloning', 'Code Hack', 'Comic Hand', 
+            'Constructor', 'Creeping Darkness', 'Discount', 'Dodge Roll', 'Enemy Controller', 
+            'Healing', 'Heart of the Underdog', 'Heavy Storm', 'Hope for Escape', 
             'Magic Craft', 'Magicalibra', 'Master of the Egyptian Gods', 'Navy', 
-            'Parasite Paracide', 'Pride of the Weak', 'Take Flight', 'The Engineer', 'The True Name', 
+            'Parasite Paracide', 'Pride of the Weak', 'Soul Absorption',
+            'Take Flight', 'The Engineer', 'The True Name', 
         ],
-    },
-    {
-        id: 'status-effects',
-        title: 'Status Effects',
-        terms: ['Blind', 'Confusion', 'Magical Hats', 'Negate Attack', 
-            'Paralysis', 'Poison', 'Super Stamina (Status)', 'Waboku'],
     },
 ];
 
