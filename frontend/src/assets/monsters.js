@@ -1207,7 +1207,7 @@ export const Monsters = [
 {
   "": 43,
   monsterName: "Dark Magician #2",
-  portrait: "",
+  portrait: `/MonsterPortraits/Dark Magician 2.png`,
   class: "Spellcaster",
   hp: 1250,
   atk: 2500,

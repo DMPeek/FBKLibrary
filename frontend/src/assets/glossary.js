@@ -717,14 +717,17 @@ const glossaryCategoryDefinitions = [
         title: 'General Terms',
         terms: [
             'Abilities', 'AP/Action Points', 'ATK/Attack', 'Bases/Towns/Forts/Castles',
-            'Class', 'DEF/Defense', 'Equipment', 'GT/Growth Tree', 'HP/Hit Points',
+            'Class', 'DEF/Defense', 'Equipment', 'GT/Growth Tree', 'HP/LP/Life Points/Hit Points',
             'Items', 'Luck', 'Marshall', 'Movement Type', 'Specials', 'Speed', 'Status Effects',
         ],
     },
     {
         id: 'equipment-types',
         title: 'Equipment Types',
-        terms: ['Anti-Air Cannon', 'Anti-Ground Cannon', 'Barricade', 'Healer (Equipment)', 'Resupply', 'Trade Union', 'Watch Tower'],
+        terms: [
+            'Anti-Air Cannon', 'Anti-Ground Cannon', 'Barricade', 'Healer (Equipment)', 
+            'Resupply', 'Superdreadnaught Rail Cannon Gustav Max', 'Trade Union', 'Watch Tower'
+        ],
     },
     {
         id: 'healing-and-revival-items',
@@ -745,7 +748,7 @@ const glossaryCategoryDefinitions = [
     },
     {
         id: 'class-consumables',
-        title: 'Consumables',
+        title: 'Class Consumables',
         terms: [
             'Arcane Barrier', 'Core Overclock', 'Just Desserts', 'Light Barrier', 'Mage Power',
             'Power of Nature', 'Reliable Guardian', 'Stamping Destruction', 'Super Rejuvenation',
