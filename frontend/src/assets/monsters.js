@@ -1095,7 +1095,7 @@ export const Monsters = [
 {
   "": 39,
   monsterName: "Dark Chimera",
-  portrait: "",
+  portrait: `/MonsterPortraits/Dark Chimera.png`,
   class: "Fiend",
   hp: 900,
   atk: 1610,
@@ -5141,7 +5141,7 @@ export const Monsters = [
   attackDamageType: "Magical",
   specialUnlockLvl: -1,
   specialName: "No Effect",
-  specialEffect: "",
+  specialEffect: "No Effect",
   specialDamageType: "No Effect",
   ability1UnlockLvl: 1,
   ability1: "Night-Adept",
@@ -5541,7 +5541,7 @@ export const Monsters = [
   ability2: "Armor",
   ability3UnlockLvl: 30,
   ability3: "Double Defender",
-  hex: "",
+  hex: "FB484E",
   id: 196
 },
 {
@@ -5561,7 +5561,7 @@ export const Monsters = [
   attackDamageType: "Energy",
   specialUnlockLvl: -1,
   specialName: "No Effect",
-  specialEffect: "",
+  specialEffect: "No Effect",
   specialDamageType: "No Effect",
   ability1UnlockLvl: 10,
   ability1: "Ring of Defence",
