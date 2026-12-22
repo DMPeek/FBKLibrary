@@ -303,6 +303,15 @@ body {
     scroll-margin-top: 72px;
 }
 
+.glossary-entry-row td a,
+.glossary-entry-row td a:visited {
+    color: #646cff;
+    text-decoration: underline;
+}
+.glossary-entry-row td a:hover {
+    color: skyblue;
+}
+
 .statusIcon {
     height: 1em;
     width: auto;

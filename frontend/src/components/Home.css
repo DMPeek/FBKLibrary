@@ -1,0 +1,42 @@
+.home-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    min-height: 100vh;
+    padding: 32px 20px;
+    background: #d3d3d3;
+    color: #000;
+    font-size: 1rem;
+}
+
+.home-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.home-links a,
+.home-link-disabled {
+    color: #000;
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.home-links a:hover,
+.home-links a:focus-visible {
+    color: skyblue;
+}
+
+.home-links a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+
+.home-link-disabled {
+    opacity: 0.5;
+}

@@ -28,10 +28,10 @@ export default function MarshallStats() {
         <div>
             <header className="header-bar">
                 <div className="header-left">
-                    <a href="/" className="logo">FBK Labs</a>
+                    <a href="/Home" className="logo">Home</a>
                 </div>
                 <nav className="header-right">
-                    <a href="/">Calculator</a>
+                    <a href="/Calculator">Calculator</a>
                     <a href="/Orbs">Orbs</a>
                     <a href="/TeamBuilder">Team Builder</a>
                     <a href="/Glossary">Glossary</a>

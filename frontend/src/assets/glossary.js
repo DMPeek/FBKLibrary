@@ -8,7 +8,7 @@ export const glossaryEntries = [
     {
         id: 'allure-of-darkness',
         term: 'Allure of Darkness',
-        definition: 'A monster ability that has a 33% chance to blind the enemy when attacked.',
+        definition: 'A monster ability that has a 33% chance to Blind the enemy when attacked.',
     },
     {
         id: 'all-out-attacks',
@@ -40,7 +40,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Arcane Barrier',
-        definition: 'A spellcaster gives all your monsters Magical Hats! Requires level 5.',
+        definition: 'A spellcaster gives all your monsters Magical Hats! --- REQUIRES LEVEL 5.',
     },
     {
         id: 'armor',
@@ -96,7 +96,7 @@ export const glossaryEntries = [
     {
         id: 'berserker-soul',
         term: 'Berserker Soul',
-        definition: 'A monster ability that boosts the Attack stat of the monster with this ability by 1000 but applies the confusion status effect to the monster.',
+        definition: 'A monster ability that boosts the Attack stat of the monster with this ability by 1000 but applies the onfusion status effect to the monster.',
     },
     {
         id: 'big-bang-shot',
@@ -140,7 +140,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Clockwork Night',
-        definition: 'Changes the time of day to Night. Requires level 10.',
+        definition: 'Changes the time of day to Night. --- REQUIRES LEVEL 10.',
     },
     {
         id: 'cloning',
@@ -176,7 +176,7 @@ export const glossaryEntries = [
     {
         id: 'confusion-chaff',
         term: 'Confusion Chaff',
-        definition: 'A monster ability that has a 33% chance to cause confusion to the enemy when attacked.',
+        definition: 'A monster ability that has a 33% chance to cause Confusion to the enemy when attacked.',
     },
     {
         id: 'constructor',
@@ -190,7 +190,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Core Overclock',
-        definition: 'All machine monsters gain Haste! Requires level 5.',
+        definition: 'All machine monsters gain Haste! --- REQUIRES LEVEL 5.',
     },
     {
         id: 'creeping-darkness',
@@ -199,7 +199,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Crush Card Virus',
-        definition: 'Every status has a chance, rolled separately, to affect one enemy! Requires level 10',
+        definition: 'Every status has a chance, rolled separately, to affect one enemy! --- REQUIRES LEVEL 10',
     },
     {
         id: 'cyber-armor',
@@ -217,7 +217,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Dian Keto the Cure Master',
-        definition: 'Heals the entire team for Max LP and cures all statuses! Requires level 20.',
+        definition: 'Heals the entire team for Max LP and cures all statuses! --- REQUIRES LEVEL 20.',
     },
     {
         term: 'Dice Try!',
@@ -261,7 +261,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Dust Tornado',
-        definition: 'A random foe loses the use of one of its items! Requires level 5.',
+        definition: 'A random foe loses the use of one of its items! --- REQUIRES LEVEL 5.',
     },
     {
         id: 'enemy-controller',
@@ -295,7 +295,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Forest',
-        definition: 'The battlefield becomes a Forest! Forest-Adepts gain their bonus! Requires level 10.',
+        definition: 'The battlefield becomes a Forest! Forest-Adepts gain their bonus! --- REQUIRES LEVEL 10.',
     },
     {
         id: 'forest-adept',
@@ -315,11 +315,11 @@ export const glossaryEntries = [
     },
     {
         term: 'Fusion Gate',
-        definition: 'Allows you to fuse monsters multiple times! Requires level 20.',
+        definition: 'Allows you to fuse monsters multiple times! --- REQUIRES LEVEL 20.',
     },
     {
         term: 'Giant Trunade',
-        definition: 'All your monsters lose every status & gain Float! Requires level 20.',
+        definition: 'All your monsters lose every status & gain Float! --- REQUIRES LEVEL 20.',
     },
     {
         term: "Goblin's Secret Remedy",
@@ -389,7 +389,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Just Desserts',
-        definition: 'Gives all Fiends Riposte! Requires level 5.',
+        definition: 'Gives all Fiends Riposte! --- REQUIRES LEVEL 5.',
     },
     {
         id: 'last-turn',
@@ -403,7 +403,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Light Barrier',
-        definition: 'A Spirit gives all your monsters Waboku! Requires level 5.',
+        definition: 'A Spirit gives all your monsters Waboku! --- REQUIRES LEVEL 5.',
     },
     {
         id: 'limiter-removal',
@@ -432,7 +432,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Mage Power',
-        definition: 'All Spellcasters gain 1500 attack but are Silenced! Requires level 5.',
+        definition: 'All Spellcasters gain 1500 attack but are Silenced! --- REQUIRES LEVEL 5.',
     },
     {
         id: 'magic-craft',
@@ -488,19 +488,19 @@ export const glossaryEntries = [
     },
     {
         term: 'Monster Reborn',
-        definition: 'Revives one monster at 50% LP! Requires level 5.',
+        definition: 'Revives one monster at 50% LP! --- REQUIRES LEVEL 5.',
     },
     {
         term: 'Monster Reborn',
-        definition: 'Revives one monster at 50% LP! Requires level 5.',
+        definition: 'Revives one monster at 50% LP! --- REQUIRES LEVEL 5.',
     },
     {
         term: 'Monster Recovery',
-        definition: 'Revives all fallen allies at 50% LP! Requires level 20.',
+        definition: 'Revives all fallen allies at 50% LP! --- REQUIRES LEVEL 20.',
     },
     {
         term: 'Mountain',
-        definition: 'The battlefield becomes a Mountain! Mountain-Adepts gain their bonus! Requires level 10.',
+        definition: 'The battlefield becomes a Mountain! Mountain-Adepts gain their bonus! --- REQUIRES LEVEL 10.',
     },
     {
         id: 'mountain-adept',
@@ -578,15 +578,15 @@ export const glossaryEntries = [
     {
         id: 'poison-fangs',
         term: 'Poison Fangs',
-        definition: 'A monster ability that has a 33% chance to poison the enemy when attacked.',
+        definition: 'A monster ability that has a 33% chance to Poison the enemy when attacked.',
     },
     {
         term: 'Polymerization',
-        definition: 'Combine two or three monsters into a fusion monster! Requires level 5.',
+        definition: 'Combine two or three monsters into a fusion monster! --- REQUIRES LEVEL 5.',
     },
     {
         term: 'Power of Nature',
-        definition: 'All spirits gain 1 AP and 250 attack! Requires level 5.',
+        definition: 'All spirits gain 1 AP and 250 attack! --- REQUIRES LEVEL 5.',
     },
     {
         id: 'pride-of-the-weak',
@@ -618,11 +618,11 @@ export const glossaryEntries = [
     },
     {
         term: 'Reliable Guardian',
-        definition: 'A Warrior grants the entire team Negate Attack! Requires level 5.',
+        definition: 'A Warrior grants the entire team Negate Attack! --- REQUIRES LEVEL 5.',
     },
     {
         term: 'Reload',
-        definition: 'Grants 1 AP to the entire party! Requires level 5.',
+        definition: 'Grants 1 AP to the entire party! --- REQUIRES LEVEL 5.',
     },
     {
         id: 'reverse-trap',
@@ -652,7 +652,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Rising Fire',
-        definition: 'Changes the time of day to Day. Requires level 10.',
+        definition: 'Changes the time of day to Day. --- REQUIRES LEVEL 10.',
     },
     {
         id: 'sacrifice',
@@ -661,7 +661,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Shield & Sword',
-        definition: 'Swaps the Attack and Defense stats of all monsters! Requires level 10.',
+        definition: 'Swaps the Attack and Defense stats of all monsters! --- REQUIRES LEVEL 10.',
     },
     {
         id: 'silence',
@@ -692,7 +692,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Sogen',
-        definition: 'The battlefield becomes a Field! Field-Adepts gain their bonus! Requires level 10.',
+        definition: 'The battlefield becomes a Field! Field-Adepts gain their bonus! --- REQUIRES LEVEL 10.',
     },
     {
         id: 'soul-absorption',
@@ -752,7 +752,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Stamping Destruction',
-        definition: 'A Dragon removes all positive status effects from the enemy team! Requires level 5.',
+        definition: 'A Dragon removes all positive status effects from the enemy team! --- REQUIRES LEVEL 5.',
     },
     {
         term: 'Status Effects',
@@ -768,7 +768,7 @@ export const glossaryEntries = [
         aliases: ['Stone'],
         icon: '12 Stone - frame 2.png',
         term: 'Stone (Petrification)',
-        definition: 'Turns a monster to stone! It cannot act!',
+        definition: 'Turns a monster to Stone! It cannot act!',
     },
     {
         id: 'stone-battle-art',
@@ -781,7 +781,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Super Rejuvenation',
-        definition: 'All Dragons gain Super Stamina & 500 attack! Requires level 5.',
+        definition: 'All Dragons gain Super Stamina & 500 attack! --- REQUIRES LEVEL 5.',
     },
     {
         id: 'super-stamina-ability',
@@ -867,7 +867,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Umi',
-        definition: 'The battlefield becomes an Ocean! Water-Adepts gain their bonus! Requires level 10.',
+        definition: 'The battlefield becomes an Ocean! Water-Adepts gain their bonus! --- REQUIRES LEVEL 10.',
     },
     {
         id: 'undodgeable',
@@ -903,7 +903,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Wasteland',
-        definition: 'The battlefield becomes a Wasteland! Wasteland-Adepts gain their bonus! Requires level 10.',
+        definition: 'The battlefield becomes a Wasteland! Wasteland-Adepts gain their bonus! --- REQUIRES LEVEL 10.',
     },
     {
         id: 'wasteland-adept',
@@ -926,12 +926,12 @@ export const glossaryEntries = [
     },
     {
         term: "Wild Nature's Release",
-        definition: 'A Beast applies Mark & Slow to one enemy! Requires level 5.',
+        definition: 'A Beast applies Mark & Slow to one enemy! --- REQUIRES LEVEL 5.',
     },
     //I fuggin quit sorting them alphabeticaly from here so kick rocks
     {
         term: 'Final Flame',
-        definition: 'Ignites one enemy for huge damage! Requires level 35.',
+        definition: 'Ignites one enemy for huge damage! --- REQUIRES LEVEL 35.',
     },
     {
         term: 'Germ Infection',
@@ -939,19 +939,19 @@ export const glossaryEntries = [
     },
     {
         term: 'Hinotama',
-        definition: 'Damages all enemy monsters! Requires level 5.',
+        definition: 'Damages all enemy monsters! --- REQUIRES LEVEL 5.',
     },
     {
         term: 'Raigeki',
-        definition: 'Huge damage to all enemy monsters! Requires level 40.',
+        definition: 'Huge damage to all enemy monsters! --- REQUIRES LEVEL 40.',
     },
     {
         term: 'Shrink',
-        definition: 'Makes all enemy monsters Mini! Requires level 15.',
+        definition: 'Makes all enemy monsters Mini! --- REQUIRES LEVEL 15.',
     },
     {
         term: 'Solemn Warning',
-        definition: 'Prevents the enemy team from healing! AOE Heal Block. Requires level 20.',
+        definition: 'Prevents the enemy team from healing! AOE Heal Block. --- REQUIRES LEVEL 20.',
     },
     {
         term: 'Soul Drain',
@@ -959,47 +959,47 @@ export const glossaryEntries = [
     },
     {
         term: 'Stop Defense',
-        definition: 'Defenses fall silent! Silence all enemy monsters! Requires level 20.',
+        definition: 'Defenses fall silent! Silence all enemy monsters! --- REQUIRES LEVEL 20.',
     },
     {
         term: 'Gift of the Mystical Elf',
-        definition: 'Heals your entire team for most of their LP! Requires level 30.',
+        definition: 'Heals your entire team for most of their LP! --- REQUIRES LEVEL 30.',
     },
     {
         term: 'Magical Hats (Spell)',
-        definition: 'Grants Magical Hats to the entire team! Requires level 20.',
+        definition: 'Grants Magical Hats to the entire team! --- REQUIRES LEVEL 20.',
     },
     {
         term: 'Negate Attack (Spell)',
-        definition: 'Grants Negate Attack to the entire team! Requires level 20.',
+        definition: 'Grants Negate Attack to the entire team! --- REQUIRES LEVEL 20.',
     },
     {
         term: 'Solemn Wishes',
-        definition: 'Heals your entire team for some LP & grants Super Stamina! Requires level 5.',
+        definition: 'Heals your entire team for some LP & grants Super Stamina! --- REQUIRES LEVEL 5.',
     },
     {
         term: 'Waboku (Spell)',
-        definition: 'Grants Waboku to the entire team! Requires level 20.',
+        definition: 'Grants Waboku to the entire team! --- REQUIRES LEVEL 20.',
     },
     {
         term: 'Yami',
-        definition: 'Blind all enemy monsters! Requires level 15.',
+        definition: 'Blind all enemy monsters! --- REQUIRES LEVEL 15.',
     },
     {
         term: 'Yellow Luster Shield',
-        definition: 'Grants Magical Hats, Negate Attack, and Waboku to the entire team! Requires level 40.',
+        definition: 'Grants Magical Hats, Negate Attack, and Waboku to the entire team! --- REQUIRES LEVEL 40.',
     },
     {
         term: 'Gravity Bind',
-        definition: 'Lowers the attack of the entire enemy team by 500 & reduces AP by 1! Requires level 30.',
+        definition: 'Lowers the attack of the entire enemy team by 500 & reduces AP by 1! --- REQUIRES LEVEL 30.',
     },
     {
         term: 'Mesmeric Control',
-        definition: 'Reduces the AP of the entire enemy team by 1! Requires level 20.',
+        definition: 'Reduces the AP of the entire enemy team by 1! --- REQUIRES LEVEL 20.',
     },
     {
         term: 'Raimei',
-        definition: 'Inflicts Paralysis on all enemy monsters! Requires level 35.',
+        definition: 'Inflicts Paralysis on all enemy monsters! --- REQUIRES LEVEL 35.',
     },
     {
         term: 'Shadow Spell',
@@ -1007,7 +1007,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Slow Tempo',
-        definition: 'Inflicts Slow on all enemy monsters! Requires level 25.',
+        definition: 'Inflicts Slow on all enemy monsters! --- REQUIRES LEVEL 25.',
     },
     {
         term: 'Sparks',
@@ -1015,75 +1015,75 @@ export const glossaryEntries = [
     },
     {
         term: 'Spellbinding Circle',
-        definition: 'Reduces the AP of one enemy monster by 2! Requires level 15.',
+        definition: 'Reduces the AP of one enemy monster by 2! --- REQUIRES LEVEL 15.',
     },
     {
         term: 'Swords of Revealing Light',
-        definition: 'Lowers the attack of the entire enemy team by 500 & reduces AP by 2! Requires level 40.',
+        definition: 'Lowers the attack of the entire enemy team by 500 & reduces AP by 2! --- REQUIRES LEVEL 40.',
     },
     {
         term: '7 Completed',
-        definition: 'Increases the attack of Machines by 500. Requires level 5',
+        definition: 'Increases the attack of Machines by 500. --- REQUIRES LEVEL 5',
     },
     {
         term: 'Amplifier',
-        definition: 'Machines apply Silence on attack! Requires level 5',
+        definition: 'Machines apply Silence on attack! --- REQUIRES LEVEL 5',
     },
     {
         term: 'Axe of Despair',
-        definition: 'Warriors get guaranteed critical hits on Spellcasters! Requires level 5',
+        definition: 'Warriors get guaranteed critical hits on Spellcasters! --- REQUIRES LEVEL 5',
     },
     {
         term: 'Beast Fangs',
-        definition: 'Increases the attack of Beasts by 500. Requires level 5',
+        definition: 'Increases the attack of Beasts by 500. --- REQUIRES LEVEL 5',
     },
     {
         term: 'Black Pendant',
-        definition: 'Fiends apply Confusion on attack! Requires level 5',
+        definition: 'Fiends apply Confusion on attack! --- REQUIRES LEVEL 5',
     },
     {
         term: 'Book of Secret Arts',
-        definition: 'Increases the attack of Spellcaster by 500. Requires level 5',
+        definition: 'Increases the attack of Spellcaster by 500. --- REQUIRES LEVEL 5',
     },
     {
         term: 'Dark Energy',
-        definition: 'Increases the attack of Fiends by 500. Requires level 5',
+        definition: 'Increases the attack of Fiends by 500. --- REQUIRES LEVEL 5',
     },
     {
         term: 'Dragon Nails',
-        definition: 'Increases the attack of Dragons by 500. Requires level 5',
+        definition: 'Increases the attack of Dragons by 500. --- REQUIRES LEVEL 5',
     },
     {
         term: 'Dragon Treasure',
-        definition: 'Increases the attack of Dragons by 250 & makes their attacks Undodgeable! Requires level 5',
+        definition: 'Increases the attack of Dragons by 250 & makes their attacks Undodgeable! --- REQUIRES LEVEL 5',
     },
     {
         term: 'Horn of the Unicorn',
-        definition: 'Beasts apply Blind on attack! Requires level 5',
+        definition: 'Beasts apply Blind on attack! --- REQUIRES LEVEL 5',
     },
     {
         term: 'Legendary Sword',
-        definition: 'Increases the attack of Warriors by 500. Requires level 5',
+        definition: 'Increases the attack of Warriors by 500. --- REQUIRES LEVEL 5',
     },
     {
         term: 'Lightning Blade',
-        definition: 'Warriors get guaranteed critical hits on Machines! Requires level 5',
+        definition: 'Warriors get guaranteed critical hits on Machines! --- REQUIRES LEVEL 5',
     },
     {
         term: 'Pegasus Wing',
-        definition: 'Spirits start the battle with Float! Requires level 20',
+        definition: 'Spirits start the battle with Float! --- REQUIRES LEVEL 20',
     },
     {
         term: '7 Completed',
-        definition: 'Increases the attack of Spirits by 500. Requires level 5',
+        definition: 'Increases the attack of Spirits by 500. --- REQUIRES LEVEL 5',
     },
     {
         term: "Sword of Dragon's Soul",
-        definition: 'Warriors get guaranteed critical hits on Dragons! Requires level 5',
+        definition: 'Warriors get guaranteed critical hits on Dragons! --- REQUIRES LEVEL 5',
     },
     {
         term: 'Chirubim',
-        definition: 'Only for Queen of Autumn Leaves. Grants Magical Hats, Waboku & Negate Attack at the start of battle! Requires level 20.',
+        definition: 'Only for Queen of Autumn Leaves. Grants Magical Hats, Waboku & Negate Attack at the start of battle! --- REQUIRES LEVEL 20.',
     },
     {
         term: 'Laser Cannon Armor',
@@ -1095,27 +1095,27 @@ export const glossaryEntries = [
     },
     {
         term: 'Blast with Chain',
-        definition: 'Wipes away all positive status effects on an enemy with every attack! Requires level 10.',
+        definition: 'Wipes away all positive status effects on an enemy with every attack! --- REQUIRES LEVEL 10.',
     },
     {
         term: 'Magical Arm Shield',
-        definition: 'Boosts the defence of a monster by 750! Requires level 5.',
+        definition: 'Boosts the defence of a monster by 750! --- REQUIRES LEVEL 5.',
     },
     {
         term: 'Megamorph',
-        definition: 'Boost the attack of a monster by 1000 but every attack shrinks you a little more! Requires level 15.',
+        definition: 'Boost the attack of a monster by 1000 but every attack shrinks you a little more! --- REQUIRES LEVEL 15.',
     },
     {
         term: 'Metamorphosis',
-        definition: 'A monster with this item becomes the Divine class type! Requires level 10.',
+        definition: 'A monster with this item becomes the Divine class type! --- REQUIRES LEVEL 10.',
     },
     {
         term: 'Pot of Greed',
-        definition: 'Lets you draw two cards! Boosts the AP of a monster by 1 and boosts Luck by 10! Requires level 5.',
+        definition: 'Lets you draw two cards! Boosts the AP of a monster by 1 and boosts Luck by 10! --- REQUIRES LEVEL 5.',
     },
     {
         term: 'Pseudo Space',
-        definition: 'Every natural terrain bonus applies twice! Requires level 5.',
+        definition: 'Every natural terrain bonus applies twice! --- REQUIRES LEVEL 5.',
     },
     {
         term: 'Black Illusion Ritual',
