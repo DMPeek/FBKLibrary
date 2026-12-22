@@ -1,7 +1,27 @@
 import '../styles.css';
 import { Marshalls } from '../assets/marshalls';
+import { glossaryEntries } from '../assets/glossary';
 
 const statLabels = ['ATK/DEF', 'HP', 'AP'];
+const glossaryIdsByTerm = new Map(
+    glossaryEntries.filter(({ id }) => id).map(({ id, term }) => [term, id])
+);
+
+function renderMarshallAbilities(ability) {
+    const abilities = Array.isArray(ability) ? ability : [ability];
+
+    return abilities.map((name, index) => {
+        const glossaryId = glossaryIdsByTerm.get(name);
+        return (
+            <span key={name}>
+                {index > 0 && ', '}
+                {glossaryId
+                    ? <a className="marshall-ability-link" href={`/Glossary#${encodeURIComponent(glossaryId)}`}>{name}</a>
+                    : name}
+            </span>
+        );
+    });
+}
 
 export default function MarshallStats() {
     return (
@@ -63,7 +83,7 @@ export default function MarshallStats() {
                                                         {marshallName}
                                                     </th>
                                                     <td rowSpan={statLabels.length} style={{ padding: '12px 10px', verticalAlign: 'top', overflowWrap: 'anywhere' }}>
-                                                        {Array.isArray(ability) ? ability.join(', ') : ability}
+                                                        {renderMarshallAbilities(ability)}
                                                     </td>
                                                 </>
                                             )}

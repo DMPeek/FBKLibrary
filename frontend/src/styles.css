@@ -282,6 +282,15 @@ body {
     color: skyblue;
 }
 
+.marshall-ability-link,
+.marshall-ability-link:visited {
+    color: inherit;
+    text-decoration: underline;
+}
+.marshall-ability-link:hover {
+    color: skyblue;
+}
+
 .speed-glossary-link span {
   color: #ffb300;
   text-decoration: underline;
@@ -292,6 +301,14 @@ body {
 /* Keep anchored glossary rows clear of the fixed navigation bar. */
 .glossary-entry-row[id] {
     scroll-margin-top: 72px;
+}
+
+.statusIcon {
+    height: 1em;
+    width: auto;
+    margin-right: 0.4em;
+    vertical-align: middle;
+    image-rendering: pixelated;
 }
 
 .chat-section {

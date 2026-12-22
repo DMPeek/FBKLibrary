@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect, useMemo } from 'react';
 import '../styles.css';
 import { Monsters } from '../assets/monsters';
-import { glossaryEntries } from '../assets/glossary';
+import { glossaryCategories, glossaryEntries } from '../assets/glossary';
 import { calc, hpCalc, atkDefCalc, apCalc } from '../utils/lvl_calc';
 import { Chart, LineController, LineElement, PointElement, LinearScale, Title, CategoryScale, Legend } from 'chart.js';
 Chart.register(LineController, LineElement, PointElement, LinearScale, Title, CategoryScale, Legend);
@@ -56,14 +56,47 @@ const glossaryEntriesByName = new Map(
     )
 );
 
-// Render a card value as a glossary link when its term or alias has a glossary destination.
-function GlossaryValue({ value }) {
-  const display = displayValue(value);
-  const entry = glossaryEntriesByName.get(normalizeGlossaryTerm(display));
+const monsterAbilityEntriesByName = new Map(
+  (glossaryCategories.find(({ id }) => id === 'monster-abilities')?.entries ?? [])
+    .filter(({ id }) => id)
+    .flatMap(entry =>
+      [entry.term, ...(entry.aliases ?? [])].map(name => [
+        normalizeGlossaryTerm(name),
+        entry,
+      ])
+    )
+);
 
+const battleArtEntriesByName = new Map(
+  glossaryEntries
+    .filter(({ id, term }) => id && term.endsWith(' (Battle Art)'))
+    .map(entry => [
+      normalizeGlossaryTerm(entry.term.replace(/ \(Battle Art\)$/i, '')),
+      entry,
+    ])
+);
+
+function renderGlossaryLink(display, entry) {
   if (!entry) return display;
 
   return <a href={`/Glossary#${encodeURIComponent(entry.id)}`}>{display}</a>;
+}
+
+// Monster ability names resolve only to the Monster Abilities category.
+function GlossaryValue({ value }) {
+  const display = displayValue(value);
+  const entry = monsterAbilityEntriesByName.get(normalizeGlossaryTerm(display));
+
+  return renderGlossaryLink(display, entry);
+}
+
+// Prefer a specific Battle Art destination, then fall back to general battle terms.
+function BattleArtValue({ value }) {
+  const display = displayValue(value);
+  const normalizedName = normalizeGlossaryTerm(display);
+  const entry = battleArtEntriesByName.get(normalizedName) ?? glossaryEntriesByName.get(normalizedName);
+
+  return renderGlossaryLink(display, entry);
 }
 
 function renderAttackEffects(effects, unlockLevels) {
@@ -78,7 +111,7 @@ function renderAttackEffects(effects, unlockLevels) {
     return effectList.map((effect, effectIndex) => (
       <span key={`${groupIndex}-${effectIndex}-${effect}`}>
         {(groupIndex > 0 || effectIndex > 0) && ', '}
-        <GlossaryValue value={effect} /> ({displayValue(unlockLevel)})
+        <BattleArtValue value={effect} /> ({displayValue(unlockLevel)})
       </span>
     ));
   });

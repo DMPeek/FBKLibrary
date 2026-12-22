@@ -1,5 +1,26 @@
 import '../styles.css';
-import { glossaryCategories } from '../assets/glossary';
+import { glossaryCategories, glossaryEntries } from '../assets/glossary';
+
+const statusEntries = glossaryEntries.filter(({ id, icon }) => id && icon);
+const statusEntriesByName = new Map(
+    statusEntries.flatMap(entry =>
+        [entry.term, ...(entry.aliases ?? [])].map(name => [name.toLowerCase(), entry])
+    )
+);
+const escapeRegExp = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const statusMentionPattern = new RegExp(
+    `\\b(${[...statusEntriesByName.keys()].sort((a, b) => b.length - a.length).map(escapeRegExp).join('|')})\\b`,
+    'gi'
+);
+
+function renderDefinition(definition) {
+    return definition.split(statusMentionPattern).map((part, index) => {
+        const status = index % 2 === 1 ? statusEntriesByName.get(part.toLowerCase()) : null;
+        if (!status) return part;
+
+        return <a key={`${status.id}-${index}`} href={`/Glossary#${encodeURIComponent(status.id)}`}>{part}</a>;
+    });
+}
 
 export default function Glossary() {
     return (
@@ -34,10 +55,13 @@ export default function Glossary() {
                             </thead>
                             <tbody>
                                 {/* Preserve entry IDs so existing glossary links still jump to the right row. */}
-                                {entries.map(({ id: entryId, term, definition }, index) => (
+                                {entries.map(({ id: entryId, term, definition, icon }, index) => (
                                     <tr id={entryId} key={term} className="glossary-entry-row" style={{ borderBottom: '1px solid rgba(255, 255, 255, 0.16)', background: index % 2 === 1 ? 'rgba(255, 255, 255, 0.045)' : 'transparent' }}>
-                                        <th scope="row" style={{ width: '20%', padding: '16px 20px', borderRight: '1px solid rgba(255, 179, 0, 0.38)', color: '#ffd45b', textAlign: 'left', verticalAlign: 'top', overflowWrap: 'anywhere' }}>{term}</th>
-                                        <td style={{ width: '80%', padding: '16px 20px', verticalAlign: 'top', overflowWrap: 'anywhere' }}>{definition}</td>
+                                        <th scope="row" style={{ width: '20%', padding: '16px 20px', borderRight: '1px solid rgba(255, 179, 0, 0.38)', color: '#ffd45b', textAlign: 'left', verticalAlign: 'top', overflowWrap: 'anywhere' }}>
+                                            {icon && <img className="statusIcon" src={`/StatusIcons/${encodeURIComponent(icon)}`} alt="" aria-hidden="true" />}
+                                            {term}
+                                        </th>
+                                        <td style={{ width: '80%', padding: '16px 20px', verticalAlign: 'top', overflowWrap: 'anywhere' }}>{renderDefinition(definition)}</td>
                                     </tr>
                                 ))}
                             </tbody>

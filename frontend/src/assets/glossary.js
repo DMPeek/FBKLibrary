@@ -105,10 +105,12 @@ export const glossaryEntries = [
     },
     {
         id: 'blind',
+        icon: '08 Blind - frame 1.png',
         term: 'Blind',
         definition: 'Afflicted monsters are more likely to miss!',
     },
     {
+        id: 'blind-battle-art',
         term: 'Blind (Battle Art)',
         definition: 'Inflicts Blind on the enemy!',
     },
@@ -118,10 +120,12 @@ export const glossaryEntries = [
         definition: 'A monster ability that boosts the defense stat by 50%.',
     },
     {
+        id: 'card-destruction',
         term: 'Card Destruction',
         definition: 'Marshall ability that allows all monsters on the team to bypass Status Guard.',
     },
     {
+        id: 'card-of-sanctity',
         term: 'Card of Sanctity',
         definition: 'Allows monsters without any magic to equip one school of magic!',
     },
@@ -139,6 +143,7 @@ export const glossaryEntries = [
         definition: 'Changes the time of day to Night. Requires level 10.',
     },
     {
+        id: 'cloning',
         term: 'Cloning',
         definition: 'Copies the first ability of an enemy marshall!',
     },
@@ -148,19 +153,23 @@ export const glossaryEntries = [
         definition: 'Boosts the attack of the whole team by 1500 when both other allies are beasts.',
     },
     {
+        id: 'code-hack',
         term: 'Code Hack',
         definition: 'Allows the middle monster of a team to always go first!',
     },
     {
+        id: 'comic-hand',
         term: 'Comic Hand',
         definition: 'Allows the monsters of this marshall to bypass guard!',
     },
     {
         id: 'confusion',
+        icon: '07 Confusion - frame 1.png',
         term: 'Confusion',
         definition: "Afflicted monsters' basic attacks hit random targets!",
     },
     {
+        id: 'confusion-battle-art',
         term: 'Confusion (Battle Art)',
         definition: 'Inflicts Confusion on the enemy!',
     },
@@ -170,6 +179,7 @@ export const glossaryEntries = [
         definition: 'A monster ability that has a 33% chance to confuse the enemy when attacked.',
     },
     {
+        id: 'constructor',
         term: 'Constructor',
         definition: 'Allows Equipment to be built in Castles/Towns!',
     },
@@ -183,6 +193,7 @@ export const glossaryEntries = [
         definition: 'All machine monsters gain Haste! Requires level 5.',
     },
     {
+        id: 'creeping-darkness',
         term: 'Creeping Darkness',
         definition: 'The entire enemy team starts the battle with Blind!',
     },
@@ -213,11 +224,13 @@ export const glossaryEntries = [
         definition: 'Summon a random monster to your side! Including Gods!',
     },
     {
+        id: 'discount',
         term: 'Discount',
         definition: 'Lowers the price of items in shops by 25%!',
     },
     {
-        term: 'Dodge roll',
+        id: 'dodge-roll',
+        term: 'Dodge Roll',
         definition: 'Avoids all cannons fire if every monster is the Walking movement type.',
     },
     {
@@ -251,6 +264,7 @@ export const glossaryEntries = [
         definition: 'A random foe loses the use of one of its items! Requires level 5.',
     },
     {
+        id: 'enemy-controller',
         term: 'Enemy Controller',
         definition: 'Prevents your opponent from using Magic Items!',
     },
@@ -290,10 +304,12 @@ export const glossaryEntries = [
     },
     {
         id: 'float',
+        icon: '10 Float - frame 1.png',
         term: 'Float',
         definition: 'A monster with this status has a 33% chance to resists any negative status effect from any source!',
     },
     {
+        id: 'float-battle-art',
         term: 'Float (Battle Art)',
         definition: 'Grants Float to the attacker!',
     },
@@ -315,10 +331,12 @@ export const glossaryEntries = [
     },
     {
         id: 'haste',
+        icon: '14 Haste - frame 1.png',
         term: 'Haste',
         definition: 'Moves first in turn order for 1 turn!',
     },
     {
+        id: 'haste-battle-art',
         term: 'Haste (Battle Art)',
         definition: 'Grants the attacker Haste!',
     },
@@ -327,27 +345,33 @@ export const glossaryEntries = [
         definition: 'Garrisoned monsters heal faster & enables the HEALING command. Can spend gold to heal quicker.',
     },
     {
+        id: 'healing',
         term: 'Healing',
         definition: 'Bases heal faster! This ability also grants base defenders Super Stamina!',
     },
     {
         id: 'heal-block',
+        icon: '18 Heal Block - frame 1.png',
         term: 'Heal Block',
         definition: 'No heals of any kind and no revives! Heal+Cure items like Dian Keto still cure.',
     },
     {
+        id: 'heal-block-battle-art',
         term: 'Heal Block (Battle Art)',
         definition: 'Inflicts Heal Block on the enemy!',
     },
     {
+        id: 'heart-of-the-underdog',
         term: 'Heart of the Underdog',
         definition: 'Once per mission, a monster about to be killed survives with 1HP!',
     },
     {
+        id: 'heavy-storm',
         term: 'Heavy Storm',
         definition: 'Hides the Battle Screen from your enemy!',
     },
     {
+        id: 'hope-for-escape',
         term: 'Hope for Escape',
         definition: 'Allows the first escape of the mission to always succeed, the rest always fail!',
     },
@@ -411,27 +435,34 @@ export const glossaryEntries = [
         definition: 'All Spellcasters gain 1500 attack but are Silenced! Requires level 5.',
     },
     {
+        id: 'magic-craft',
         term: 'Magic Craft',
         definition: 'Adds Magic Craft 1000 to all monsters on the team!',
     },
     {
+        id: 'magicalibra',
         term: 'Magicalibra',
         definition: 'Shows the likelihood of basic attacks landing & critically hitting!',
     },
     {
+        id: 'magical-hats',
+        icon: '02 Magical Hats - frame 1.png',
         term: 'Magical Hats',
         definition: 'A monster with this status take x0.8 damage from Magical attacks! Magic items count as Magical damage.',
     },
     {
+        id: 'magical-hats-battle-art',
         term: 'Magical Hats (Battle Art)',
         definition: 'Grants Magical Hats to the attacker!',
     },
     {
         id: 'mark',
+        icon: '17 Mark - frame 1.png',
         term: 'Mark',
         definition: 'Afflicted monsters cannot dodge attacks and attackers have +10% critical chance!',
     },
     {
+        id: 'mark-battle-art',
         term: 'Mark (Battle Art)',
         definition: 'Inflicts Mark on the enemy!',
     },
@@ -440,15 +471,18 @@ export const glossaryEntries = [
         definition: 'Leaders who command the monsters deployed in combat. Sometimes have their own abilities.',
     },
     {
+        id: 'master-of-the-egyptian-gods',
         term: 'Master of the Egyptian Gods',
         definition: 'Permits the use of items that summon the Egyptian Gods!',
     },
     {
         id: 'mini',
+        icon: '09 Mini - frame 4.png',
         term: 'Mini',
         definition: 'Afflicted monster lose 10% of max LP for the battle. Lasts about 3 turns.',
     },
     {
+        id: 'mini-battle-art',
         term: 'Mini (Battle Art)',
         definition: 'Inflicts Mini on the enemy!',
     },
@@ -478,14 +512,18 @@ export const glossaryEntries = [
         definition: 'Determines whether a leading monster for a marshall team will be Walking (W), Flying (F), or Swimming (S)',
     },
     {
+        id: 'navy',
         term: 'Navy',
         definition: 'Boosts the overworld speed of Swimming type monsters by one stage.',
     },
     {
+        id: 'negate-attack',
+        icon: '04 Negate Attack - frame 1.png',
         term: 'Negate Attack',
         definition: 'A monster with this status take x0.8 damage from Artificial & Biological attacks!',
     },
     {
+        id: 'negate-attack-battle-art',
         term: 'Negate Attack (Battle Art)',
         definition: 'Grants Negate Attack to the attacker!',
     },
@@ -501,10 +539,12 @@ export const glossaryEntries = [
     },
     {
         id: 'paralysis',
+        icon: '06 Paralysis - frame 1.png',
         term: 'Paralysis',
         definition: 'Afflicted monsters cannot move!',
     },
     {
+        id: 'paralysis-battle-art',
         term: 'Paralysis (Battle Art)',
         definition: 'Inflicts Paralysis on the enemy!',
     },
@@ -514,6 +554,7 @@ export const glossaryEntries = [
         definition: 'A monster ability that has a 33% chance to paralyze the enemy when attacked.',
     },
     {
+        id: 'parasite-paracide',
         term: 'Parasite Paracide',
         definition: 'Poisons the entire enemy team at the start of battle!',
     },
@@ -525,10 +566,12 @@ export const glossaryEntries = [
     {
         id: 'poison',
         aliases: ['Poison 1', 'Poison 2', 'Poison 3', 'Poison 4', 'Poison 5', 'Poison 6'],
+        icon: '05 Poison - frame 2.png',
         term: 'Poison',
         definition: 'Afflicted monsters take damage each turn!',
     },
     {
+        id: 'poison-battle-art',
         term: 'Poison (Battle Art)',
         definition: 'Inflicts Poison on the enemy!',
     },
@@ -546,10 +589,12 @@ export const glossaryEntries = [
         definition: 'All spirits gain 1 AP and 250 attack! Requires level 5.',
     },
     {
+        id: 'pride-of-the-weak',
         term: 'Pride of the Weak',
         definition: 'Automatically rematches the opponent if the fight is not finished!',
     },
     {
+        id: 'pure-power',
         term: 'Pure Power',
         definition: 'A monster ability that boosts attack by 50%.'
     },
@@ -596,10 +641,12 @@ export const glossaryEntries = [
     },
     {
         id: 'riposte',
+        icon: '15 Riposte - frame 2.png',
         term: 'Riposte',
         definition: 'When surviving an attack, has a 33% chance to counter with a basic attack at 50% ATK!',
     },
     {
+        id: 'riposte-battle-art',
         term: 'Riposte (Battle Art)',
         definition: 'Grants the attacker Riposte!',
     },
@@ -618,10 +665,12 @@ export const glossaryEntries = [
     },
     {
         id: 'silence',
+        icon: '16 Silence - frame 3.png',
         term: 'Silence',
         definition: 'Only Basic Attacks (and Info option) available! Cancels Specials and Combo Attacks.',
     },
     {
+        id: 'silence-battle-art',
         term: 'Silence (Battle Art)',
         definition: 'Inflicts Silence on the enemy!',
     },
@@ -632,10 +681,12 @@ export const glossaryEntries = [
     },
     {
         id: 'slow',
+        icon: '13 Slow - frame 1.png',
         term: 'Slow',
         definition: 'Moves last in turn order for one turn!',
     },
     {
+        id: 'slow-battle-art',
         term: 'Slow (Battle Art)',
         definition: 'Inflicts Slow on the enemy!',
     },
@@ -644,6 +695,7 @@ export const glossaryEntries = [
         definition: 'The battlefield becomes a Field! Field-Adepts gain their bonus! Requires level 10.',
     },
     {
+        id: 'soul-absorption',
         term: 'Soul Absorption',
         definition: 'When an ally monster dies, boosts the AP of the rest of the team by 2!',
     },
@@ -713,10 +765,13 @@ export const glossaryEntries = [
     },
     {
         id: 'stone',
+        aliases: ['Stone'],
+        icon: '12 Stone - frame 2.png',
         term: 'Stone (Petrification)',
         definition: 'Turns a monster to stone! It cannot act!',
     },
     {
+        id: 'stone-battle-art',
         term: 'Stone (Battle Art)',
         definition: 'Inflicts Stone on the enemy!',
     },
@@ -735,10 +790,13 @@ export const glossaryEntries = [
         definition: 'A monster ability that applies the Super Stamina status effect to the monster with this ability at the start of a battle.',
     },
     {
+        id: 'super-stamina-battle-art',
         term: 'Super Stamina (Battle Art)',
         definition: 'Grants the attacker Super Stamina!',
     },
     {
+        id: 'super-stamina-status',
+        icon: '01 Super Stamina - frame 1.png',
         term: 'Super Stamina',
         definition: 'Positive status effect that heals the affected monster on each of their turns.',
     },
@@ -758,10 +816,13 @@ export const glossaryEntries = [
         definition: 'A monster ability incflicts any status effect received back onto the inflicter.',
     },
     {
+        id: 'take-flight',
         term: 'Take Flight',
         definition: 'Avoids all cannon fire every monster has the Flying movement type!',
     },
     {
+        id: 'taunt-status',
+        icon: '11 Taunt - frame 1.png',
         term: 'Taunt',
         definition: 'Enemies can only target this monster until it is attacked!',
     },
@@ -772,14 +833,17 @@ export const glossaryEntries = [
         definition: 'A monster ability that has a 33% chance to Taunt the enemy when attacked',
     },
     {
+        id: 'taunt-battle-art',
         term: 'Taunt (Battle Art)',
         definition: 'Grants the attacker Taunt!',
     },
     {
+        id: 'the-engineer',
         term: 'The Engineer',
         definition: 'Prevents the enemy team from using special attacks!',
     },
     {
+        id: 'the-true-name',
         term: 'The True Name',
         definition: 'Marshall ability that only allows duels to happen from the leader of a campaign (Yugi/Kaiba/Joey in their respective campaigns).',
     },
@@ -821,10 +885,13 @@ export const glossaryEntries = [
         definition: '+10% damage per debuff on the enemy!',
     },
     {
+        id: 'waboku',
+        icon: '03 Waboku - frame 1.png',
         term: 'Waboku',
         definition: 'A monster with this status take x0.8 damage from Elemental & Energy attacks!',
     },
     {
+        id: 'waboku-battle-art',
         term: 'Waboku (Battle Art)',
         definition: 'Grants Waboku to the attacker!',
     },
@@ -1105,7 +1172,7 @@ const glossaryCategoryDefinitions = [
         title: 'Status Effects',
         terms: [
             'Blind', 'Confusion', 'Float', 'Haste', 'Heal Block', 'Magical Hats', 'Mark', 'Mini', 'Negate Attack', 
-            'Paralysis', 'Poison', 'Riposte', 'Silence', 'Slow', 'Stone (Petrification', 'Super Stamina', 'Taunt', 'Waboku',
+            'Paralysis', 'Poison', 'Riposte', 'Silence', 'Slow', 'Stone (Petrification)', 'Super Stamina', 'Taunt', 'Waboku',
         ],
     },
     {
@@ -1212,7 +1279,13 @@ const glossaryCategoryDefinitions = [
         terms: [
             'AP-Drain', 'Battle Arts Effect', 'Beast-Killer', 'Drain Touch', 'Dragon-Killer',
             'Fiend-Killer', 'Machine-Killer', 'Slow', 'Spellcaster-Killer', 'Spirit-Killer',
-            'Undodgeable', 'Warrior-Killer',
+            'Undodgeable', 'Warrior-Killer', 'Blind (Battle Art)', 'Confusion (Battle Art)',
+            'Float (Battle Art)', 'Haste (Battle Art)', 'Heal Block (Battle Art)',
+            'Magical Hats (Battle Art)', 'Mark (Battle Art)', 'Mini (Battle Art)',
+            'Negate Attack (Battle Art)', 'Paralysis (Battle Art)', 'Poison (Battle Art)',
+            'Riposte (Battle Art)', 'Silence (Battle Art)', 'Slow (Battle Art)',
+            'Stone (Battle Art)', 'Super Stamina (Battle Art)', 'Taunt (Battle Art)',
+            'Waboku (Battle Art)',
         ],
     },
     {
@@ -1223,12 +1296,12 @@ const glossaryCategoryDefinitions = [
             'Astral Barrier', 'Attack The Moon!', 'Berserker Soul', 'Berserk Scales', 
             'Big Bang Shot', 'Black Rose Gale', 'Bulwark', 'Castle-Adept', 'Closed Forest', 'Confusion Chaff', 
             'Control Magic', 'Cyber Armor', 'Defensive Magic', "Dragon's Rage", 'Double Defender', 
-            'Durable', 'Ego Boost', 'Field-Adept', "Fiend's Sanctuary", 'Forest-Adept', 'Limiter Removal', 
-            'Lucky', 'Lucky Chance', 'Mountain-Adept', 'Night-Adept', 'Offensive Magic', 'Paralyzing Potion', 
-            'Poison Fangs', 'Pure Power', 'Reinforcement of the Army', 'Release Restraint', 'Reverse Trap', 
+            'Durable', 'Ego Boost', 'Field-Adept', "Fiend's Sanctuary", 'Forest-Adept', 'Last Turn',
+            'Limiter Removal', 'Lucky', 'Lucky Chance', 'Mountain-Adept', 'Night-Adept', 'Offensive Magic',
+            'Paralyzing Potion', 'Poison Fangs', 'Pure Power', 'Reinforcement of the Army', 'Release Restraint', 'Reverse Trap',
             'Ring of Defence', 'Ring of Destruction', 'Sacrifice', 'Slime Reborn', 'Snatch Steal', 'Snipe Hunter', 
-            'Solar-Adept', 'Soul Release', 'Spirit Barrier', 'Status Guard', 'Super Stamina (Ability)', 'Swift', 
-            'Synchronized Realm', 'Taunt (Ability)','Toon Kingdom', 'Triple Attack', 
+            'Solar-Adept', 'Soul Release', 'Spirit Barrier', 'Status Guard', 'Super Stamina (Ability)',
+            'Surprise Attack from Beyond', 'Swift', 'Synchronized Realm', 'Taunt (Ability)','Toon Kingdom', 'Triple Attack',
             'United We Stand', 'Wasteland-Adept', 'Water-Adept', 'Weapon Change',
         ],
     },
