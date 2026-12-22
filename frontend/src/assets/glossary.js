@@ -176,7 +176,7 @@ export const glossaryEntries = [
     {
         id: 'confusion-chaff',
         term: 'Confusion Chaff',
-        definition: 'A monster ability that has a 33% chance to confuse the enemy when attacked.',
+        definition: 'A monster ability that has a 33% chance to cause confusion to the enemy when attacked.',
     },
     {
         id: 'constructor',
@@ -551,12 +551,12 @@ export const glossaryEntries = [
     {
         id: 'paralyzing-potion',
         term: 'Paralyzing Potion',
-        definition: 'A monster ability that has a 33% chance to paralyze the enemy when attacked.',
+        definition: 'A monster ability that has a 33% chance to inflict Paralysis on the enemy when attacked.',
     },
     {
         id: 'parasite-paracide',
         term: 'Parasite Paracide',
-        definition: 'Poisons the entire enemy team at the start of battle!',
+        definition: 'Poison the entire enemy team at the start of battle!',
     },
     {
         id: 'persecutter',
@@ -849,7 +849,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Time Roulette',
-        definition: 'Every monster is paralyzed, even through Status Guard & all speeds become equal!',
+        definition: 'Every monster gets Paralysis, even through Status Guard & all speeds become equal!',
     },
     {
         id: 'Toon Kingdom',
@@ -935,7 +935,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Germ Infection',
-        definition: 'Poisons all enemy monsters!',
+        definition: 'Poison all enemy monsters!',
     },
     {
         term: 'Hinotama',
@@ -951,7 +951,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Solemn Warning',
-        definition: 'Prevents the enemy team from healing! Requires level 20.',
+        definition: 'Prevents the enemy team from healing! AOE Heal Block. Requires level 20.',
     },
     {
         term: 'Soul Drain',
@@ -959,7 +959,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Stop Defense',
-        definition: 'Defenses fall silent! Silences all enemy monsters! Requires level 20.',
+        definition: 'Defenses fall silent! Silence all enemy monsters! Requires level 20.',
     },
     {
         term: 'Gift of the Mystical Elf',
@@ -983,7 +983,7 @@ export const glossaryEntries = [
     },
     {
         term: 'Yami',
-        definition: 'Blinds all enemy monsters! Requires level 15.',
+        definition: 'Blind all enemy monsters! Requires level 15.',
     },
     {
         term: 'Yellow Luster Shield',
@@ -999,11 +999,11 @@ export const glossaryEntries = [
     },
     {
         term: 'Raimei',
-        definition: 'Paralyzes all enemy monsters! Requires level 35.',
+        definition: 'Inflicts Paralysis on all enemy monsters! Requires level 35.',
     },
     {
         term: 'Shadow Spell',
-        definition: 'Paralyzes one enemy monster!',
+        definition: 'Inflicts Paralysis one enemy monster!',
     },
     {
         term: 'Slow Tempo',
