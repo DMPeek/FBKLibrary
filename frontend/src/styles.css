@@ -267,9 +267,57 @@ body {
     border-radius: 4px;
     padding: 0.16rem 0.4rem;
 }
-.monster-field span:first-child {
+.monster-field > span:first-child {
     color: #ffb300;
     font-weight: 500;
+}
+
+/* Keep glossary links readable in cards, with white text on hover. */
+.monster-card a,
+.monster-card a:visited {
+    color: inherit;
+    text-decoration: underline;
+}
+.monster-card a:hover {
+    color: skyblue;
+}
+
+.marshall-ability-link,
+.marshall-ability-link:visited {
+    color: inherit;
+    text-decoration: underline;
+}
+.marshall-ability-link:hover {
+    color: skyblue;
+}
+
+.speed-glossary-link span {
+  color: #ffb300;
+  text-decoration: underline;
+  text-decoration-color: #ffb300;
+  text-underline-offset: 2px;
+}
+
+/* Keep anchored glossary rows clear of the fixed navigation bar. */
+.glossary-entry-row[id] {
+    scroll-margin-top: 72px;
+}
+
+.glossary-entry-row td a,
+.glossary-entry-row td a:visited {
+    color: #646cff;
+    text-decoration: underline;
+}
+.glossary-entry-row td a:hover {
+    color: skyblue;
+}
+
+.statusIcon {
+    height: 1em;
+    width: auto;
+    margin-right: 0.4em;
+    vertical-align: middle;
+    image-rendering: pixelated;
 }
 
 .chat-section {
@@ -630,7 +678,7 @@ body.lvl-calc .comparison-graphs-grid canvas {
     transition: box-shadow 0.2s;
     width: 100%;
     height: 100%;
-    max-height: 500px;
+    max-height: 600px;
 }
 .monster-card.hidden {
     display: none;
@@ -662,7 +710,7 @@ body.lvl-calc .comparison-graphs-grid canvas {
     border-radius: 4px;
     padding: 0.16rem 0.4rem;
 }
-.monster-field span:first-child {
+.monster-field > span:first-child {
     color: #ffb300;
     font-weight: 500;
 }

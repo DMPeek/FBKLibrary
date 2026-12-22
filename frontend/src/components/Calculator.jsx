@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect, useMemo } from 'react';
 import '../styles.css';
 import { Monsters } from '../assets/monsters';
+import { glossaryCategories, glossaryEntries } from '../assets/glossary';
 import { calc, hpCalc, atkDefCalc, apCalc } from '../utils/lvl_calc';
 import { Chart, LineController, LineElement, PointElement, LinearScale, Title, CategoryScale, Legend } from 'chart.js';
 Chart.register(LineController, LineElement, PointElement, LinearScale, Title, CategoryScale, Legend);
@@ -32,6 +33,89 @@ function displayValue(val) {
   return val;
 }
 
+// Next three blocks of code create a data-driven glossary resolver for dynamic link mapping
+
+// Normalize punctuation and capitalization so equivalent labels use the same lookup key.
+function normalizeGlossaryTerm(value) {
+  return String(value ?? '')
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+// Index glossary terms and aliases once; entries without IDs cannot be link destinations.
+const glossaryEntriesByName = new Map(
+  glossaryEntries
+    .filter(({ id }) => id)
+    .flatMap(entry =>
+      [entry.term, ...(entry.aliases ?? [])].map(name => [
+        normalizeGlossaryTerm(name),
+        entry,
+      ])
+    )
+);
+
+const monsterAbilityEntriesByName = new Map(
+  (glossaryCategories.find(({ id }) => id === 'monster-abilities')?.entries ?? [])
+    .filter(({ id }) => id)
+    .flatMap(entry =>
+      [entry.term, ...(entry.aliases ?? [])].map(name => [
+        normalizeGlossaryTerm(name),
+        entry,
+      ])
+    )
+);
+
+const battleArtEntriesByName = new Map(
+  glossaryEntries
+    .filter(({ id, term }) => id && term.endsWith(' (Battle Art)'))
+    .map(entry => [
+      normalizeGlossaryTerm(entry.term.replace(/ \(Battle Art\)$/i, '')),
+      entry,
+    ])
+);
+
+function renderGlossaryLink(display, entry) {
+  if (!entry) return display;
+
+  return <a href={`/Glossary#${encodeURIComponent(entry.id)}`}>{display}</a>;
+}
+
+// Monster ability names resolve only to the Monster Abilities category.
+function GlossaryValue({ value }) {
+  const display = displayValue(value);
+  const entry = monsterAbilityEntriesByName.get(normalizeGlossaryTerm(display));
+
+  return renderGlossaryLink(display, entry);
+}
+
+// Prefer a specific Battle Art destination, then fall back to general battle terms.
+function BattleArtValue({ value }) {
+  const display = displayValue(value);
+  const normalizedName = normalizeGlossaryTerm(display);
+  const entry = battleArtEntriesByName.get(normalizedName) ?? glossaryEntriesByName.get(normalizedName);
+
+  return renderGlossaryLink(display, entry);
+}
+
+function renderAttackEffects(effects, unlockLevels) {
+  const effectGroups = Array.isArray(effects) ? effects : [effects];
+
+  return effectGroups.flatMap((group, groupIndex) => {
+    const effectList = Array.isArray(group) ? group : [group];
+    const unlockLevel = Array.isArray(unlockLevels)
+      ? unlockLevels[groupIndex] ?? -1
+      : unlockLevels;
+
+    return effectList.map((effect, effectIndex) => (
+      <span key={`${groupIndex}-${effectIndex}-${effect}`}>
+        {(groupIndex > 0 || effectIndex > 0) && ', '}
+        <BattleArtValue value={effect} /> ({displayValue(unlockLevel)})
+      </span>
+    ));
+  });
+}
 
 // sets up comparison specific monster cards
 function MonsterCard({ monster, level, onLevelChange, statCompare }) {
@@ -84,21 +168,24 @@ function MonsterCard({ monster, level, onLevelChange, statCompare }) {
 
       <h2>{monster.monsterName}</h2>
       <div className="monster-fields-grid">
-        <div className="monster-field"><span>Class:</span> <span>{displayValue(monster.class)}</span></div>
+        <div className="monster-field"><span>Class:</span> <span>{displayValue(Array.isArray(monster.class) ? monster.class.join(', ') : monster.class)}</span></div>
         <div className="monster-field"><span>GT:</span> <span>{displayValue(monster.gt)}</span></div>
         <div className="monster-field"><span>HP:</span> <span style={getStatColor('hp')}>{displayValue(stats[0])}</span></div>
         <div className="monster-field"><span>AP:</span> <span style={getStatColor('ap')}>{displayValue(stats[3])}</span></div>
         <div className="monster-field"><span>ATK:</span> <span style={getStatColor('atk')}>{displayValue(stats[1])}</span></div>
         <div className="monster-field"><span>DEF:</span> <span style={getStatColor('def')}>{displayValue(stats[2])}</span></div>
         <div className="monster-field"><span>Luck:</span> <span>{displayValue(monster.luck)}</span></div>
-        <div className="monster-field"><span>Speed:</span> <span>{displayValue(monster.speed)}</span></div>
+        <div className="monster-field"><a className='speed-glossary-link' href='/Glossary#speed'><span >Speed:</span></a> <span>{displayValue(monster.speed)}</span></div>
       </div>
-      <div className="monster-field"><span>Battle Arts Effect:</span> <span>{displayValue(monster.attackEffect)} ({displayValue(monster.attackEffectUnlockLvl)})</span></div>
+        {/* Link glossary-matched effect and ability names while leaving unlock levels as plain text. */}
+      <div className="monster-field"><span>Battle Arts Effect:</span> <span>{renderAttackEffects(monster.attackEffect, monster.attackEffectUnlockLvl)}</span></div>
+      <div className="monster-field"><span>Attack Damage Type:</span> <span>{displayValue(monster.attackDamageType)}</span></div>
       <div className="monster-field"><span>Special Name:</span> <span>{displayValue(monster.specialName)} ({displayValue(monster.specialUnlockLvl)})</span></div>
       <div className="monster-field"><span>Special Description:</span> <span>{displayValue(monster.specialEffect)}</span></div>
-      <div className="monster-field"><span>Ability 1:</span> <span>{displayValue(monster.ability1)} ({displayValue(monster.ability1UnlockLvl)})</span></div>
-      <div className="monster-field"><span>Ability 2:</span> <span>{displayValue(monster.ability2)} ({displayValue(monster.ability2UnlockLvl)})</span></div>
-      <div className="monster-field"><span>Ability 3:</span> <span>{displayValue(monster.ability3)} ({displayValue(monster.ability3UnlockLvl)})</span></div>
+      <div className="monster-field"><span>Special Damage Type:</span> <span>{displayValue(monster.specialDamageType)}</span></div>
+      <div className="monster-field"><span>Ability 1:</span> <span><GlossaryValue value={monster.ability1} /> ({displayValue(monster.ability1UnlockLvl)})</span></div>
+      <div className="monster-field"><span>Ability 2:</span> <span><GlossaryValue value={monster.ability2} /> ({displayValue(monster.ability2UnlockLvl)})</span></div>
+      <div className="monster-field"><span>Ability 3:</span> <span><GlossaryValue value={monster.ability3} /> ({displayValue(monster.ability3UnlockLvl)})</span></div>
     </div> // ^^^^^^^^^^^^ builds out the monster stats on the card from the hardcoded DB, plus stat colors for this one
   );
 }
@@ -371,17 +458,19 @@ export default function Compare() {
     <div>
       <header className="header-bar">
         <div className="header-left">
-          <a href="/" className="logo">FBK Labs</a>
+          <a href="/Home" className="logo">Home</a>
 
         </div>
         <nav className="header-right">
-          <a href="/">Calculator</a>
+          <a href="/Calculator">Calculator</a>
           <a href="/Orbs">Orbs</a>
           <a href="/TeamBuilder">Team Builder</a>
+          <a href="/Glossary">Glossary</a>
+          <a href="/MarshallStats">Marshall Stats</a>
         </nav>
       </header>
       <main className="main-content compare-layout" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'flex-start', minHeight: '100vh', width: '100vw', marginTop: '56px' }}>
-        <h2 style={{marginBottom: '24px', textAlign: 'center', marginLeft: '100px', marginRight: '100px'}}>Select mons to look up stats for. Can pick 1-3 for comparing and contrasting. Highest numbers for HP, ATK, DEF, and AP for the monsters will be highlighted <span style={{color:'#39ff14'}}>GREEN</span> while lower numbers are <span style={{color:'#ff3b3b'}}>RED</span></h2>
+        <h2 style={{marginBottom: '24px', textAlign: 'center', marginLeft: '100px', marginRight: '100px'}}>Select mons to look up stats for. Can pick 1-3 for comparing and contrasting. Highest numbers for HP, ATK, DEF, and AP for the monsters will be highlighted <span style={{color:'#39ff14'}}>GREEN</span> while lower numbers are <span style={{color:'#ff3b3b'}}>RED</span>. Click underlined terms to learn what they do in the glossary.</h2>
         <button
           onClick={() => {
             setSearch1('');
@@ -532,7 +621,7 @@ export default function Compare() {
           </div>
         </div>
         {/* Individual stat graphs row below cards */}
-        <div className="individual-graphs-row" style={{ width: '100%', display: 'flex', justifyContent: 'center', gap: '32px', margin: '32px 0 0 0', flexWrap: 'wrap' }}>
+        <div className="individual-graphs-row" style={{ width: '100%', display: 'flex', justifyContent: 'center', gap: '32px', margin: '64px 0 0 0', flexWrap: 'wrap' }}>
           <div style={{ width: '500px', display: 'flex', justifyContent: 'center' }}>
             <StatGraph monster={selectedMonsters[0]} idx={0} />
           </div>
