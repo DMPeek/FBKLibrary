@@ -1278,7 +1278,7 @@ const glossaryCategoryDefinitions = [
         title: 'Battle Terms',
         terms: [
             'AP-Drain', 'Battle Arts Effect', 'Beast-Killer', 'Drain Touch', 'Dragon-Killer',
-            'Fiend-Killer', 'Machine-Killer', 'Slow', 'Spellcaster-Killer', 'Spirit-Killer',
+            'Fiend-Killer', 'Machine-Killer', 'Spellcaster-Killer', 'Spirit-Killer',
             'Undodgeable', 'Warrior-Killer', 'Blind (Battle Art)', 'Confusion (Battle Art)',
             'Float (Battle Art)', 'Haste (Battle Art)', 'Heal Block (Battle Art)',
             'Magical Hats (Battle Art)', 'Mark (Battle Art)', 'Mini (Battle Art)',
