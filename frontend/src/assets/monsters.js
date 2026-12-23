@@ -3545,7 +3545,7 @@ export const Monsters = [
   attackDamageType: "Artificial",
   specialUnlockLvl: -1,
   specialName: "No Effect",
-  specialEffect: "Increase all Beast's Attack by 2500",
+  specialEffect: "No Effect",
   specialDamageType: "No Effect",
   ability1UnlockLvl: 1,
   ability1: "Forest-Adept",
