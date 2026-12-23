@@ -764,16 +764,16 @@ export const glossaryEntries = [
         definition: 'A monster ability that prevents any negative status effects from afflicting the monster with this ability.',
     },
     {
-        id: 'stone',
-        aliases: ['Stone'],
+        id: 'petrify',
+        aliases: ['petrifies', 'petrify'],
         icon: '12 Stone - frame 2.png',
-        term: 'Stone (Petrification)',
-        definition: 'Turns a monster to Stone! It cannot act!',
+        term: 'Petrify',
+        definition: 'Turns a monster to stone! It cannot act!',
     },
     {
-        id: 'stone-battle-art',
-        term: 'Stone (Battle Art)',
-        definition: 'Inflicts Stone on the enemy!',
+        id: 'petrify-battle-art',
+        term: 'Petrify (Battle Art)',
+        definition: 'Inflicts Petrify on the enemy!',
     },
     {
         term: 'Superdreadnaught Rail Cannon Gustav Max',
@@ -1172,7 +1172,7 @@ const glossaryCategoryDefinitions = [
         title: 'Status Effects',
         terms: [
             'Blind', 'Confusion', 'Float', 'Haste', 'Heal Block', 'Magical Hats', 'Mark', 'Mini', 'Negate Attack', 
-            'Paralysis', 'Poison', 'Riposte', 'Silence', 'Slow', 'Stone (Petrification)', 'Super Stamina', 'Taunt', 'Waboku',
+            'Paralysis', 'Poison', 'Riposte', 'Silence', 'Slow', 'Petrify', 'Super Stamina', 'Taunt', 'Waboku',
         ],
     },
     {
@@ -1284,7 +1284,7 @@ const glossaryCategoryDefinitions = [
             'Magical Hats (Battle Art)', 'Mark (Battle Art)', 'Mini (Battle Art)',
             'Negate Attack (Battle Art)', 'Paralysis (Battle Art)', 'Poison (Battle Art)',
             'Riposte (Battle Art)', 'Silence (Battle Art)', 'Slow (Battle Art)',
-            'Stone (Battle Art)', 'Super Stamina (Battle Art)', 'Taunt (Battle Art)',
+            'Petrify (Battle Art)', 'Super Stamina (Battle Art)', 'Taunt (Battle Art)',
             'Waboku (Battle Art)',
         ],
     },
