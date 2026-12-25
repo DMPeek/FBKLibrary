@@ -1,13 +1,26 @@
 .home-page {
+    position: fixed;
+    inset: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 100vw;
-    min-height: 100vh;
+    overflow: hidden;
     padding: 32px 20px;
-    background: #d3d3d3;
-    color: #000;
+    isolation: isolate;
+    background: #161616;
+    color: #ffb300;
     font-size: 1rem;
+}
+
+.home-page::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.28)),
+        url('../../assets/Falsebound_Background.png') center / 100% 100% no-repeat;
+    content: '';
+    filter: grayscale(100%);
 }
 
 .home-links {
@@ -20,10 +33,11 @@
 
 .home-links a,
 .home-link-disabled {
-    color: #000;
+    color: #ffb300;
     font-size: clamp(1.2rem, 3vw, 1.8rem);
     font-weight: 600;
     text-decoration: none;
+    text-shadow: 0 1px 4px #000;
     transition: color 0.2s ease;
 }
 
