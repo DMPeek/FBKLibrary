@@ -1,4 +1,4 @@
-import './Home.css';
+import './stylings/Home.css';
 
 const homeLinks = [
     { label: 'FBK Labs', href: '/Calculator' },

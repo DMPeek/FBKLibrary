@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import './Password.css';
+import './stylings/Password.css';
 
 const SITE_PASSWORD = 'BigDh4rma84';
 export const ACCESS_SESSION_KEY = 'fbk-site-access';
