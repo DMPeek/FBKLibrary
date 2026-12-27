@@ -30,7 +30,7 @@ if (monsterAnimations.length === 0) {
 
 const homeLinks = [
     { label: 'FBK Labs', href: '/Calculator' },
-    { label: 'Level Guides', href: 'https://docs.google.com/spreadsheets/d/1_gngIjRrCRPt5UtrTde_dVIBCFNxgpC15G2oLCHLnH0/edit?gid=0#gid=0' },
+    { label: 'Level Guides', href: '/Home' },
     { label: 'Shopping Guide', href: '/Home' },
     { label: 'Spoiler Free Roaming Encounters', href: '/Home' },
     { label: 'Draft League', href: '/Home' },
