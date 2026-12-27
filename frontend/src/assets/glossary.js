@@ -363,7 +363,7 @@ export const glossaryEntries = [
     {
         id: 'healing',
         term: 'Healing',
-        definition: 'Bases heal faster! This ability also grants base defenders Super Stamina!',
+        definition: 'Bases heal faster! This ability also grants base defenders Super Stamina! Healer Equipment is required.',
     },
     {
         id: 'heal-block',
@@ -902,10 +902,6 @@ export const glossaryEntries = [
         definition: 'A monster ability that allows basic attacks to reduce the enemy max LP by 50% of damage dealt',
     },
     {
-        term: 'Trade Union',
-        definition: 'The trader is always open at the base.',
-    },
-    {
         term: 'Trap Hole',
         definition: 'Disables the Escape command!',
     },
@@ -1229,7 +1225,7 @@ const glossaryCategoryDefinitions = [
         title: 'Equipment Types',
         terms: [
             'Anti-Air Cannon', 'Anti-Ground Cannon', 'Barricade', 'Healer (Equipment)', 
-            'Resupply', 'Superdreadnaught Rail Cannon Gustav Max', 'Trade Union', 'Watch Tower'
+            'Resupply', 'Superdreadnaught Rail Cannon Gustav Max', 'Watch Tower'
         ],
     },
     {
