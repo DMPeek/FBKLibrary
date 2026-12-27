@@ -62,6 +62,10 @@ export const glossaryEntries = [
         definition: 'disables all adept abilities for all monsters.',
     },
     {
+        term: 'Attack & Receive',
+        definition: 'All monsters on the field can only use the Attack command!',
+    },
+    {
         term: 'Bases/Towns/Forts/Castles',
         definition: 'Key locations on the overworld maps that marshalls capture or defend. Equipment can be built at these locations.',
     },
@@ -122,7 +126,7 @@ export const glossaryEntries = [
     {
         id: 'card-destruction',
         term: 'Card Destruction',
-        definition: 'Marshall ability that allows all monsters on the team to bypass Status Guard.',
+        definition: 'Allows all monsters on the team to bypass Status Guard!',
     },
     {
         id: 'card-of-sanctity',
@@ -189,6 +193,10 @@ export const glossaryEntries = [
         definition: 'A monster ability that allows for use of the control school of magic.',
     },
     {
+        term: 'Convulsion of Nature',
+        definition: 'Boosts attack & AP if no two monsters on the team share the same class!',
+    },
+    {
         term: 'Core Overclock',
         definition: 'All machine monsters gain Haste! --- REQUIRES LEVEL 5.',
     },
@@ -205,6 +213,10 @@ export const glossaryEntries = [
         id: 'cyber-armor',
         term: 'Cyber Armor',
         definition: 'A monster ability that prevents the monster from being critically hit!',
+    },
+    {
+        term: 'De-Fusion',
+        definition: 'Your opponent cannot Fuse!',
     },
     {
         term: 'DEF/Defense',
@@ -276,6 +288,10 @@ export const glossaryEntries = [
     {
         term: 'Equipment',
         definition: 'Gear that can be built onto a base in the overworld to assist the player or enemy with stats, healing, or defensive cannons.',
+    },
+    {
+        term: 'Exhausting Spell',
+        definition: 'Any enemy that guards will consume 2AP!',
     },
     {
         id: 'field-adept',
@@ -407,8 +423,17 @@ export const glossaryEntries = [
     },
     {
         id: 'limiter-removal',
+        aliases: ['Limiter Removal'],
+        term: 'Limiter Removal (Ability)',
+        definition: 'Removes the damage cap for the monster!',
+    },
+    {
         term: 'Limiter Removal',
-        definition: 'a monster ability that removes the damage cap for the monster!',
+        definition: 'Removes the damage cap for all monsters on your team!',
+    },
+    {
+        term: 'Lose 1 Turn',
+        definition: 'Any enemy that uses the wait command will lose 1AP!',
     },
     {
         term: 'Luck',
@@ -596,7 +621,7 @@ export const glossaryEntries = [
     {
         id: 'pure-power',
         term: 'Pure Power',
-        definition: 'A monster ability that boosts attack by 50%.'
+        definition: 'A monster ability that boosts attack by 50%.',
     },
     {
         term: 'Supply Unit',
@@ -655,6 +680,10 @@ export const glossaryEntries = [
         definition: 'Changes the time of day to Day. --- REQUIRES LEVEL 10.',
     },
     {
+        term: 'Royal Decree',
+        definition: 'All monster abilities on the field are neutralized!',
+    },
+    {
         id: 'sacrifice',
         term: 'Sacrifice',
         definition: 'A monster ability that randomly takes the stats of an opposing monster at the start of battle.',
@@ -691,15 +720,6 @@ export const glossaryEntries = [
         definition: 'Inflicts Slow on the enemy!',
     },
     {
-        term: 'Sogen',
-        definition: 'The battlefield becomes a Field! Field-Adepts gain their bonus! --- REQUIRES LEVEL 10.',
-    },
-    {
-        id: 'soul-absorption',
-        term: 'Soul Absorption',
-        definition: 'When an ally monster dies, boosts the AP of the rest of the team by 2!',
-    },
-    {
         id: 'soul-release',
         term: 'Soul Release',
         definition: 'A monster ability that prevents your opponent from reviving monsters!',
@@ -715,9 +735,22 @@ export const glossaryEntries = [
         definition: 'A monster ability that boosts the chance of critical hits!',
     },
     {
+        term: 'Sogen',
+        definition: 'The battlefield becomes a Field! Field-Adepts gain their bonus! --- REQUIRES LEVEL 10.',
+    },
+    {
+        id: 'soul-absorption',
+        term: 'Soul Absorption',
+        definition: 'When an ally monster dies, boosts the AP of the rest of the team by 2!',
+    },
+    {
         id: 'solar-adept',
         term: 'Solar-Adept',
         definition: 'A monster ability that boosts monster stats during Nighttime. Stacks with other adepts. Boosted stats: Atk+250, DEF+250, AP+1, Luck+5.',
+    },
+    {
+        term: 'Solar Recharge',
+        definition: 'Reduces the Stun Timer after losing a battle!',
     },
     {
         term: 'Specials',
@@ -734,10 +767,18 @@ export const glossaryEntries = [
         definition: 'This decides the turn order of monsters. Every monster gets one action before the next turn begins. The lower the speed of a monster, the faster they act. This value has some slight variation; so turn order has some level of control, but not total control.',
     },
     {
+        term: 'Speed World',
+        definition: 'Your central monster moves at top speed!',
+    },
+    {
         id: 'spellcaster-killer',
         aliases: ['Spellcaster-Killer 2'],
         term: 'Spellcaster-Killer',
         definition: 'Applies an extra 1000 attack buff when attacking Spellcasters!',
+    },
+    {
+        term: 'Spell Reproduction',
+        definition: 'All Items & Magic now have an extra use!',
     },
     {
         id: 'spirit-barrier',
@@ -838,6 +879,10 @@ export const glossaryEntries = [
         definition: 'Grants the attacker Taunt!',
     },
     {
+        term: 'Terraforming',
+        definition: 'Your monsters always get the adept bonus of the terrain!',
+    },
+    {
         id: 'the-engineer',
         term: 'The Engineer',
         definition: 'Prevents the enemy team from using special attacks!',
@@ -845,7 +890,7 @@ export const glossaryEntries = [
     {
         id: 'the-true-name',
         term: 'The True Name',
-        definition: 'Marshall ability that only allows duels to happen from the leader of a campaign (Yugi/Kaiba/Joey in their respective campaigns).',
+        definition: 'Allows duels to happen from the leader of a campaign (Yugi/Kaiba/Joey in their respective campaigns).',
     },
     {
         term: 'Time Roulette',
@@ -859,6 +904,10 @@ export const glossaryEntries = [
     {
         term: 'Trade Union',
         definition: 'The trader is always open at the base.',
+    },
+    {
+        term: 'Trap Hole',
+        definition: 'Disables the Escape command!',
     },
     {
         id: 'triple-attack',
@@ -1308,12 +1357,14 @@ const glossaryCategoryDefinitions = [
     {
         id: 'marshall-abilities',
         title: 'Marshall Abilities',
-        terms: ['Card Destruction', 'Card of Sanctity', 'Cloning', 'Code Hack', 'Comic Hand', 
-            'Constructor', 'Creeping Darkness', 'Discount', 'Dodge Roll', 'Enemy Controller', 
-            'Healing', 'Heart of the Underdog', 'Heavy Storm', 'Hope for Escape', 
-            'Magic Craft', 'Magicalibra', 'Master of the Egyptian Gods', 'Navy', 
-            'Parasite Paracide', 'Pride of the Weak', 'Soul Absorption',
-            'Take Flight', 'The Engineer', 'The True Name', 
+        terms: ['Attack & Receive', 'Card Destruction', 'Card of Sanctity', 'Cloning', 'Code Hack', 'Comic Hand', 
+            'Constructor', 'Convulsion of Nature', 'Creeping Darkness', 'De-Fusion', 'Discount', 
+            'Dodge Roll', 'Enemy Controller', 'Exhausting Spell',
+            'Healing', 'Heart of the Underdog', 'Heavy Storm', 'Hope for Escape', 'Limiter Removal',
+            'Lose 1 Turn', 'Magic Craft', 'Magicalibra', 'Master of the Egyptian Gods', 'Navy', 
+            'Parasite Paracide', 'Pride of the Weak', 'Royal Decree', 'Solar Recharge', 'Soul Absorption',
+            'Speed World', 'Spell Reproduction', 'Take Flight', 'Terraforming', 'The Engineer', 'The True Name',
+            'Trap Hole', 
         ],
     },
 ];
