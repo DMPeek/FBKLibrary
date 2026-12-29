@@ -516,10 +516,6 @@ export const glossaryEntries = [
         definition: 'Revives one monster at 50% LP! --- REQUIRES LEVEL 5.',
     },
     {
-        term: 'Monster Reborn',
-        definition: 'Revives one monster at 50% LP! --- REQUIRES LEVEL 5.',
-    },
-    {
         term: 'Monster Recovery',
         definition: 'Revives all fallen allies at 50% LP! --- REQUIRES LEVEL 20.',
     },
@@ -628,6 +624,10 @@ export const glossaryEntries = [
         definition: 'Enables the REPLENISH command. Allows you to spend gold to restore the use of items.',
     },
     {
+        term: 'Reckless Greed',
+        definition: 'The last monster able to act on a team has a 33% chance to keep its final AP',
+    },
+    {
         term: 'Red Medicine',
         definition: 'Heals one ally for 100% of LP!',
     },
@@ -732,7 +732,7 @@ export const glossaryEntries = [
     {
         id: 'snipe-hunter',
         term: 'Snipe Hunter',
-        definition: 'A monster ability that boosts the chance of critical hits!',
+        definition: 'A monster ability that boosts critical hit damage to 2.5x!',
     },
     {
         term: 'Sogen',
@@ -746,7 +746,7 @@ export const glossaryEntries = [
     {
         id: 'solar-adept',
         term: 'Solar-Adept',
-        definition: 'A monster ability that boosts monster stats during Nighttime. Stacks with other adepts. Boosted stats: Atk+250, DEF+250, AP+1, Luck+5.',
+        definition: 'A monster ability that boosts monster stats during Daytime. Stacks with other adepts. Boosted stats: Atk+250, DEF+250, AP+1, Speed-10.',
     },
     {
         term: 'Solar Recharge',
@@ -890,11 +890,11 @@ export const glossaryEntries = [
     {
         id: 'the-true-name',
         term: 'The True Name',
-        definition: 'Allows duels to happen from the leader of a campaign (Yugi/Kaiba/Joey in their respective campaigns).',
+        definition: 'Only permits duels to happen from the leader of a campaign (Yugi/Kaiba/Joey in their respective campaigns).',
     },
     {
         term: 'Time Roulette',
-        definition: 'Every monster gets Paralysis, even through Status Guard & all speeds become equal!',
+        definition: 'Every monster gets Paralysis, even through Status Guard & all speeds become equal! --- REQUIRES LEVEL 10.',
     },
     {
         id: 'Toon Kingdom',
@@ -1003,7 +1003,7 @@ export const glossaryEntries = [
         definition: 'Drain the life of one enemy! The higher your experience, the stronger the spell.',
     },
     {
-        term: 'Stop Defense',
+        term: 'Stop Defence',
         definition: 'Defenses fall silent! Silence all enemy monsters! --- REQUIRES LEVEL 20.',
     },
     {
@@ -1119,7 +1119,7 @@ export const glossaryEntries = [
         definition: 'Spirits start the battle with Float! --- REQUIRES LEVEL 20',
     },
     {
-        term: '7 Completed',
+        term: 'Silver Bow & Arrow',
         definition: 'Increases the attack of Spirits by 500. --- REQUIRES LEVEL 5',
     },
     {
@@ -1225,7 +1225,7 @@ const glossaryCategoryDefinitions = [
         title: 'Equipment Types',
         terms: [
             'Anti-Air Cannon', 'Anti-Ground Cannon', 'Barricade', 'Healer (Equipment)', 
-            'Resupply', 'Superdreadnaught Rail Cannon Gustav Max', 'Watch Tower'
+            'Supply Unit', 'Superdreadnaught Rail Cannon Gustav Max', 'Watch Tower'
         ],
     },
     {
@@ -1242,7 +1242,7 @@ const glossaryCategoryDefinitions = [
         terms: [
             'Clockwork Night', 'Crush Card Virus', 'Dice Try!', 'Dust Tornado', 'Forest', 'Fusion Gate',
             'Giant Trunade', 'Invigoration', 'Mountain', 'Polymerization', 'Reload', 'Rising Fire',
-            'Sword & Shield', 'Sogen', 'Time Roulette', 'Umi', 'Wasteland',
+            'Shield & Sword', 'Sogen', 'Time Roulette', 'Umi', 'Wasteland',
         ],
     },
     {
@@ -1282,7 +1282,7 @@ const glossaryCategoryDefinitions = [
         id: 'class-equipment',
         title: 'Class Equipment',
         terms: [
-            '7 Complete', 'Amplifier', 'Axe of Despair', 'Beast Fangs', 'Black Pendant',
+            '7 Completed', 'Amplifier', 'Axe of Despair', 'Beast Fangs', 'Black Pendant',
             'Book of Secret Arts', 'Dark Energy', 'Dragon Nails', 'Dragon Treasure',
             'Horn of the Unicorn', 'Legendary Sword', 'Lightning Blade', 'Pegasus Wing',
             'Silver Bow & Arrow', "Sword of Dragon's Soul",
@@ -1358,9 +1358,9 @@ const glossaryCategoryDefinitions = [
             'Dodge Roll', 'Enemy Controller', 'Exhausting Spell',
             'Healing', 'Heart of the Underdog', 'Heavy Storm', 'Hope for Escape', 'Limiter Removal',
             'Lose 1 Turn', 'Magic Craft', 'Magicalibra', 'Master of the Egyptian Gods', 'Navy', 
-            'Parasite Paracide', 'Pride of the Weak', 'Royal Decree', 'Solar Recharge', 'Soul Absorption',
-            'Speed World', 'Spell Reproduction', 'Take Flight', 'Terraforming', 'The Engineer', 'The True Name',
-            'Trap Hole', 
+            'Parasite Paracide', 'Pride of the Weak', 'Reckless Greed', 'Royal Decree', 
+            'Solar Recharge', 'Soul Absorption', 'Speed World', 'Spell Reproduction', 'Take Flight', 
+            'Terraforming', 'The Engineer', 'The True Name','Trap Hole', 
         ],
     },
 ];

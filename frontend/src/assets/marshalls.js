@@ -27,7 +27,7 @@ export const Marshalls = [
 },
 {
     "": 2,
-    marshallName: "Tristain",
+    marshallName: "Tristan",
     portrait: "/MarshallPortraits/Tristan.png",
     hex: "003CFC",
     ability: ["Constructor", "Dodge Roll"],
@@ -243,8 +243,8 @@ export const Marshalls = [
 },
 {
     "": 20,
-    marshallName: "Jussell",
-    portrait: "/MarshallPortraits/Jussell.png",
+    marshallName: "Jusell",
+    portrait: "/MarshallPortraits/Jusell.png",
     hex: "8CA690",
     ability: "Constructor",
     statGrowth: {
