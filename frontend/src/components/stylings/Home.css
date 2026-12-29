@@ -59,6 +59,7 @@
 }
 
 .home-links a,
+.home-level-guides,
 .home-link-disabled {
     color: #ffb300;
     font-size: clamp(1.2rem, 3vw, 1.8rem);
