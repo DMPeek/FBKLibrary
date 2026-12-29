@@ -30,7 +30,7 @@ if (monsterAnimations.length === 0) {
 
 const homeLinks = [
     { label: 'FBK Labs', href: '/Calculator' },
-    { label: 'Level Guides', href: 'https://docs.google.com/spreadsheets/d/1df74hPpq47US1fFB93qKrAvWtf-SsWheCnl0dVLyzqs/edit?pli=1&gid=0#gid=0' },
+    { label: 'Level Guides: Yugi, Kaiba, Joey', href: 'https://docs.google.com/spreadsheets/d/1df74hPpq47US1fFB93qKrAvWtf-SsWheCnl0dVLyzqs/edit?pli=1&gid=0#gid=0' },
     { label: 'Shopping Guide', href: 'https://docs.google.com/spreadsheets/d/1uVO4AYOvpv29_KifhgCPxwQ0oBzc4c86ZIuRR2qek4A/edit?gid=0#gid=0' },
     { label: 'Spoiler Free Roaming Encounters', href: 'https://docs.google.com/spreadsheets/d/1oo9WyEisAqQrtzutF2gqJyzYK7Dxp2pMXpVx0GE-8A0/edit?gid=1191218491#gid=1191218491' },
     { label: 'Draft League', href: 'https://docs.google.com/document/d/1hBo7o7mFRMNz9Dsrwv3u09KdnTgSLsVe9hedWx4APqM/edit?tab=t.0' },
