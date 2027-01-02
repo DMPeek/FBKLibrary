@@ -4889,7 +4889,7 @@ export const Monsters = [
   attackDamageType: "Artificial",
   specialUnlockLvl: 30,
   specialName: "Barbarian Double Impact",
-  specialEffect: "Combo Attack W/ Lava Battleguard. Combined AOE Damage+ W/ Cure allies of statuses",
+  specialEffect: "Combo Attack W/ Lava Battleguard. Combined AOE Damage+ W/ Poison",
   specialDamageType: "Elemental",
   ability1UnlockLvl: 1,
   ability1: "Night-Adept",
